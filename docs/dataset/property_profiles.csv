@@ -1,0 +1,37 @@
+﻿property_id;property_type;check_in_hour;check_out_hour;quiet_from;quiet_to;automated_booking;automated_service;automated_access;pet_allowed;parking;breakfast;desk
+A101;apartment;15;11;23;8;True;True;False;True;True;False;с 08:00 до 21:00
+A102;apartment;16;12;22;9;True;True;True;True;True;False;с 09:00 до 20:00
+A103;apartment;14;10;23;7;False;True;True;False;True;True;круглосуточно
+A104;apartment;15;11;22;8;True;False;False;True;False;False;с 08:00 до 21:00
+A105;apartment;16;12;23;9;True;True;True;True;True;False;с 09:00 до 20:00
+A106;apartment;14;10;22;7;False;True;True;False;True;True;круглосуточно
+A107;apartment;15;11;23;8;True;True;False;True;True;False;с 08:00 до 21:00
+A108;apartment;16;12;22;9;True;False;True;True;False;False;с 09:00 до 20:00
+A109;apartment;14;10;23;7;False;True;True;False;True;True;круглосуточно
+A110;apartment;15;11;22;8;True;True;False;True;True;False;с 08:00 до 21:00
+A111;apartment;16;12;23;9;True;True;True;True;True;False;с 09:00 до 20:00
+A112;apartment;14;10;22;7;False;False;True;False;False;True;круглосуточно
+G101;guesthouse;15;11;23;8;True;True;False;True;True;True;с 08:00 до 21:00
+G102;guesthouse;16;12;22;9;True;True;True;True;True;True;с 09:00 до 20:00
+G103;guesthouse;14;10;23;7;False;True;True;False;True;True;круглосуточно
+G104;guesthouse;15;11;22;8;True;False;False;True;False;False;с 08:00 до 21:00
+G105;guesthouse;16;12;23;9;True;True;True;True;True;True;с 09:00 до 20:00
+G106;guesthouse;14;10;22;7;False;True;True;False;True;True;круглосуточно
+G107;guesthouse;15;11;23;8;True;True;False;True;True;True;с 08:00 до 21:00
+G108;guesthouse;16;12;22;9;True;False;True;True;False;False;с 09:00 до 20:00
+G109;guesthouse;14;10;23;7;False;True;True;False;True;True;круглосуточно
+G110;guesthouse;15;11;22;8;True;True;False;True;True;True;с 08:00 до 21:00
+G111;guesthouse;16;12;23;9;True;True;True;True;True;True;с 09:00 до 20:00
+G112;guesthouse;14;10;22;7;False;False;True;False;False;False;круглосуточно
+H101;hotel;15;11;23;8;True;True;False;True;True;True;с 08:00 до 21:00
+H102;hotel;16;12;22;9;True;True;True;True;True;True;с 09:00 до 20:00
+H103;hotel;14;10;23;7;False;True;True;False;True;True;круглосуточно
+H104;hotel;15;11;22;8;True;False;False;True;False;False;с 08:00 до 21:00
+H105;hotel;16;12;23;9;True;True;True;True;True;True;с 09:00 до 20:00
+H106;hotel;14;10;22;7;False;True;True;False;True;True;круглосуточно
+H107;hotel;15;11;23;8;True;True;False;True;True;True;с 08:00 до 21:00
+H108;hotel;16;12;22;9;True;False;True;True;False;False;с 09:00 до 20:00
+H109;hotel;14;10;23;7;False;True;True;False;True;True;круглосуточно
+H110;hotel;15;11;22;8;True;True;False;True;True;True;с 08:00 до 21:00
+H111;hotel;16;12;23;9;True;True;True;True;True;True;с 09:00 до 20:00
+H112;hotel;14;10;22;7;False;False;True;False;False;False;круглосуточно
