@@ -25,9 +25,9 @@
     "0": "escalation_not_needed",
     "1": "escalation_needed"
   },
-  "python": "3.13.17",
-  "sklearn": "1.9.1",
-  "pandas": "2.3.3",
+  "python": "3.12.15",
+  "sklearn": "1.10.0",
+  "pandas": "3.1.2",
   "artifact_files": [
     "model.joblib",
     "manifest.json",
