@@ -1,0 +1,16 @@
+{
+  "model": "e5_logistic",
+  "cold_load_seconds": 5.4036129580345005,
+  "platform": "macOS-26.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "torch_threads": 4,
+  "single_p50_ms": 21.186521044000983,
+  "single_p95_ms": 23.540222668088973,
+  "batch_throughput_per_second": 209.36414533649537,
+  "process_peak_ram_mb": 898.71875,
+  "ram_scope": "process_lifetime_high_water_mark",
+  "device": "cpu",
+  "sample_size": 256,
+  "repeats": 3,
+  "batch_size": 32
+}

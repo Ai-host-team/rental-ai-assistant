@@ -1,0 +1,122 @@
+{
+  "selection_metric": "macro_f1",
+  "dataset_version": "Refined",
+  "split_sha256": {
+    "train": "ae1ac8370f25d11428786e779ddabe73496f492092920c712ec7cf8458661051",
+    "validation": "2af702a2ac2709583e242940836ac4d18463853674b1b8301380d32aeb13e9d6"
+  },
+  "preprocessing_version": "1.1.1",
+  "test_used_for_modeling": false,
+  "dependencies": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "spacy": "3.8.18",
+    "nltk": "3.10.4",
+    "pymorphy3": "2.0.6",
+    "pymorphy3-dicts-ru": "2.4.417150.4580142",
+    "ru-core-news-sm": "3.8.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "random_seed": 42,
+  "word_candidates": [
+    [
+      "minimal",
+      "default"
+    ],
+    [
+      "spacy_lemma",
+      "default"
+    ],
+    [
+      "lemma",
+      "default"
+    ]
+  ],
+  "n_experiments": 136,
+  "stage1_incomplete": false,
+  "finalists": [
+    {
+      "model": "LinearSVC",
+      "features": {
+        "char_analyzer": "char",
+        "char_min_df": 2,
+        "char_ngram": [
+          2,
+          5
+        ],
+        "char_weight": 1.0,
+        "family": "char",
+        "mode": "minimal",
+        "sublinear_tf": true,
+        "svd_components": 100,
+        "tokenizer": "default",
+        "word_min_df": 2,
+        "word_ngram": [
+          1,
+          2
+        ]
+      },
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "validation_macro_f1": 0.648098966988899
+    },
+    {
+      "model": "Logistic Regression",
+      "features": {
+        "char_analyzer": "char_wb",
+        "char_min_df": 2,
+        "char_ngram": [
+          3,
+          5
+        ],
+        "char_weight": 2.0,
+        "family": "hybrid",
+        "mode": "spacy_lemma",
+        "sublinear_tf": true,
+        "svd_components": 100,
+        "tokenizer": "default",
+        "word_min_df": 2,
+        "word_ngram": [
+          1,
+          2
+        ]
+      },
+      "params": {
+        "C": 16.0,
+        "class_weight": "balanced"
+      },
+      "validation_macro_f1": 0.6351829403816812
+    },
+    {
+      "model": "KNN",
+      "features": {
+        "char_analyzer": "char_wb",
+        "char_min_df": 2,
+        "char_ngram": [
+          3,
+          5
+        ],
+        "char_weight": 1.0,
+        "family": "hybrid",
+        "mode": "lemma",
+        "sublinear_tf": true,
+        "svd_components": 100,
+        "tokenizer": "default",
+        "word_min_df": 2,
+        "word_ngram": [
+          1,
+          2
+        ]
+      },
+      "params": {
+        "metric": "euclidean",
+        "n_neighbors": 7,
+        "weights": "distance"
+      },
+      "validation_macro_f1": 0.4602902865438285
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+family,fixed_errors,new_errors,correct,total
+minimal,34,24,1763,2451
+archive,89,38,1804,2451
+hybrid,122,102,1773,2451

@@ -1,0 +1,46 @@
+split,instruction,intent,prediction,correct
+regression,Стиральная машина сломалась,appliance_problem,appliance_problem,True
+regression,Стиральная машина не сливает воду,appliance_problem,appliance_problem,True
+regression,В стиралке осталась вода,appliance_problem,appliance_problem,True
+regression,В стиральной машине не уходит вода,appliance_problem,appliance_problem,True
+regression,В сиральной машике не уходит вода,appliance_problem,water_problem,False
+regression,Стиральная машина не включается,appliance_problem,appliance_problem,True
+regression,Холодильник перестал охлаждать,appliance_problem,appliance_problem,True
+regression,Не работает микроволновка,appliance_problem,appliance_problem,True
+regression,Из крана не течёт вода,water_problem,water_problem,True
+regression,В ванной засорился слив,water_problem,water_problem,True
+regression,В квартире заметили крысу,pest_complaint,pest_complaint,True
+regression,Под кроватью бегает мышь,pest_complaint,pest_complaint,True
+regression,В квартире завелись тараканы,pest_complaint,pest_complaint,True
+regression,В матрасе обнаружили клопов,pest_complaint,pest_complaint,True
+regression,В квартире пахнет газом,safety_incident,safety_incident,True
+challenge,Машина для белья перестала работать и внутри всё мокрое,appliance_problem,appliance_problem,True
+challenge,Стриальная машынка зависла после набора воды,appliance_problem,water_problem,False
+challenge,Отжим в стиральной машине не работает,appliance_problem,appliance_problem,True
+challenge,Как запустить стирку на 30 градусах?,laundry_information,laundry_information,True
+challenge,Можно ли пользоваться прачечной вечером?,laundry_information,laundry_information,True
+challenge,Вода стоит в умывальнике и не стекает,water_problem,water_problem,True
+challenge,В ванной течет труба около душа,water_problem,water_problem,True
+challenge,В апартаментах из-за дивана выбежала крыса,pest_complaint,pest_complaint,True
+challenge,В углу спальни обнаружили крысу,pest_complaint,pest_complaint,True
+challenge,Похоже завелись клопы в диване,pest_complaint,pest_complaint,True
+challenge,От плиты пахнет газом хотя она выключена,safety_incident,safety_incident,True
+challenge,В прихожей чувствуется запах газа,safety_incident,safety_incident,True
+challenge,В комнате пахнет мокрым ковром,smell_complaint,smell_complaint,True
+challenge,Из шкафа неприятный запах старых вещей,smell_complaint,smell_complaint,True
+challenge,Можно взять детский стульчик на время ужина?,child_facilities,child_facilities,True
+challenge,Нужна защита от острых углов для малыша,child_facilities,child_facilities,True
+challenge,Во сколько начинается регистрация гостей?,check_in,check_in,True
+challenge,Разрешите заехать на пару часов раньше положенного,early_check_in_request,early_check_in_request,True
+challenge,Когда нужно освободить жильё в день отъезда?,check_out,check_out,True
+challenge,Можно выехать в четыре вечера вместо полудня?,late_check_out_request,late_check_out_request,True
+challenge,Где проверить подтверждение моей резервации?,check_hotel_reservation,check_hotel_reservation,True
+challenge,Хотим убрать существующую бронь из-за отменённой поездки,cancel_hotel_reservation,cancel_hotel_reservation,True
+challenge,Какой процент оплаты удержат за отменённое проживание?,cancellation_fees,cancellation_fees,True
+challenge,У нас не видна сеть вайфай ни на одном устройстве,wifi_problem,wifi_info,False
+challenge,Где написан код от беспроводного интернета?,wifi_info,wifi_info,True
+challenge,Где узнать часы когда нельзя шуметь?,quiet_hours,quiet_hours,True
+challenge,Соседи мешают спать включенной музыкой,noise_complaint,noise_complaint,True
+challenge,В заказе записан другой номер чем тот который нам дали,booking_dispute,room_change_request,False
+challenge,Нужен человек для продолжения этого разговора,human_agent,human_agent,True
+challenge,Привезём с собой маленькую кошку это разрешено?,bring_pets,bring_pets,True

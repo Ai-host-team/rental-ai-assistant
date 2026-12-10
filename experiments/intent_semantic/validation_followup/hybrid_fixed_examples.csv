@@ -1,0 +1,31 @@
+request_id,instruction,intent,baseline_prediction,minimal_prediction,archive_prediction,hybrid_prediction
+REQ000412,"Блин, где можно посмотреть мои сета за проживание? Можете подсказать?",invoices,book_hotel,wifi_info,invoices,invoices
+REQ001691,Можно запросить ранене заселение? Как это оформить?,check_in,early_check_in_request,early_check_in_request,early_check_in_request,check_in
+REQ002071,Можно запросить рааннее заселение? Объясните порядок действий.,check_in,early_check_in_request,early_check_in_request,early_check_in_request,check_in
+REQ002136,"Блин, можно запросить рнанее заселение? Подскажите, где это можно сделать.",check_in,add_night,add_night,early_check_in_request,check_in
+REQ003599,"Блин, мне необходима помощь сотрудника, а не бота. Где мне найти нужный рааздел?",human_agent,check_hotel_facilities,check_hotel_facilities,check_hotel_facilities,human_agent
+REQ003904,"Блин, мне необходима помощь сотрудника, а не бота. Что для этгоо требуется?",human_agent,check_hotel_facilities,human_agent,check_hotel_facilities,human_agent
+REQ004063,"Да что же это такое, мне необходима помощь сотрудника, а не бота. Куда лучше обратиться?",human_agent,customer_service,customer_service,human_agent,human_agent
+REQ004148,"Мне необходима помощь сотрудника, а не бота. Где мне натйи нужный раздел?",human_agent,customer_service,customer_service,customer_service,human_agent
+REQ004222,"Мне необходима помощь сотрудника, а не бота. Где мне найти нужый раздел?",human_agent,customer_service,customer_service,customer_service,human_agent
+REQ004265,"Мне необхоидма помощь сотрудника, а не бота. Где мне найти нужный раздел?",human_agent,customer_service,customer_service,human_agent,human_agent
+REQ005955,Где написать отзыв о номере? Нужа ваша помощь.,leave_review,customer_service,leave_review,leave_review,leave_review
+REQ006085,"Да что же это такео, где написать отзыв о номере? Что для этого требуется?",leave_review,customer_service,customer_service,leave_review,leave_review
+REQ006437,"Чёрт возьми, где написать отзв о номере? Проживание мне понравилось. Подскажите, где это можно сделать.",leave_review,customer_service,customer_service,leave_review,leave_review
+REQ015332,"Чёрт возьми, хочу уточнить условия проживания с животными. Хотелось бы уточнить детали.",bring_pets,pet_issue,pet_issue,bring_pets,bring_pets
+REQ015561,"Чёрт возьми, хочу уточнить условия проижвания с животными. Нужна ваша помощь.",bring_pets,pet_issue,pet_issue,bring_pets,bring_pets
+REQ015567,"Чёрт возьми, хочу уточнить условия проживания с животными. Объясните порядок действий.",bring_pets,pet_issue,pet_issue,bring_pets,bring_pets
+REQ017369,"Возможно, оставили книгу и очки на столе.",lost_property,pest_complaint,pest_complaint,pest_complaint,lost_property
+REQ017393,У вас есть камера хранения для гостей?,store_luggage,check_hotel_facilities,check_hotel_facilities,check_hotel_facilities,store_luggage
+REQ017787,"Даты указаны в полученном подтверждении. Подтверждённая дата внезапно изменилась в системе. Сообщите, что делать дальше.",booking_dispute,change_hotel_reservation,change_hotel_reservation,booking_dispute,booking_dispute
+REQ017817,Пришлите ссылку для обратной связи. Хотелось бы связаться с администрацией после выезда.,leave_review,check_out,leave_review,leave_review,leave_review
+REQ017899,"У нас несколько больших чемоданов. Хотим остаться в квартире до вечера, это возможно?",late_check_out_request,store_luggage,store_luggage,store_luggage,late_check_out_request
+REQ017938,"Не знаем, куда безопаснее выйти. Незнакомый человек пытается открыть дверь номера.",safety_incident,access_problem,access_problem,access_problem,safety_incident
+REQ017986,Мы сейчас проживаем у вас. Какой канал связи лучше использовать в выходные?,customer_service,wifi_info,wifi_info,wifi_info,customer_service
+REQ017988,Есть ли возможность заменить полотенце вечером?,additional_towels,cleaning_request,cleaning_request,cleaning_request,additional_towels
+REQ017997,"Мы будем рядом в 11:00, получится войти? Путешествуем с ребёнком.",early_check_in_request,late_check_out_request,late_check_out_request,late_check_out_request,early_check_in_request
+REQ018187,"Нужно учесть стоимость парковки при расчёте бюджета. Где посмотреть схему заезда для машины? Можно подсказать, что делать дальше? Приезжаем поздно вечером.",parking_information,check_hotel_prices,parking_information,parking_information,parking_information
+REQ018212,Здравствуйте. Можно постирать детские вещи во время проживания?,laundry_information,child_facilities,child_facilities,child_facilities,laundry_information
+REQ018371,У нас большой чемодан и коляска. Есть ли машина от вокзала до отеля? К кому можно обратиться?,shuttle_service,store_luggage,store_luggage,store_luggage,shuttle_service
+REQ018377,С моей карты списали оплату дважды. Мне важно сохранить документы в электронном виде.,billing_dispute,invoices,billing_dispute,billing_dispute,billing_dispute
+REQ018687,С кем можно поговорить по телефону?,human_agent,customer_service,customer_service,customer_service,human_agent

@@ -1,0 +1,31 @@
+request_id,instruction,intent,baseline_prediction,minimal_prediction,archive_prediction,hybrid_prediction
+REQ001730,"Да что же это таоке, можно запросить раннее заселение? Где мне найти нужный раздел?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ001761,"Блин, мжоно запросить раннее заселение? Что нужно сделать?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ001771,"Блин, можно запросить раннее заселение? Где мне найтти нужный раздел?",check_in,check_in,check_in,early_check_in_request,early_check_in_request
+REQ001805,"Чёрт возьми, можно запросить раннее заселение? Куда лучеш обратиться?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ005335,Помогите оформить жаолбу. Поможете разобраться?,file_complaint,file_complaint,file_complaint,book_hotel,book_hotel
+REQ005350,Помогите оформить жлаобу. Куда лучше обратиться?,file_complaint,file_complaint,file_complaint,book_hotel,file_complaint
+REQ006231,"Блин, где написать отзыв о номере? Нужан ваша помощь.",leave_review,leave_review,leave_review,customer_service,leave_review
+REQ011133,"Да что же это такое, хочу узнать сттоимость размещения. Что для этого требуется?",check_hotel_prices,check_hotel_prices,check_hotel_prices,check_hotel_reservation,check_hotel_prices
+REQ015128,"Чёрт возььми, хочу уточнить условия проживания с животными. Как это оформить?",bring_pets,bring_pets,bring_pets,pet_issue,bring_pets
+REQ015748,Хочу уточнить улсовия проживания с животными. Поможете разобраться?,bring_pets,bring_pets,bring_pets,pet_issue,bring_pets
+REQ017624,"Хотим знать, какие правила действуют. Нужно детское одеяло, к кому обратиться? Сообщите, что делать дальше.",linen_request,linen_request,linen_request,child_facilities,linen_request
+REQ017644,Добрый день. Плита не реагирует на нажатия.,appliance_problem,appliance_problem,access_problem,access_problem,access_problem
+REQ018474,"Поезд может прибыть с задержкой. Здравствуйте. Нужно спланировать день приезда. Мы будем рядом в 11:00, получится войти?",early_check_in_request,early_check_in_request,check_in,check_in,early_check_in_request
+REQ018796,Добрый вечер. Проверяем список доступных удобств. Можно ли подъехать на коляске к ресепшену?,accessibility_request,accessibility_request,accessibility_request,delivery_access,accessibility_request
+REQ019429,Добрый вечер. Хотелось бы избежать повторения ситуации. В холодильнике лежат продукты предыдущих гостей.,cleaning_problem,cleaning_problem,cleaning_problem,kitchen_usage,cleaning_problem
+REQ019564,В холодильнике лежат продукты предыдущих гостей. Мы заселились сегодня.,cleaning_problem,cleaning_problem,kitchen_usage,kitchen_usage,cleaning_problem
+REQ019982,"Подскажите, пожалуйста. Даты указаны в полученном подтверждении. Хочу убедиться, что размещение закреплено за мной. Подтверждение пришло на электронную почту.",check_hotel_reservation,check_hotel_reservation,check_hotel_reservation,booking_dispute,check_hotel_reservation
+REQ020230,Останавливаемся на несколько дней. Есть ли утюг и гладильная доска? Как лучше поступить?,laundry_information,laundry_information,check_hotel_facilities,check_hotel_facilities,check_hotel_facilities
+REQ020361,Оплату за проживание внесли заранее. Подтверждённая дата внезапно изменилась в системе. Нужна помощь персонала.,booking_dispute,booking_dispute,booking_dispute,change_hotel_reservation,change_hotel_reservation
+REQ021041,В номере не нашли инструкцию. Плита не реагирует на нажатия.,appliance_problem,appliance_problem,access_problem,access_problem,appliance_problem
+REQ021184,"Мы приехали с чемоданами. Ключ остался в квартире, дверь захлопнулась. Можно подсказать, что делать дальше?",lost_key,lost_key,lost_key,access_problem,lost_key
+REQ021344,У нас будет много багажа. Есть ли возможность заменить полотенце вечером?,additional_towels,additional_towels,linen_request,linen_request,additional_towels
+REQ021386,"Нужно понять, что взять с собой. Можно ли подъехать на коляске к ресепшену? Хотелось бы понять порядок действий.",accessibility_request,accessibility_request,accessibility_request,child_facilities,accessibility_request
+REQ021828,В номере мокрый пол из-за неисправной сантехники. Нужна помощь до следующего дня.,water_problem,water_problem,cleaning_problem,cleaning_problem,water_problem
+REQ022309,"Подскажите, пожалуйста. Мы пытались спокойно договориться. Из вентиляции доносится сильный гул.",noise_complaint,noise_complaint,noise_complaint,safety_incident,noise_complaint
+REQ022752,Номер заказа есть у меня в почте. Изменились планы на поездку. Хотим номер с отдельными кроватями вмсето одной.,room_change_request,room_change_request,room_change_request,change_hotel_reservation,room_change_request
+REQ023077,"Путешествуем с детьми. Нужно детское одеяло, к кому обратиться? Хотелось бы понять порядок действий.",linen_request,linen_request,linen_request,child_facilities,linen_request
+REQ023246,Хочу узнать срок перечисления денег обратно. Хотелось бы решить вопрос до закрытия бухгалтерского периода.,get_refund,get_refund,invoices,invoices,get_refund
+REQ023267,Уточняем это до приезда. Не хотим мешать другим жильцам. Можно ли оставить пакет у двери? Хотелось бы понять порядок действий.,trash_disposal,trash_disposal,trash_disposal,store_luggage,trash_disposal
+REQ023840,"Похоже, стандартная настройка не помогает. Температура в квартире заметно ниже обычной. Хотелось бы понять порядок действий.",heating_problem,heating_problem,heating_problem,air_conditioning_problem,air_conditioning_problem

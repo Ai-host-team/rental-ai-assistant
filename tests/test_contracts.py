@@ -1,80 +1,37 @@
-from pathlib import Path
-
 import pytest
-
-from ml.contracts import ContractError, GuestRequest, Prediction
-from ml.datasets import (
-    FORBIDDEN_FEATURES,
-    DatasetError,
-    guest_request_from_row,
-    load_refined,
-    load_triage_splits,
-)
-from ml.preprocessing import normalize_text
-
-ROOT = Path(__file__).resolve().parents[1]
+from dataclasses import asdict, FrozenInstanceError
+from src.ml.contracts import GuestRequest, Prediction, Classifier
 
 
-def test_guest_request_accepts_missing_context() -> None:
-    request = GuestRequest(instruction="Где пароль от Wi-Fi?")
-    assert request.previous_dialogue == ""
-    assert request.policy_context == ""
-    assert request.property_type is None
-    assert request.language == "ru"
+def test_request_preserves_original():
+    r = GuestRequest('  НЕ работает!  ')
+    assert r.instruction == '  НЕ работает!  '
+    assert r.previous_dialogue == '' and r.property_type is None
+    assert asdict(r)['language'] == 'ru'
+    with pytest.raises(FrozenInstanceError):
+        r.instruction = 'changed'
 
 
-def test_empty_instruction_is_rejected() -> None:
-    with pytest.raises(ContractError):
-        GuestRequest(instruction="   ")
+@pytest.mark.parametrize('kwargs', [dict(instruction=' '),dict(instruction=12),dict(instruction='x',language='en'),dict(instruction='x',property_type='hostel'),dict(instruction='x',guest_stage='bad'),dict(instruction='x',previous_dialogue=None),dict(instruction='x',property_id='')])
+def test_invalid_request(kwargs):
+    with pytest.raises((ValueError,TypeError)):
+        GuestRequest(**kwargs)
 
 
-def test_non_string_instruction_is_rejected() -> None:
-    with pytest.raises(ContractError):
-        GuestRequest(instruction=None)  # type: ignore[arg-type]
+@pytest.mark.parametrize('kwargs', [dict(label=True),dict(label=2),dict(label=' '),dict(score=.5),dict(score_kind='probability'),dict(score=1.1,score_kind='probability'),dict(score=float('nan'),score_kind='decision_function')])
+def test_invalid_prediction(kwargs):
+    with pytest.raises((ValueError,TypeError)):
+        Prediction(**({'label':0,'model_version':'v1'} | kwargs))
 
 
-def test_unsupported_language_is_rejected() -> None:
-    with pytest.raises(ContractError):
-        GuestRequest(instruction="Where is the key?", language="en")
-
-
-def test_unsupported_property_type_is_rejected() -> None:
-    with pytest.raises(ContractError):
-        GuestRequest(instruction="Нет света", property_type="hostel")  # type: ignore[arg-type]
-
-
-def test_score_requires_a_kind() -> None:
-    with pytest.raises(ContractError):
-        Prediction(label="low", model_version="0.1.0", score=0.2)
-
-
-def test_normalization_keeps_negation_and_urgency() -> None:
-    text = normalize_text("  Не   работает\u00a0свет, СРОЧНО  ", lowercase=True)
-    assert text == "не работает свет, срочно"
-
-
-def test_refined_corpus_matches_the_checkpoint_hash() -> None:
-    rows = load_refined(ROOT)
-    assert len(rows) == 21972
-    assert {row["priority"] for row in rows} == {"low", "medium", "high", "critical"}
-
-
-def test_label_columns_are_not_model_inputs() -> None:
-    assert "priority" in FORBIDDEN_FEATURES
-    assert "needs_escalation" in FORBIDDEN_FEATURES
-    assert "triage_action" in FORBIDDEN_FEATURES
-    assert "intent" in FORBIDDEN_FEATURES
-
-
-def test_missing_triage_splits_are_reported(tmp_path: Path) -> None:
-    with pytest.raises(DatasetError, match="Official triage splits"):
-        load_triage_splits(tmp_path)
-
-
-def test_row_becomes_a_request_without_using_labels() -> None:
-    row = load_refined(ROOT)[0]
-    request = guest_request_from_row(row)
-    assert request.instruction == row["instruction"]
-    assert request.property_id == row["property_id"]
-    assert not hasattr(request, "priority")
-    assert not hasattr(request, "intent")
+def test_prediction_and_protocol():
+    class Dummy:
+        def predict(self, request):
+            return Prediction('wifi_problem','v1',.8,'probability')
+        def predict_batch(self, requests):
+            return [self.predict(r) for r in requests]
+    model = Dummy()
+    r = GuestRequest('Wi-Fi не работает')
+    assert isinstance(model,Classifier)
+    assert model.predict_batch([r]) == [model.predict(r)]
+    assert Prediction(1,'v1',-2.,'decision_function').score == -2

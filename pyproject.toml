@@ -3,21 +3,32 @@ name = "rental-ai-assistant"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "cloudpickle>=3.1.2",
     "fastapi>=0.162.2",
     "httpx>=0.28.1",
+    "joblib>=1.6.0",
     "matplotlib>=3.11.2",
+    "nltk>=3.9,<4",
     "numpy>=2.5.4",
     "openai>=3.46.0",
     "pandas>=3.1.1",
     "pathlib>=1.0.1",
     "pydantic-settings>=2.16.2",
+    "pymorphy3>=2.0.6",
+    "pymorphy3-dicts-ru>=2.4.417150.4580142",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
     "sentence-transformers>=3.4,<6",
+    "spacy>=3.8,<3.9",
     "torch>=2.6,<3",
     "transformers>=4.46,<5",
     "uvicorn>=0.54.0",
     "xgboost>=3.4.1",
+]
+
+[project.optional-dependencies]
+contextual-nlp = [
+    "ru-core-news-sm",
 ]
 
 [dependency-groups]
@@ -28,3 +39,6 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.4",
 ]
+
+[tool.uv.sources]
+ru-core-news-sm = { url = "https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl" }

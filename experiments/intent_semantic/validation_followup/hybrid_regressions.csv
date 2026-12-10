@@ -1,0 +1,31 @@
+request_id,instruction,intent,baseline_prediction,minimal_prediction,archive_prediction,hybrid_prediction
+REQ000764,"Блин, как проверить сборы за отмену проживания? Можете подсказать?",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ000773,"Да что же это такое, как проверить сборы за отмену проживаня? Нужна подробная информация.",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ000778,Как проерить сборы за отмену проживания? Можете подсказать?,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ000794,Как проверить сборы за омену проживания? Нужна ваша помощь.,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ000808,"Да что же это такое, как проеврить сборы за отмену проживания? Нужна подробная информация.",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ000879,"Блин, как провверить сборы за отмену проживания? Нужна подробная информация.",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ000921,Как проверить сборы за отмеун проживания? Объясните порядок действий.,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ000945,Как проверить сбоыр за отмену проживания? Объясните порядок действий.,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ000963,Как проверить сбоыр за отмену проживания? Как это оформить?,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001045,Как проверить сброы за отмену проживания? Нужна ваша помощь.,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001056,"Чёрт возьми, как провериить сборы за отмену проживания? Объясните порядок действий.",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001088,Как проверить сборы за отмену проживаняи? Нужна подробная информация.,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ001170,"Да что же это такое, как проверить сбооры за отмену проживания? Нужна ваша помощь.",cancellation_fees,cancellation_fees,cancel_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ001177,"Да что же это такое, какая комиссия взимается за отмнеу бронирования? Расскажите, пожалуйста, подробнее.",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001206,"Блин, как проверить соры за отмену проживания? Подскажите, где это можно сделать.",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001227,"Да что же это такое, как проверить сборы за отмеу проживания? Можете подсказать?",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ001229,Как проверить сборы за оттмену проживания? Можете подсказать?,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ001332,"Блин, как проверитть сборы за отмену проживания? Что нужно сделать?",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001349,"Да что же это такое, как проверить сборы за отмену проживания? Объясните порядок действий.",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001352,Как проверить сборы за отемну проживания? Объясните порядок действий.,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ001393,"Блин, как проверить сборы за омену проживания? Поможете разобраться?",cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,check_hotel_prices
+REQ001401,Как провеить сборы за отмену проживания? Нужна ваша помощь.,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001419,Как проверить сбооры за отмену проживания? Как это оформить?,cancellation_fees,cancellation_fees,cancellation_fees,cancellation_fees,cancel_hotel_reservation
+REQ001730,"Да что же это таоке, можно запросить раннее заселение? Где мне найти нужный раздел?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ001761,"Блин, мжоно запросить раннее заселение? Что нужно сделать?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ001771,"Блин, можно запросить раннее заселение? Где мне найтти нужный раздел?",check_in,check_in,check_in,early_check_in_request,early_check_in_request
+REQ001805,"Чёрт возьми, можно запросить раннее заселение? Куда лучеш обратиться?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ002250,Как подлить время выезда? Можете подсказать?,check_out,check_out,check_out,check_out,late_check_out_request
+REQ002421,"Блин, как продлть время выезда? Можете подсказать?",check_out,check_out,check_out,check_out,late_check_out_request
+REQ002706,"Да что же это такое, как продилть время выезда? Объясните порядок действий.",check_out,check_out,check_out,check_out,late_check_out_request

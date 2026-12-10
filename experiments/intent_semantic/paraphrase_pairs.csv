@@ -1,0 +1,61 @@
+pair_id,intent,original,paraphrase,reviewed,provenance
+check_hotel_prices_01,check_hotel_prices,Сколько стоит ночь в стандартном номере?,Назовите цену стандартного номера за сутки.,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_02,check_hotel_prices,Какова стоимость номера на двоих?,Во сколько обойдётся номер для двух гостей?,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_03,check_hotel_prices,Сколько заплачу за три ночи проживания?,Какова общая цена проживания на три ночи?,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_04,check_hotel_prices,Подскажите тариф за сутки в вашем отеле.,Какая у вас суточная стоимость размещения?,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_05,check_hotel_prices,Какая цена одноместного номера?,Сколько стоит разместиться в одноместном номере?,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_06,check_hotel_prices,Сколько стоит семейный номер на выходные?,Во сколько обойдётся семейный номер на субботу и воскресенье?,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_07,check_hotel_prices,Какова стоимость номера с завтраком?,Назовите цену проживания с включённым завтраком.,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_08,check_hotel_prices,Сколько стоит проживание ребёнка на дополнительном месте?,Какой тариф за дополнительное место для ребёнка?,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_09,check_hotel_prices,Какую сумму стоит неделя проживания?,Сколько нужно заплатить за семь ночей?,False,assistant_authored_draft_requires_independent_review
+check_hotel_prices_10,check_hotel_prices,Сколько стоит номер категории люкс?,Подскажите стоимость люкса за ночь.,False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_01,check_hotel_offers,Какие акции сейчас действуют?,Расскажите о текущих специальных предложениях.,False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_02,check_hotel_offers,Есть скидка при долгом проживании?,Предусмотрена акция для длительного размещения?,False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_03,check_hotel_offers,Действуют ли скидки для постоянных гостей?,"Есть ли специальное предложение для тех, кто приезжает повторно?",False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_04,check_hotel_offers,Предлагаете скидки на выходные?,Есть ли акция на проживание в субботу и воскресенье?,False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_05,check_hotel_offers,Есть специальные предложения для семей?,Какие акции доступны семейным гостям?,False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_06,check_hotel_offers,Действуют ли у вас промокоды?,Можно воспользоваться промокодом на проживание?,False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_07,check_hotel_offers,Предусмотрена акция для раннего бронирования?,"Есть скидка, если забронировать заранее?",False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_08,check_hotel_offers,Есть скидки ко дню рождения?,Действует ли специальная акция для именинника?,False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_09,check_hotel_offers,Предлагаете акции на будние дни?,Есть специальные предложения при заезде в будни?,False,assistant_authored_draft_requires_independent_review
+check_hotel_offers_10,check_hotel_offers,Есть сезонные скидки на проживание?,Расскажите о действующих сезонных акциях.,False,assistant_authored_draft_requires_independent_review
+lost_key_01,lost_key,Я потерял ключ от номера.,Не могу найти выданный ключ от комнаты.,False,assistant_authored_draft_requires_independent_review
+lost_key_02,lost_key,Ключ-карта потерялась во время прогулки.,После прогулки обнаружил пропажу карточки от номера.,False,assistant_authored_draft_requires_independent_review
+lost_key_03,lost_key,Я оставил ключ в такси и его не вернули.,"Ключ от жилья уехал с такси, он утрачен.",False,assistant_authored_draft_requires_independent_review
+lost_key_04,lost_key,Потерял связку с ключом от квартиры.,Ключ от квартиры пропал вместе со связкой.,False,assistant_authored_draft_requires_independent_review
+lost_key_05,lost_key,"Не нахожу запасной ключ, кажется потерял.","Похоже, я потерял дополнительный экземпляр ключа.",False,assistant_authored_draft_requires_independent_review
+lost_key_06,lost_key,У меня украли сумку с ключом от номера.,Ключ от комнаты был в украденной сумке.,False,assistant_authored_draft_requires_independent_review
+lost_key_07,lost_key,Карточка от двери выпала из кармана и пропала.,"Я потерял дверную карту, она выпала где-то по дороге.",False,assistant_authored_draft_requires_independent_review
+lost_key_08,lost_key,Ребёнок потерял ключ от комнаты.,"Наш ребёнок не может найти ключ, который ему выдали.",False,assistant_authored_draft_requires_independent_review
+lost_key_09,lost_key,Я утратил ключ от гостевого дома.,Выданный ключ от гестхауса потерялся.,False,assistant_authored_draft_requires_independent_review
+lost_key_10,lost_key,После поездки на пляж ключ от номера пропал.,На пляже потерял ключ от комнаты.,False,assistant_authored_draft_requires_independent_review
+access_problem_01,access_problem,Код от двери не принимается замком.,Замок отклоняет выданный код доступа.,False,assistant_authored_draft_requires_independent_review
+access_problem_02,access_problem,"Ключ у меня, но дверь не открывается.",Не получается открыть дверь имеющимся ключом.,False,assistant_authored_draft_requires_independent_review
+access_problem_03,access_problem,"Карта на месте, но замок её не считывает.","Моя карточка есть, однако считыватель не реагирует.",False,assistant_authored_draft_requires_independent_review
+access_problem_04,access_problem,Электронный замок не включается.,У входной двери не работает электронный замок.,False,assistant_authored_draft_requires_independent_review
+access_problem_05,access_problem,"Не могу попасть внутрь, заело замок.","Дверной замок заклинило, войти невозможно.",False,assistant_authored_draft_requires_independent_review
+access_problem_06,access_problem,Приложение не открывает входную дверь.,Кнопка доступа в приложении не срабатывает.,False,assistant_authored_draft_requires_independent_review
+access_problem_07,access_problem,Домофон не реагирует на код.,"Ввожу код на домофоне, но дверь не отпирается.",False,assistant_authored_draft_requires_independent_review
+access_problem_08,access_problem,"Дверная ручка сломана, открыть не удаётся.",Из-за сломанной ручки не могу войти в квартиру.,False,assistant_authored_draft_requires_independent_review
+access_problem_09,access_problem,Замок мигает красным и не открывает дверь.,"При попытке входа горит красный индикатор, замок закрыт.",False,assistant_authored_draft_requires_independent_review
+access_problem_10,access_problem,Выданный код перестал работать раньше выезда.,"Срок проживания ещё не закончился, но код больше не пускает.",False,assistant_authored_draft_requires_independent_review
+human_agent_01,human_agent,Соедините меня с человеком.,Переведите разговор на живого сотрудника.,False,assistant_authored_draft_requires_independent_review
+human_agent_02,human_agent,Хочу поговорить с администратором вместо бота.,"Пожалуйста, подключите администратора к чату.",False,assistant_authored_draft_requires_independent_review
+human_agent_03,human_agent,Можно переключить меня на оператора?,"Передайте диалог оператору, пожалуйста.",False,assistant_authored_draft_requires_independent_review
+human_agent_04,human_agent,Позовите сотрудника в этот чат.,Хочу продолжить переписку с человеком.,False,assistant_authored_draft_requires_independent_review
+human_agent_05,human_agent,"Не хочу общаться с ботом, нужен человек.",Переключите с автоматического помощника на сотрудника.,False,assistant_authored_draft_requires_independent_review
+human_agent_06,human_agent,Передайте меня хозяину для личного разговора.,"Соедините с владельцем, хочу поговорить лично.",False,assistant_authored_draft_requires_independent_review
+human_agent_07,human_agent,Подключите живого консультанта.,Нужен оператор-человек в этом диалоге.,False,assistant_authored_draft_requires_independent_review
+human_agent_08,human_agent,Хочу общаться напрямую с сотрудником отеля.,Переведите этот чат на персонал отеля.,False,assistant_authored_draft_requires_independent_review
+human_agent_09,human_agent,Прошу передать переписку администратору.,Дальше хочу разговаривать с администратором.,False,assistant_authored_draft_requires_independent_review
+human_agent_10,human_agent,Вы можете позвать человека вместо автоматического ответа?,"Нужен живой ответ, подключите сотрудника.",False,assistant_authored_draft_requires_independent_review
+customer_service_01,customer_service,Где находится стойка службы поддержки гостей?,Подскажите расположение гостевого сервиса.,False,assistant_authored_draft_requires_independent_review
+customer_service_02,customer_service,В какие часы работает служба поддержки?,Какой график у клиентского сервиса отеля?,False,assistant_authored_draft_requires_independent_review
+customer_service_03,customer_service,Какие вопросы решает служба по работе с гостями?,Чем занимается гостевая поддержка?,False,assistant_authored_draft_requires_independent_review
+customer_service_04,customer_service,Как отправить письменное обращение в клиентский сервис?,Каким способом подать заявку в службу поддержки гостей?,False,assistant_authored_draft_requires_independent_review
+customer_service_05,customer_service,Есть ли у гостевой службы адрес электронной почты?,На какую почту написать в службу по работе с гостями?,False,assistant_authored_draft_requires_independent_review
+customer_service_06,customer_service,Работает ли гостевая поддержка ночью?,Доступен ли клиентский сервис в ночное время?,False,assistant_authored_draft_requires_independent_review
+customer_service_07,customer_service,Где посмотреть контакты службы поддержки гостей?,В каком разделе указаны контактные данные гостевого сервиса?,False,assistant_authored_draft_requires_independent_review
+customer_service_08,customer_service,Как проверить статус обращения в поддержку?,"Где узнать, на каком этапе заявка в клиентскую службу?",False,assistant_authored_draft_requires_independent_review
+customer_service_09,customer_service,Есть ли форма обратной связи для гостевой службы?,Можно отправить вопрос клиентскому сервису через форму?,False,assistant_authored_draft_requires_independent_review
+customer_service_10,customer_service,Как быстро служба поддержки рассматривает обращения?,Сколько обычно ждут ответа клиентского сервиса?,False,assistant_authored_draft_requires_independent_review

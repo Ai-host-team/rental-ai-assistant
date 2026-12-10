@@ -1,0 +1,38 @@
+{
+  "task": "escalation",
+  "model_version": "1.0.0",
+  "contract_version": "1",
+  "dataset": "data/processed/escalation_curated_train.csv",
+  "dataset_sha256": "e50515f6d3c24ca28188d708b484299bdb151379a1bb0a79f7fc5dbb71886b81",
+  "algorithm": "TfidfVectorizer(1,1)+LogisticRegression",
+  "hyperparameters": {
+    "C": 0.1,
+    "class_weight": "balanced",
+    "min_df": 2
+  },
+  "input_fields": [
+    "instruction"
+  ],
+  "ignored_fields": [
+    "previous_dialogue",
+    "policy_context"
+  ],
+  "selection_metric": "macro_f1",
+  "selection_protocol": "group_cv",
+  "random_seed": 42,
+  "threshold": 0.5,
+  "labels": {
+    "0": "escalation_not_needed",
+    "1": "escalation_needed"
+  },
+  "python": "3.13.17",
+  "sklearn": "1.9.1",
+  "pandas": "2.3.3",
+  "artifact_files": [
+    "model.joblib",
+    "manifest.json",
+    "metrics.json",
+    "labels.json"
+  ],
+  "experimental_only": true
+}
