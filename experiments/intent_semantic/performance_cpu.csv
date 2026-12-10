@@ -1,0 +1,8 @@
+model,cold_load_seconds,platform,machine,torch_threads,single_p50_ms,single_p95_ms,batch_throughput_per_second,process_peak_ram_mb,ram_scope,device,sample_size,repeats,batch_size,model_version,predictions,offline_verified,single_batch_match,archive_sha256,verified_from_unpacked_archive
+minilm_knn,5.541341749951243,macOS-26.1-arm64-arm-64bit,arm64,4,24.445354531053454,28.38664318551309,203.52318358458191,870.796875,process_lifetime_high_water_mark,cpu,256,3,32,,,,,,
+minilm_logistic,5.539571917033754,macOS-26.1-arm64-arm-64bit,arm64,4,21.603895991574973,24.104949872707948,240.87641682814666,876.453125,process_lifetime_high_water_mark,cpu,256,3,32,,,,,,
+minilm_svc,5.488859000033699,macOS-26.1-arm64-arm-64bit,arm64,4,21.83452050667256,24.358810373814777,243.93003676505916,902.34375,process_lifetime_high_water_mark,cpu,256,3,32,,,,,,
+e5_knn,5.692960874992423,macOS-26.1-arm64-arm-64bit,arm64,4,25.304791517555714,27.740631217602637,222.3152771938705,869.0,process_lifetime_high_water_mark,cpu,256,3,32,,,,,,
+e5_logistic,5.4036129580345005,macOS-26.1-arm64-arm-64bit,arm64,4,21.186521044000983,23.540222668088973,209.36414533649537,898.71875,process_lifetime_high_water_mark,cpu,256,3,32,,,,,,
+e5_svc,5.42522541701328,macOS-26.1-arm64-arm-64bit,arm64,4,21.357416990213096,24.320676759816703,224.82021791959681,892.171875,process_lifetime_high_water_mark,cpu,256,3,32,,,,,,
+e5_archive_logistic,5.997320167021826,macOS-26.1-arm64-arm-64bit,arm64,4,21.108895482029766,23.627695464529097,235.77858414357178,899.140625,process_lifetime_high_water_mark,cpu,256,3,32,1.1.0,"['access_problem', 'store_luggage']",True,True,a7e14e7d4cd82eaef2e45fbbd0e9ca4b2735e24048679579a8800a68a416c57d,True

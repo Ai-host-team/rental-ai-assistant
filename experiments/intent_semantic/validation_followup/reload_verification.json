@@ -1,0 +1,17 @@
+[
+  {
+    "family": "minimal",
+    "validation_rows": 2451,
+    "predictions_identical": true
+  },
+  {
+    "family": "archive",
+    "validation_rows": 2451,
+    "predictions_identical": true
+  },
+  {
+    "family": "hybrid",
+    "validation_rows": 2451,
+    "predictions_identical": true
+  }
+]

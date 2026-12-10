@@ -1,0 +1,34 @@
+{
+  "model": "e5_archive_logistic",
+  "model_version": "1.1.0",
+  "encoder_config": {
+    "model_id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "preprocessing": "archive",
+    "max_length": 128,
+    "prefix": "query: ",
+    "batch_size": 16
+  },
+  "algorithm": "LogisticRegression",
+  "C": 8,
+  "class_weight": null,
+  "normalize": true,
+  "pca": null,
+  "training_split": "intent_train.csv",
+  "validation": {
+    "macro_f1": 0.7160400897815634,
+    "weighted_f1": 0.7244008604774583,
+    "accuracy": 0.7360261117911057
+  },
+  "pipeline_sha256": "2ff68ff981fa561f16dbb3d82674920658ec7e53c40983708ab60240e7094c2d",
+  "training_bundle_sha256": "39d62238fd1ed7138fa915ff19ddbe336021153ec616169ec99fd9071b6e289d",
+  "split_sha256": {
+    "train": "ae1ac8370f25d11428786e779ddabe73496f492092920c712ec7cf8458661051",
+    "validation": "2af702a2ac2709583e242940836ac4d18463853674b1b8301380d32aeb13e9d6",
+    "test": "2b6c6676aaf8da2021df1c3a1b262e743eb83927cec6a4e94bc4197dcb5ab259"
+  },
+  "selection_reason": "User confirmed archive/C=8 after validation-only follow-up",
+  "test_status_at_freeze": "not_evaluated_for_this_configuration",
+  "prior_test_exposure": true,
+  "evaluation_limitation": "The same test was previously evaluated for other configurations; this is reused test diagnostics."
+}
