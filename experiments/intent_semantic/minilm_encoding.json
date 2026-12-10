@@ -1,0 +1,39 @@
+{
+  "dimension": 384,
+  "pooling": {
+    "0": {
+      "transformer_task": "feature-extraction",
+      "modality_config": {
+        "text": {
+          "method": "forward",
+          "method_output_name": "last_hidden_state"
+        }
+      },
+      "module_output_name": "token_embeddings"
+    },
+    "1": {
+      "embedding_dimension": 384,
+      "pooling_mode": "mean",
+      "include_prompt": true
+    }
+  },
+  "device": "mps",
+  "measurements": {
+    "minimal_train": {
+      "encoding_or_cache_seconds": 22.705847791978158,
+      "truncation_rate": 0.0
+    },
+    "minimal_validation": {
+      "encoding_or_cache_seconds": 5.180724082980305,
+      "truncation_rate": 0.0
+    },
+    "raw_train": {
+      "encoding_or_cache_seconds": 25.85495887498837,
+      "truncation_rate": 0.0
+    },
+    "raw_validation": {
+      "encoding_or_cache_seconds": 5.0382867499720305,
+      "truncation_rate": 0.0
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "winner": "e5_archive_logistic",
+  "finalists": [
+    {
+      "encoder": "minilm",
+      "algorithm": "knn",
+      "preprocessing": "minimal",
+      "normalize": true,
+      "pca": 128,
+      "parameters": {
+        "metric": "cosine",
+        "n_neighbors": 3,
+        "weights": "distance"
+      },
+      "phase": "tuning",
+      "macro_f1": 0.6017710012499529,
+      "weighted_f1": 0.5951809075022702,
+      "accuracy": 0.598531211750306,
+      "training_seconds": 0.041034125024452806,
+      "validation_predict_seconds": 0.2055827920557931,
+      "warnings": [],
+      "encoder_config": {
+        "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "preprocessing": "minimal",
+        "max_length": 128,
+        "prefix": "",
+        "batch_size": 16
+      },
+      "stem": "minilm_knn",
+      "cpu_latency_p95_ms": 25.98886062623933,
+      "artifact_bytes": 493833124
+    },
+    {
+      "encoder": "minilm",
+      "algorithm": "logistic",
+      "preprocessing": "minimal",
+      "normalize": false,
+      "pca": null,
+      "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "phase": "tuning",
+      "macro_f1": 0.6684724998490732,
+      "weighted_f1": 0.6627817103582964,
+      "accuracy": 0.6760505915952673,
+      "training_seconds": 0.5495972089702263,
+      "validation_predict_seconds": 0.0008295830339193344,
+      "warnings": [],
+      "encoder_config": {
+        "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "preprocessing": "minimal",
+        "max_length": 128,
+        "prefix": "",
+        "batch_size": 16
+      },
+      "stem": "minilm_logistic",
+      "cpu_latency_p95_ms": 22.062595532042906,
+      "artifact_bytes": 487824090
+    },
+    {
+      "encoder": "minilm",
+      "algorithm": "svc",
+      "preprocessing": "minimal",
+      "normalize": false,
+      "pca": null,
+      "parameters": {
+        "C": 0.25,
+        "class_weight": "balanced"
+      },
+      "phase": "tuning",
+      "macro_f1": 0.6631680378890488,
+      "weighted_f1": 0.6576478264349372,
+      "accuracy": 0.6776825785393716,
+      "training_seconds": 14.985535125015303,
+      "validation_predict_seconds": 0.00369841605424881,
+      "warnings": [],
+      "encoder_config": {
+        "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "preprocessing": "minimal",
+        "max_length": 128,
+        "prefix": "",
+        "batch_size": 16
+      },
+      "stem": "minilm_svc",
+      "cpu_latency_p95_ms": 21.235848136711866,
+      "artifact_bytes": 487917898
+    },
+    {
+      "encoder": "e5",
+      "algorithm": "knn",
+      "preprocessing": "minimal",
+      "normalize": true,
+      "pca": 128,
+      "parameters": {
+        "metric": "cosine",
+        "n_neighbors": 15,
+        "weights": "distance"
+      },
+      "phase": "tuning",
+      "macro_f1": 0.6313186915520689,
+      "weighted_f1": 0.6054505030042258,
+      "accuracy": 0.62749898000816,
+      "training_seconds": 0.04033729201182723,
+      "validation_predict_seconds": 0.4016990829259157,
+      "warnings": [],
+      "encoder_config": {
+        "model_id": "intfloat/multilingual-e5-small",
+        "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "preprocessing": "minimal",
+        "max_length": 128,
+        "prefix": "query: ",
+        "batch_size": 16
+      },
+      "stem": "e5_knn",
+      "cpu_latency_p95_ms": 24.158918706234545,
+      "artifact_bytes": 494326748
+    },
+    {
+      "encoder": "e5",
+      "algorithm": "logistic",
+      "preprocessing": "minimal",
+      "normalize": true,
+      "pca": null,
+      "parameters": {
+        "C": 4.0,
+        "class_weight": null
+      },
+      "phase": "tuning",
+      "macro_f1": 0.6979229475487144,
+      "weighted_f1": 0.7006731974102257,
+      "accuracy": 0.7152182782537739,
+      "training_seconds": 0.8864952080184594,
+      "validation_predict_seconds": 0.002222041948698461,
+      "warnings": [],
+      "encoder_config": {
+        "model_id": "intfloat/multilingual-e5-small",
+        "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "preprocessing": "minimal",
+        "max_length": 128,
+        "prefix": "query: ",
+        "batch_size": 16
+      },
+      "stem": "e5_logistic",
+      "cpu_latency_p95_ms": 20.610574865713716,
+      "artifact_bytes": 488317803
+    },
+    {
+      "encoder": "e5",
+      "algorithm": "svc",
+      "preprocessing": "minimal",
+      "normalize": true,
+      "pca": null,
+      "parameters": {
+        "C": 4.0,
+        "class_weight": "balanced"
+      },
+      "phase": "tuning",
+      "macro_f1": 0.6974181865874651,
+      "weighted_f1": 0.7023973754729419,
+      "accuracy": 0.7148102815177478,
+      "training_seconds": 13.946530541987158,
+      "validation_predict_seconds": 0.00477320805657655,
+      "warnings": [],
+      "encoder_config": {
+        "model_id": "intfloat/multilingual-e5-small",
+        "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "preprocessing": "minimal",
+        "max_length": 128,
+        "prefix": "query: ",
+        "batch_size": 16
+      },
+      "stem": "e5_svc",
+      "cpu_latency_p95_ms": 21.968593838391826,
+      "artifact_bytes": 488411611
+    },
+    {
+      "encoder": "e5",
+      "stem": "e5_archive_logistic",
+      "algorithm": "logistic",
+      "preprocessing": "archive",
+      "normalize": true,
+      "pca": null,
+      "parameters": {
+        "C": 8.0,
+        "class_weight": null
+      },
+      "phase": "validation_followup_frozen",
+      "macro_f1": 0.7160400897815634,
+      "weighted_f1": 0.7244008604774583,
+      "accuracy": 0.7360261117911057,
+      "encoder_config": {
+        "model_id": "intfloat/multilingual-e5-small",
+        "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "preprocessing": "archive",
+        "max_length": 128,
+        "prefix": "query: ",
+        "batch_size": 16
+      },
+      "cpu_latency_p95_ms": 23.627695464529097,
+      "artifact_bytes": 488323002
+    }
+  ],
+  "split_sha256": {
+    "train": "ae1ac8370f25d11428786e779ddabe73496f492092920c712ec7cf8458661051",
+    "validation": "2af702a2ac2709583e242940836ac4d18463853674b1b8301380d32aeb13e9d6",
+    "test": "2b6c6676aaf8da2021df1c3a1b262e743eb83927cec6a4e94bc4197dcb5ab259"
+  },
+  "seed": 42,
+  "selection_metric": "validation_macro_f1_user_confirmed",
+  "model_version": "1.1.0",
+  "prior_test_exposure": true
+}
