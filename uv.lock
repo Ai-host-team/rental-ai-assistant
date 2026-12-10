@@ -1926,6 +1926,7 @@ name = "rental-ai-assistant"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "cloudpickle" },
     { name = "fastapi" },
     { name = "httpx" },
     { name = "joblib" },
@@ -1964,6 +1965,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "cloudpickle", specifier = ">=3.1.2" },
     { name = "fastapi", specifier = ">=0.162.2" },
     { name = "httpx", specifier = ">=0.28.1" },
     { name = "joblib", specifier = ">=1.6.0" },
