@@ -1,0 +1,13 @@
+{
+  "intent": "intent_classical",
+  "intent_alternative": "intent_semantic",
+  "escalation": "escalation",
+  "priority": "priority",
+  "artifacts": {
+    "intent_classical": "artifacts/intent_classical/model.joblib",
+    "intent_semantic": "artifacts/intent_semantic",
+    "escalation": "artifacts/escalation",
+    "priority": "artifacts/priority"
+  },
+  "selection_note": "Семантический Intent выше по validation Macro F1 (0.716 против 0.649 у классического ансамбля), но его энкодер занимает около 488 МБ и в этом дереве не сохранён. Пока артефакт не лежит локально, активным указан классический Intent: его можно сменить в этом файле без правки кода. Priority и escalation загружаются из своих каталогов."
+}
