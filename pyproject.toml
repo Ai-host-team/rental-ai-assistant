@@ -13,7 +13,9 @@ dependencies = [
     "openai>=3.46.0",
     "pandas>=3.1.1",
     "pathlib>=1.0.1",
+    "pydantic>=2,<3",
     "pydantic-settings>=2.16.2",
+    "pyjwt>=2.10,<3",
     "pymorphy3>=2.0.6",
     "pymorphy3-dicts-ru>=2.4.417150.4580142",
     "scikit-learn>=1.9.1",
@@ -32,9 +34,23 @@ contextual-nlp = [
 ]
 
 [dependency-groups]
+# API development without the training stack and notebooks.
+api = [
+    "fastapi",
+    "httpx",
+    "httpx2",
+    "mypy",
+    "pydantic",
+    "pydantic-settings",
+    "pyjwt",
+    "pytest",
+    "ruff",
+    "uvicorn",
+]
 dev = [
     "ipykernel>=7.4.0",
     "jupyterlab>=4.6.6",
+    "mypy>=1.15",
     "nbformat>=5.10,<6",
     "pytest>=9.2.0",
     "ruff>=0.17.4",
@@ -42,3 +58,20 @@ dev = [
 
 [tool.uv.sources]
 ru-core-news-sm = { url = "https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.mypy]
+python_version = "3.12"
+explicit_package_bases = true
+warn_unused_configs = true
+
+[[tool.mypy.overrides]]
+module = ["src.api.*", "tests.api.*"]
+disallow_untyped_defs = true

@@ -7,6 +7,10 @@
 
 ---
 
+## Чекпойнт 4 · FastAPI
+
+[Запуск API, тесты и распределение задач](docs/checkpoint4/CHECKPOINT_4_TEAM_TASKS.md)
+
 ## Паспорт проекта
 
 
