@@ -104,3 +104,47 @@ def test_other_requests_do_not_affect_stats(app: FastAPI, client: TestClient) ->
     client.post("/auth/token", json={})
     client.get("/stats")
     assert app.state.forward_stats.snapshot().total == 0
+
+
+def test_stats_before_first_forward(admin_client: TestClient) -> None:
+    response = admin_client.get("/stats")
+    assert response.status_code == 200
+    assert response.json() == {
+        "total": 0,
+        "by_status": {},
+        "p50_ms": None,
+        "p95_ms": None,
+        "p99_ms": None,
+    }
+
+
+def test_stats_after_forward_requests(
+    app: FastAPI, admin_client: TestClient, repository: Mock, prediction: ForwardResponse
+) -> None:
+    predict = Mock(side_effect=[prediction, ModelUnavailable()])
+    app.dependency_overrides[get_predictor] = lambda: predict
+    payload = {"instruction": "Не работает Wi-Fi"}
+
+    # Начало и конец каждого запроса в наносекундах. Длительности — 10, 20 и 30 мс.
+    times_ns = [0, 10_000_000, 10_000_000, 30_000_000, 30_000_000, 60_000_000]
+    with patch("src.api.middleware.perf_counter_ns", side_effect=times_ns):
+        assert admin_client.post("/forward", json={"instruction": ""}).status_code == 422
+        assert admin_client.post("/forward", json=payload).status_code == 200
+        assert admin_client.post("/forward", json=payload).status_code == 503
+
+    response = admin_client.get("/stats")
+    assert response.status_code == 200
+    assert response.json() == {
+        "total": 3,
+        "by_status": {"200": 1, "422": 1, "503": 1},
+        "p50_ms": 20.0,
+        "p95_ms": 29.0,
+        "p99_ms": 29.8,
+    }
+    assert admin_client.get("/stats").json() == response.json()
+
+
+def test_stats_rejects_unknown_token(client: TestClient) -> None:
+    response = client.get("/stats", headers={"Authorization": "Bearer invalid"})
+    assert response.status_code in {401, 403, 503}
+    assert "by_status" not in response.json()
