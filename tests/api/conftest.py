@@ -10,6 +10,8 @@ from fastapi.testclient import TestClient
 from src.api.core.security import require_admin
 from src.api.main import create_app
 from src.api.repositories.history import HistoryRepository, get_history_repository
+from src.api.schemas.predictions import ForwardResponse, ModelVersions
+from src.ml.decision_engine import RoutingDecision
 
 
 @pytest.fixture
@@ -34,3 +36,16 @@ def repository(app: FastAPI) -> Mock:
     repo = create_autospec(HistoryRepository, instance=True, spec_set=True)
     app.dependency_overrides[get_history_repository] = lambda: repo
     return repo
+
+
+@pytest.fixture
+def prediction() -> ForwardResponse:
+    return ForwardResponse(
+        intent="wifi_problem",
+        category="MAINTENANCE",
+        needs_escalation=1,
+        priority="medium",
+        model_versions=ModelVersions(intent="test", priority="test", escalation="test"),
+        routing=RoutingDecision(action="handoff_staff", reason="model_escalation"),
+        experimental_only=True,
+    )

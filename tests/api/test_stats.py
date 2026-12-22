@@ -1,4 +1,12 @@
+from unittest.mock import Mock, patch
+
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
+
+from src.api.repositories.history import HistoryUnavailable
+from src.api.schemas.predictions import ForwardRequest, ForwardResponse
 from src.api.schemas.stats import StatsResponse
+from src.api.services.inference import ModelUnavailable, get_predictor
 from src.api.services.stats import ForwardStats
 
 
@@ -39,3 +47,60 @@ def test_only_durations_expire_after_1000_responses() -> None:
     assert stats.snapshot() == StatsResponse(
         total=1001, by_status={503: 1, 200: 1000}, p50_ms=501.5, p95_ms=951.05, p99_ms=991.01
     )
+
+
+def test_forward_timing_includes_history(
+    app: FastAPI, client: TestClient, repository: Mock, prediction: ForwardResponse
+) -> None:
+    now_ns = 1_000_000_000
+
+    def predict(request: ForwardRequest) -> ForwardResponse:
+        nonlocal now_ns
+        now_ns += 10_000_000
+        return prediction
+
+    def save(request: ForwardRequest, result: ForwardResponse) -> None:
+        nonlocal now_ns
+        now_ns += 2_500_000
+
+    app.dependency_overrides[get_predictor] = lambda: predict
+    repository.save_prediction.side_effect = save
+    with patch("src.api.middleware.perf_counter_ns", lambda: now_ns):
+        response = client.post("/forward", json={"instruction": "Не работает Wi-Fi"})
+
+    assert response.status_code == 200
+    assert app.state.forward_stats.snapshot() == StatsResponse(
+        total=1, by_status={200: 1}, p50_ms=12.5, p95_ms=12.5, p99_ms=12.5
+    )
+
+
+def test_forward_counts_validation_model_and_storage_errors(
+    app: FastAPI, client: TestClient, repository: Mock, prediction: ForwardResponse
+) -> None:
+    predict = Mock(side_effect=[ModelUnavailable(), prediction])
+    app.dependency_overrides[get_predictor] = lambda: predict
+    repository.save_prediction.side_effect = HistoryUnavailable()
+    payload = {"instruction": "Не работает Wi-Fi"}
+
+    assert client.post("/forward", json={"instruction": " "}).status_code == 422
+    assert client.post("/forward", json=payload).status_code == 503
+    assert client.post("/forward", json=payload).status_code == 503
+    repository.save_prediction.assert_called_once()
+    stats = app.state.forward_stats.snapshot()
+    assert stats.total == 3
+    assert stats.by_status == {422: 1, 503: 2}
+
+
+def test_unhandled_error_counted_once(app: FastAPI, repository: Mock) -> None:
+    app.dependency_overrides[get_predictor] = lambda: Mock(side_effect=RuntimeError())
+    with TestClient(app, raise_server_exceptions=False) as client:
+        assert client.post("/forward", json={"instruction": "Где ключ?"}).status_code == 500
+    assert app.state.forward_stats.snapshot().by_status == {500: 1}
+
+
+def test_other_requests_do_not_affect_stats(app: FastAPI, client: TestClient) -> None:
+    client.get("/info")
+    client.get("/forward")
+    client.post("/auth/token", json={})
+    client.get("/stats")
+    assert app.state.forward_stats.snapshot().total == 0

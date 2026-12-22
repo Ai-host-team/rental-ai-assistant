@@ -3,9 +3,11 @@
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
+from src.api.middleware import ForwardStatsMiddleware
 from src.api.repositories.history import HistoryUnavailable
 from src.api.routers import admin, auth, history, predictions, stats
 from src.api.services.inference import ModelUnavailable
+from src.api.services.stats import ForwardStats
 
 
 async def unavailable(request: Request, exc: Exception) -> JSONResponse:
@@ -18,6 +20,8 @@ def create_app() -> FastAPI:
         title="AI-консьерж",
         description="Классификация обращений гостей и рекомендации по их обработке.",
     )
+    app.state.forward_stats = ForwardStats()
+    app.add_middleware(ForwardStatsMiddleware, stats=app.state.forward_stats)
     app.add_exception_handler(ModelUnavailable, unavailable)
     app.add_exception_handler(HistoryUnavailable, unavailable)
     for module in (predictions, auth, history, admin, stats):
