@@ -1,0 +1,61 @@
+services:
+
+  # Сервис базы данных PostgreSQL
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    # Настройки подключения к базе данных
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rental_api}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-rental_api}
+    # Постоянное хранение данных PostgreSQL
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+
+
+  # Сервис FastAPI
+  api:
+    # Сборка образа из Dockerfile
+    build:
+      context: .
+      target: ${API_BUILD_TARGET:-full}
+
+    restart: unless-stopped
+    env_file:
+      - .env
+
+    # Настройки подключения и авторизации
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-rental_api}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-rental_api}
+
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Set JWT_SECRET_KEY in .env}
+
+      ADMIN_PASSWORD_HASH: ${ADMIN_PASSWORD_HASH:?Set ADMIN_PASSWORD_HASH in .env}
+
+      SKIP_MIGRATIONS: ${SKIP_MIGRATIONS:-false}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  postgres_data:
