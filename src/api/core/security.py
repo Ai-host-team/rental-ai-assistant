@@ -18,7 +18,7 @@ _PASSWORD_SALT_BYTES = 16 # размер случайности для того 
 _PASSWORD_DIGEST_BYTES = 32 # размер результата хеширования в байтах
 _UNAUTHORIZED_HEADERS = {"WWW-Authenticate": "Bearer"} # заголовок ответа при ошибке аутентификации (401)
 
-bearer = HTTPBearer(auto_error=False, bearerFormat="JWT")
+bearer = HTTPBearer(auto_error=False, bearerFormat="JWT", scheme_name="AdminJWT")
 
 
 def hash_password(password: str) -> str:
