@@ -26,4 +26,4 @@ class HistoryPage(BaseModel):
 
 
 class DeletedCount(BaseModel):
-    deleted_count: int
+    deleted_count: int = Field(ge=0, description="Количество удалённых записей", examples=[2])

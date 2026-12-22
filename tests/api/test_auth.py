@@ -1,6 +1,6 @@
 """Автоматические тесты системы JWT-авторизации."""
 
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from unittest.mock import Mock
 from uuid import uuid4
 
@@ -12,45 +12,7 @@ from fastapi.testclient import TestClient
 from src.api.core.config import Settings, get_settings
 from src.api.core.security import hash_password, verify_password
 
-
-# Тестовые данные, не связанные с реальными секретами приложения
-PASSWORD = "a-correct-long-demo-password"
-SIGNING_KEY = "local-test-jwt-secret-with-at-least-32-characters!"
-
-
-@pytest.fixture
-def auth_settings(app: FastAPI) -> Settings:
-    """Создаёт независимую тестовую конфигурацию авторизации."""
-
-    settings = Settings(
-        _env_file=None,
-        admin_username="demo-admin",
-        admin_password_hash=hash_password(PASSWORD),
-        jwt_secret_key=SIGNING_KEY,
-        jwt_expire_minutes=15,
-    )
-
-    # Подменяем рабочую конфигурацию тестовой
-    app.dependency_overrides[get_settings] = lambda: settings
-
-    return settings
-
-
-def _get_token(client: TestClient) -> str:
-    """Получает действительный JWT через HTTP-маршрут."""
-
-    response = client.post(
-        "/auth/token",
-        json={
-            "username": "demo-admin",
-            "password": PASSWORD,
-        },
-    )
-
-    assert response.status_code == 200
-    assert response.json()["token_type"] == "bearer"
-
-    return str(response.json()["access_token"])
+from .auth_helpers import PASSWORD, SIGNING_KEY, IsolatedSettings, get_token
 
 
 def _make_token(
@@ -59,7 +21,7 @@ def _make_token(
 ) -> str:
     """Создаёт JWT с возможностью изменения отдельных claims."""
 
-    now = datetime.now(timezone.utc)
+    now = datetime.now(UTC)
 
     payload: dict[str, object] = {
         "sub": "demo-admin",
@@ -108,7 +70,7 @@ def test_token_issuance_contains_expected_claims(
 ) -> None:
     """Проверяет выдачу JWT и содержимое его claims."""
 
-    token = _get_token(client)
+    token = get_token(client)
 
     payload = jwt.decode(
         token,
@@ -199,8 +161,7 @@ def test_auth_unconfigured_fails_closed(
 ) -> None:
     """Проверяет запрет доступа при отсутствии конфигурации."""
 
-    app.dependency_overrides[get_settings] = lambda: Settings(
-        _env_file=None,
+    app.dependency_overrides[get_settings] = lambda: IsolatedSettings(
         admin_username="admin",
         jwt_secret_key=None,
         admin_password_hash=None,
@@ -258,14 +219,17 @@ def test_protected_routes_require_bearer(
     "invalid_claim",
     ["exp", "nbf", "aud", "iss", "sub"],
 )
+@pytest.mark.parametrize("method", ["GET", "DELETE"])
 def test_invalid_claims_rejected(
     client: TestClient,
     auth_settings: Settings,
+    repository: Mock,
+    method: str,
     invalid_claim: str,
 ) -> None:
     """Проверяет отклонение JWT с некорректными claims."""
 
-    now = datetime.now(timezone.utc)
+    now = datetime.now(UTC)
 
     invalid_values = {
         "exp": now - timedelta(minutes=2),
@@ -280,12 +244,15 @@ def test_invalid_claims_rejected(
         **{invalid_claim: invalid_values[invalid_claim]},
     )
 
-    response = client.get(
+    response = client.request(
+        method,
         "/history",
         headers={"Authorization": f"Bearer {token}"},
     )
 
     assert response.status_code == 401
+    repository.clear_history.assert_not_called()
+    repository.list_predictions.assert_not_called()
 
 
 def test_forged_signature_is_rejected(
@@ -317,9 +284,12 @@ def test_forged_signature_is_rejected(
     assert response.status_code == 401
 
 
+@pytest.mark.parametrize("method", ["GET", "DELETE"])
 def test_non_admin_role_gets_403(
     client: TestClient,
     auth_settings: Settings,
+    repository: Mock,
+    method: str,
 ) -> None:
     """Проверяет запрет доступа для пользователя без прав admin."""
 
@@ -328,12 +298,15 @@ def test_non_admin_role_gets_403(
         role="guest",
     )
 
-    response = client.get(
+    response = client.request(
+        method,
         "/history",
         headers={"Authorization": f"Bearer {token}"},
     )
 
     assert response.status_code == 403
+    repository.clear_history.assert_not_called()
+    repository.list_predictions.assert_not_called()
 
 
 def test_rejected_token_does_not_clear_history(
@@ -363,7 +336,7 @@ def test_valid_token_reaches_history_repository(
     # Имитируем удаление трёх записей из базы данных
     repository.clear_history.return_value = 3
 
-    token = _get_token(client)
+    token = get_token(client)
 
     response = client.delete(
         "/history",

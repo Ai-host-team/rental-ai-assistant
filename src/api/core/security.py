@@ -1,9 +1,9 @@
-"""BASE 3 подключает проверку JWT. До этого доступ закрыт для всех токенов."""
+"""Проверка пароля администратора, выдача и проверка JWT."""
 
 import hashlib
 import hmac
 import secrets
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from typing import Annotated
 
 import jwt
@@ -81,7 +81,7 @@ def create_access_token(settings: Settings, *, subject: str | None = None) -> st
     Создаёт JWT с ограниченным сроком действия
     """
     key = _get_key(settings)
-    now = datetime.now(timezone.utc)
+    now = datetime.now(UTC)
     claims = {
         "sub": subject if subject is not None else settings.admin_username,
         "role": "admin",
