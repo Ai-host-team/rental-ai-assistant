@@ -6,9 +6,8 @@ from fastapi.testclient import TestClient
 
 from src.api.repositories.history import HistoryUnavailable
 from src.api.schemas.history import HistoryPage, HistoryQuery
-from src.api.schemas.predictions import ForwardRequest, ForwardResponse, ModelVersions
+from src.api.schemas.predictions import ForwardRequest, ForwardResponse
 from src.api.services.inference import ModelUnavailable, get_predictor
-from src.ml.decision_engine import RoutingDecision
 
 
 def test_public_info_and_docs(client: TestClient) -> None:
@@ -40,25 +39,18 @@ def test_unknown_token_cannot_delete(client: TestClient, repository: Mock) -> No
     repository.clear_history.assert_not_called()
 
 
-def test_forward(app: FastAPI, client: TestClient, repository: Mock) -> None:
+def test_forward(
+    app: FastAPI, client: TestClient, repository: Mock, prediction: ForwardResponse
+) -> None:
     request = ForwardRequest(instruction="Не работает Wi-Fi")
-    result = ForwardResponse(
-        intent="wifi_problem",
-        category="MAINTENANCE",
-        needs_escalation=1,
-        priority="medium",
-        model_versions=ModelVersions(intent="test", priority="test", escalation="test"),
-        routing=RoutingDecision(action="handoff_staff", reason="model_escalation"),
-        experimental_only=True,
-    )
-    predict = Mock(return_value=result)
+    predict = Mock(return_value=prediction)
     app.dependency_overrides[get_predictor] = lambda: predict
 
     response = client.post("/forward", json={"instruction": request.instruction})
     assert response.status_code == 200
-    assert response.json() == result.model_dump(mode="json")
+    assert response.json() == prediction.model_dump(mode="json")
     predict.assert_called_once_with(request)
-    repository.save_prediction.assert_called_once_with(request, result)
+    repository.save_prediction.assert_called_once_with(request, prediction)
 
 
 def test_model_failure(app: FastAPI, client: TestClient, repository: Mock) -> None:
