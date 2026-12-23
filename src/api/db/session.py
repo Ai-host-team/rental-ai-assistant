@@ -1,21 +1,25 @@
-import os
+from functools import lru_cache
 from collections.abc import Generator
 
-from sqlalchemy import create_engine
+from sqlalchemy import Engine, create_engine
 from sqlalchemy.orm import Session, sessionmaker
 
-# TODO: заменить локальный дефолт на settings.database_url
-DATABASE_URL = os.getenv(
-    "DATABASE_URL",
-    "postgresql+psycopg://app:app@localhost:5432/app",
-)
+from src.api.core.config import get_settings
 
-engine = create_engine(DATABASE_URL, pool_pre_ping=True)
-SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
+@lru_cache
+def get_engine() -> Engine:
+    url = get_settings().database_url
+    if not url:
+        raise RuntimeError("DATABASE_URL is not set")
+    return create_engine(url, pool_pre_ping=True)
 
+
+@lru_cache
+def get_sessionmaker() -> sessionmaker[Session]:
+    return sessionmaker(bind=get_engine(), autoflush=False, autocommit=False)
 
 def get_db() -> Generator[Session, None, None]:
-    session = SessionLocal()
+    session = get_sessionmaker()()
     try:
         yield session
     except Exception:
