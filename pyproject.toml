@@ -3,6 +3,7 @@ name = "rental-ai-assistant"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "alembic>=1.20.1",
     "cloudpickle>=3.1.2",
     "fastapi>=0.162.2",
     "httpx>=0.28.1",
@@ -13,6 +14,7 @@ dependencies = [
     "openai>=3.46.0",
     "pandas>=3.1.1",
     "pathlib>=1.0.1",
+    "psycopg[binary]>=3,<4",
     "pydantic>=2,<3",
     "pydantic-settings>=2.16.2",
     "pyjwt>=2.10,<3",
@@ -22,6 +24,7 @@ dependencies = [
     "seaborn>=0.13.2",
     "sentence-transformers>=3.4,<6",
     "spacy>=3.8,<3.9",
+    "sqlalchemy>=2,<3",
     "torch>=2.6,<3",
     "transformers>=4.46,<5",
     "uvicorn>=0.54.0",
@@ -36,15 +39,18 @@ contextual-nlp = [
 [dependency-groups]
 # API development without the training stack and notebooks.
 api = [
+    "alembic>=1.20.1",
     "fastapi",
     "httpx",
     "httpx2",
     "mypy",
+    "psycopg[binary]>=3.3.10",
     "pydantic",
     "pydantic-settings",
     "pyjwt",
     "pytest",
     "ruff",
+    "sqlalchemy>=2.1.10",
     "uvicorn",
 ]
 dev = [
