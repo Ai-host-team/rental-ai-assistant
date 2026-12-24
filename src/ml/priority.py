@@ -7,21 +7,21 @@
 from __future__ import annotations
 
 import json
-from collections.abc import Sequence
+from collections.abc import Iterable, Sequence
 from pathlib import Path
 
 import joblib
 import numpy as np
 from sklearn.svm import LinearSVC
 
-from .contracts import GuestRequest, Prediction
+from .contracts import GuestRequest, Prediction, ScoreKind
 
 PRIORITY_LABELS = ('low', 'medium', 'high', 'critical')
 DEFAULT_ARTIFACT_DIR = Path(__file__).resolve().parents[2] / 'artifacts' / 'priority'
 MODEL_VERSION = '1.0.0'
 
 
-def compose_parts(values: Sequence[str]) -> str:
+def compose_parts(values: Iterable[str | None]) -> str:
     """Соединяет поля тем же разделителем, что и при обучении."""
     parts = []
     for value in values:
@@ -51,7 +51,7 @@ def compose_request(request: GuestRequest, fields: Sequence[str]) -> str:
     return compose_parts(request_field(request, name) for name in fields)
 
 
-def predicted_scores(pipeline, texts, predicted):
+def predicted_scores(pipeline, texts, predicted) -> tuple[Sequence[float | None], ScoreKind | None]:
     """Оценка предсказанного класса: вероятность либо decision score, без смешивания."""
     predicted = np.asarray(predicted)
     classifier = pipeline.named_steps['clf']

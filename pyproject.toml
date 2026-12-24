@@ -81,3 +81,16 @@ warn_unused_configs = true
 [[tool.mypy.overrides]]
 module = ["src.api.*", "tests.api.*"]
 disallow_untyped_defs = true
+
+# Read the installed ML libraries' source when type stubs or py.typed are absent.
+[[tool.mypy.overrides]]
+module = [
+    "joblib.*",
+    "nltk.*",
+    "pandas.*",
+    "pymorphy3.*",
+    "scipy.*",
+    "sklearn.*",
+    "threadpoolctl",
+]
+follow_untyped_imports = true

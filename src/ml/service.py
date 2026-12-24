@@ -160,19 +160,19 @@ class MLService:
 
 def _load_named(name: str, path: Path):
     if name == 'intent_classical':
-        from .intent_classical import load_model
+        from . import intent_classical
 
-        return load_model(path)
+        return intent_classical.load_model(path)
     if name == 'intent_semantic':
-        from .intent_semantic import load_model
+        from . import intent_semantic
 
-        return load_model(path)
+        return intent_semantic.load_model(path)
     if name == 'escalation':
-        from .escalation import load_model
+        from . import escalation
 
-        return load_model(path)
+        return escalation.load_model(path)
     if name == 'priority':
-        from .priority import load_model
+        from . import priority
 
-        return load_model(path)
+        return priority.load_model(path)
     raise ValueError(f'Неизвестный компонент: {name}')

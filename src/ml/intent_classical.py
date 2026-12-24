@@ -188,8 +188,11 @@ def interactive_predict(model: ClassicalIntentClassifier):
         elapsed = (perf_counter() - start) * 1000
         print(f'Предсказание: {top[0].label}')
         for i, prediction in enumerate(top, start=1):
-            print(f'  {i}. {prediction.label:<30} оценка: {prediction.score:.4f}')
+            score_text = 'нет данных' if prediction.score is None else f'{prediction.score:.4f}'
+            print(f'  {i}. {prediction.label:<30} оценка: {score_text}')
         if len(top) > 1:
-            print(f'Разрыв между двумя лидерами: {top[0].score - top[1].score:.4f}')
+            first_score, second_score = top[0].score, top[1].score
+            if first_score is not None and second_score is not None:
+                print(f'Разрыв между двумя лидерами: {first_score - second_score:.4f}')
         print(f'Время инференса: {elapsed:.2f} мс')
         print('Оценки не являются вероятностями. Классификатор не формирует ответ гостю.')
