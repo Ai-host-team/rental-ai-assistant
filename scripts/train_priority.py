@@ -270,9 +270,7 @@ def load_frames() -> dict[str, pd.DataFrame]:
 
 def eligible(dataset: str, fields: tuple) -> bool:
     """Held-out текст с реконструированным шаблоном правил не выбирает модель."""
-    if dataset in FILLED_DATASETS and LEAKY_FIELDS.intersection(fields):
-        return False
-    return True
+    return not (dataset in FILLED_DATASETS and LEAKY_FIELDS.intersection(fields))
 
 
 def cross_validate(frame: pd.DataFrame, texts: np.ndarray, spec: Spec):
@@ -555,9 +553,9 @@ def main():
         ngram=(1, 3), analyzer='word', C=1.0, class_weight='balanced',
     )
 
-    for name in FIELD_SETS:
+    for name, fields in FIELD_SETS.items():
         evaluate('features', 'safety_core', Spec(
-            algorithm='svc', fields=FIELD_SETS[name], field_set=name,
+            algorithm='svc', fields=fields, field_set=name,
             ngram=(1, 2), C=1.0, class_weight='balanced',
         ))
 
@@ -575,7 +573,6 @@ def main():
     best_representation = max(representation_rows, key=lambda item: (
         item['macro_f1_mean'], item['recall_critical_mean'], -item['dangerous_downgrades'],
     ))
-    tuned_fields = tuple(best_representation['fields'])
     tuned_name = best_representation['field_set']
     tuned_ngram = tuple(best_representation['ngram'])
     tuned_analyzer = best_representation['analyzer']
@@ -603,7 +600,7 @@ def main():
         for spec in family(field_name, ngram, analyzer):
             try:
                 evaluate('algorithms', 'safety_core', spec)
-            except Exception as exc:
+            except (ValueError, FloatingPointError) as exc:
                 print(f'  пропуск {spec.algorithm} {spec.field_set}: {type(exc).__name__}: {exc}')
 
     algorithm_rows = [item for item in results if item['stage'] == 'algorithms' and item['eligible'] and item['algorithm'] != 'dummy']
@@ -723,7 +720,6 @@ def main():
     oof_metrics = priority_metrics(train_labels[core], oof[core.to_numpy()])
     confusion = confusion_matrix(train_labels[core], oof[core.to_numpy()], labels=LABELS)
 
-    diagnostic = {}
     views = {
         'original_validation': load_splits('priority', view='original')['validation'],
         'original_test': load_splits('priority', view='original')['test'],

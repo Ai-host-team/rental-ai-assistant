@@ -2,6 +2,7 @@
 import json
 import subprocess
 import sys
+from itertools import pairwise
 from pathlib import Path
 
 import joblib
@@ -34,7 +35,7 @@ def test_contract_and_top_k(model):
     assert len(top) == 3
     assert top[0] == model.predict(request)
     assert all(p.score_kind == 'decision_function' for p in top)
-    assert all(a.score >= b.score for a, b in zip(top, top[1:]))
+    assert all(a.score >= b.score for a, b in pairwise(top))
     assert len({p.label for p in top}) == 3
 
 

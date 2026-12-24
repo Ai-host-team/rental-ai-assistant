@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import json
+import logging
 from pathlib import Path
 
 import pandas as pd
@@ -14,6 +15,7 @@ from .contracts import GuestRequest, Prediction
 from .datasets import INTENTS, ROOT, read_csv
 from .decision_engine import route
 
+logger = logging.getLogger(__name__)
 CONFIG_PATH = ROOT / 'configs' / 'active_models.json'
 
 
@@ -94,6 +96,7 @@ class MLService:
             priority_prediction = self.priority.predict(request)
             self._check(intent_prediction, escalation_prediction, priority_prediction)
         except Exception as exc:
+            logger.exception('Сбой классификации обращения, требуется ручная проверка')
             return self._failed(request, exc)
         return self._success(request, intent_prediction, escalation_prediction, priority_prediction)
 

@@ -132,8 +132,12 @@ def train_and_export():
         if json.loads(completed.stdout.strip()) != model.predict_labels(sample).tolist():
             raise RuntimeError('Предсказания в новом процессе отличаются.')
         master = ROOT / 'data/samples/data_ai_assistant_v2.csv'
-        commit = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True, text=True)
-        status = subprocess.run(['git', 'status', '--porcelain'], cwd=ROOT, capture_output=True, text=True)
+        commit = subprocess.run(
+            ['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True, text=True, check=False,
+        )
+        status = subprocess.run(
+            ['git', 'status', '--porcelain'], cwd=ROOT, capture_output=True, text=True, check=False,
+        )
         dependencies = dict(selection['dependencies'])
         for name in ('joblib', 'threadpoolctl', 'pymorphy3-dicts-ru'):
             dependencies[name] = version(name)
