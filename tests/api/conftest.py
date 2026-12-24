@@ -7,14 +7,16 @@ import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
+import src.api.main as api_main
 from src.api.core.security import require_admin
-from src.api.main import create_app
 from src.api.repositories.history import HistoryRepository, get_history_repository
 
 
 @pytest.fixture
-def app() -> FastAPI:
-    return create_app()
+def app(monkeypatch: pytest.MonkeyPatch) -> FastAPI:
+    loader = Mock(side_effect=RuntimeError("ML выключен в тестах каркаса"))
+    monkeypatch.setattr(api_main, "load_inference_service", loader)
+    return api_main.create_app()
 
 
 @pytest.fixture

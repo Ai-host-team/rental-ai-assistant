@@ -9,6 +9,10 @@ class HistoryUnavailable(RuntimeError):
 
 
 class HistoryRepository:
+    def check_ready(self) -> None:
+        """BASE 2 проверяет соединение с БД без записи в историю."""
+        raise HistoryUnavailable("Проверка соединения с БД ещё не подключена")
+
     def save_prediction(self, request: ForwardRequest, result: ForwardResponse) -> None:
         raise HistoryUnavailable("Сохранение истории ещё не подключено")
 
