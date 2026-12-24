@@ -3,8 +3,9 @@
 from typing import Annotated
 
 from fastapi import Depends
-from sqlalchemy.orm import Session
 from sqlalchemy import delete, func, select
+from sqlalchemy.exc import SQLAlchemyError
+from sqlalchemy.orm import Session
 
 from src.api.db.models import Prediction
 from src.api.db.session import get_db
@@ -19,7 +20,14 @@ class HistoryUnavailable(RuntimeError):
 class HistoryRepository:
     def __init__(self, session: Session):
         self._session = session
-        
+
+    def check_ready(self) -> None:
+        """Проверить подключение и доступ к таблице даже при пустой истории."""
+        try:
+            self._session.scalar(select(Prediction.id).limit(1))
+        except SQLAlchemyError as exc:
+            raise HistoryUnavailable("История недоступна") from exc
+
     def save_prediction(self, request: ForwardRequest, result: ForwardResponse) -> None:
         prediction = Prediction(
             instruction=request.instruction,

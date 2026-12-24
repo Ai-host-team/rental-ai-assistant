@@ -2,29 +2,71 @@
 
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Request
 
 from src.api.repositories.history import HistoryRepository, get_history_repository
-from src.api.schemas.predictions import ForwardRequest, ForwardResponse, HealthResponse, ServiceInfo
-from src.api.services.inference import Predictor, get_predictor
+from src.api.schemas.predictions import (
+    ForwardRequest,
+    ForwardResponse,
+    HealthResponse,
+    ModelUnavailableResponse,
+    ServiceInfo,
+    UnavailableResponse,
+)
+from src.api.services.inference import (
+    InferenceService,
+    Predictor,
+    get_inference_service,
+    get_predictor,
+)
 
 router = APIRouter(tags=["Предсказания"])
 
 
-@router.get("/info")
-def info() -> ServiceInfo:
+@router.get(
+    "/info",
+    summary="Назначение сервиса и активные модели",
+    responses={503: {"model": UnavailableResponse, "description": "Ошибка конфигурации"}},
+)
+def info(request: Request) -> ServiceInfo:
+    models: list[str] | None = request.app.state.active_models
+    if models is None:
+        raise HTTPException(503, "Конфигурация моделей недоступна")
     return ServiceInfo(
         description="Определяет намерение гостя, приоритет и необходимость эскалации.",
-        models=["intent_classical", "escalation", "priority"],
+        models=models,
     )
 
 
-@router.get("/health", responses={503: {"description": "Сервис ещё не готов"}})
-def health() -> HealthResponse:
-    raise HTTPException(503, "Проверка готовности моделей и БД ещё не подключена")
+@router.get(
+    "/health",
+    summary="Готовность моделей и базы данных",
+    responses={
+        503: {
+            "model": ModelUnavailableResponse | UnavailableResponse,
+            "description": "Модели или хранилище истории недоступны",
+        }
+    },
+)
+def health(
+    service: Annotated[InferenceService, Depends(get_inference_service)],
+    repository: Annotated[HistoryRepository, Depends(get_history_repository)],
+) -> HealthResponse:
+    repository.check_ready()
+    return HealthResponse(status="ready")
 
 
-@router.post("/forward", responses={503: {"description": "Модели или БД недоступны"}})
+@router.post(
+    "/forward",
+    summary="Классифицировать обращение гостя и сохранить результат",
+    description="Маршрут обработки в ответе — рекомендация. Сервис не выполняет действие.",
+    responses={
+        503: {
+            "model": ModelUnavailableResponse | UnavailableResponse,
+            "description": "Модели или хранилище истории недоступны",
+        }
+    },
+)
 def forward(
     request: ForwardRequest,
     predict: Annotated[Predictor, Depends(get_predictor)],

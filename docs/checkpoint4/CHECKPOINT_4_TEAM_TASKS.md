@@ -10,9 +10,9 @@
 UV_PROJECT_ENVIRONMENT=.cache/api-venv uv run --locked --only-group api uvicorn src.api.main:app --reload
 ```
 
-Откройте [Swagger UI](http://127.0.0.1:8000/docs) или выполните `curl http://127.0.0.1:8000/info`. Пока модели и БД не подключены, `/health` и валидный `/forward` возвращают 503. Пустое сообщение даёт 422. Для доступа к `/stats` и `/history` [настройте администратора и JWT](API_SETUP.md) и получите токен через `POST /auth/token`. Без токена защищённые маршруты возвращают 401.
+Откройте [Swagger UI](http://127.0.0.1:8000/docs) или выполните `curl http://127.0.0.1:8000/info`. Маршрут `/info` перечисляет активные модели из конфигурации. Для успешного ответа `/health` и валидного `/forward` нужны загруженные модели и БД с применёнными миграциями. При локальном запуске задайте `DATABASE_URL` для PostgreSQL. Пустое сообщение должно давать 422. Для доступа к `/stats` и `/history` [настройте администратора и JWT](API_SETUP.md) и получите токен через `POST /auth/token`. Без токена защищённые маршруты возвращают 401.
 
-Проверки каркаса не требуют PostgreSQL, артефактов моделей или ключей.
+Для запуска тестов API без PostgreSQL задайте в терминале `export DATABASE_URL=sqlite:///:memory:`. Тесты используют подмены моделей и тестовые ключи.
 
 ```bash
 UV_PROJECT_ENVIRONMENT=.cache/api-venv uv run --locked --only-group api pytest -q tests/api
@@ -72,6 +72,22 @@ uv add --no-sync --group api sqlalchemy alembic "psycopg[binary]"
 
 **Готово, когда** через `/docs` можно классифицировать реальное сообщение и увидеть тот же результат в истории. Повторно обучать модели в обработчике запроса не требуется.
 
+### Подготовка моделей и локальная проверка BASE 1
+
+Каркас и API-тесты можно запускать в отдельном окружении `api`. Для запроса с настоящими классификаторами нужно полное окружение с `contextual-nlp`. Для обучения классической Intent-модели требуется Python 3.12.7. Версии зависимостей эксперимента и текущего `uv.lock` различаются.
+
+```bash
+UV_PROJECT_ENVIRONMENT=.cache/checkpoint4-venv uv sync --locked --python 3.12.7 --group api --extra contextual-nlp
+UV_PROJECT_ENVIRONMENT=.cache/checkpoint4-venv uv run --no-sync python scripts/prepare_api_models.py
+UV_PROJECT_ENVIRONMENT=.cache/checkpoint4-venv uv run --no-sync uvicorn src.api.main:app
+```
+
+Скрипт загружает три активные модели для проверки. При отсутствии артефактов он воспроизводит утверждённые конфигурации `intent_classical` и `priority` без нового подбора. Priority восстанавливается из `experiments/priority/selection.json` и сверяется с сохранёнными предсказаниями на всех 31 строках исходной validation. Версия `1.0.0+local` отличает этот артефакт от исходного файла автора. В `develop` закреплена scikit-learn `1.10.0`, с которой сохранены `escalation` и `priority`. Проверка протокола обучения Intent требует `1.9.1`, поэтому без готового `artifacts/intent_classical/model.joblib` подготовка останавливается на проверке версий.
+
+В Swagger у `/info`, `/health` и `/forward` есть схемы ответов. Ошибка загрузки или предсказания модели даёт `503` с `routing.action = manual_review`. Пустой и некорректный запрос даёт `422`, даже когда модели недоступны.
+
+Для `/health` репозиторий BASE 2 реализует `check_ready()` и выбрасывает `HistoryUnavailable` при сбое соединения. `save_prediction(request, result)` вызывается после успешного инференса. Для проверки полного сценария используйте отдельную PostgreSQL с применённой миграцией и все три модели.
+
 ## 2. Участник BASE 2 — SQLAlchemy, Alembic и история
 
 **Ветка** `feature/database-history`
@@ -128,7 +144,7 @@ uv add --no-sync --group api sqlalchemy alembic "psycopg[binary]"
 | Статистика | Для демонстрации с одним процессом API вести отдельный счётчик и хранить последние 1000 длительностей в памяти. Счётчик учитывает все ответы `/forward` с запуска, включая 422 и 503. Квантили считаются по сохранённому окну, при пустом окне равны `null`. Очистка истории не сбрасывает метрики, перезапуск сбрасывает. | Участник PRO → команда |
 | Ошибки | 200 при успехе, 401 при отсутствии или недействительности токена, 403 при недостатке прав, 422 при ошибке валидации, 503 при недоступности модели или БД. Описать в Swagger применимые к каждому маршруту коды, включая 400 и 404 там, где есть такие сценарии. | Каждый автор маршрута |
 
-**Риск при сборке.** В текущей ветке [конфигурация](../../configs/active_models.json) выбирает `intent_classical`, `escalation` и `priority`. Из этих трёх наборов Git отслеживает только `artifacts/escalation/`. Файлы `intent_classical` и `priority` есть локально и попадают под `.gitignore`. Участник BASE 1 готовит способ получения нужных файлов, участник BASE 3 проверяет их наличие в контейнере. Для словаря категорий `MLService.load()` также читает `data/processed/intent_{train,validation,test}.csv`.
+**Риск при сборке.** В текущей ветке [конфигурация](../../configs/active_models.json) выбирает `intent_classical`, `escalation` и `priority`. Из этих трёх наборов Git отслеживает только `artifacts/escalation/`. Файлы `intent_classical` и `priority` готовятся локально и попадают под `.gitignore`. Участник BASE 1 готовит способ получения нужных файлов, участник BASE 3 проверяет их наличие в контейнере. Для словаря категорий `MLService.load()` также читает `data/processed/intent_{train,validation,test}.csv`.
 
 **Версии моделей.** В `uv.lock` закреплена scikit-learn 1.10.0. С этой версией сохранены модели `priority` и `escalation`. Если модель переобучена в другом окружении, перед приёмкой сверьте версию в её манифесте с `uv.lock`.
 

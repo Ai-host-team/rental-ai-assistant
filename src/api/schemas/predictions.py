@@ -2,7 +2,7 @@
 
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, StringConstraints
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
 from src.ml.contracts import GuestStage, Priority, PropertyType
 from src.ml.decision_engine import RoutingDecision
@@ -13,7 +13,7 @@ NonBlank = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)
 class ForwardRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    instruction: NonBlank
+    instruction: NonBlank = Field(examples=["Не работает Wi-Fi в номере"])
     previous_dialogue: str = ""
     policy_context: str = ""
     property_type: PropertyType | None = None
@@ -45,3 +45,11 @@ class ServiceInfo(BaseModel):
 
 class HealthResponse(BaseModel):
     status: Literal["ready"]
+
+
+class UnavailableResponse(BaseModel):
+    detail: str
+
+
+class ModelUnavailableResponse(UnavailableResponse):
+    routing: RoutingDecision

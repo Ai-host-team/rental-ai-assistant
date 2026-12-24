@@ -9,9 +9,9 @@ from fastapi import FastAPI
 from fastapi.testclient import TestClient
 from pydantic import SecretStr
 
+import src.api.main as api_main
 from src.api.core.config import Settings, get_settings
 from src.api.core.security import hash_password, require_admin
-from src.api.main import create_app
 from src.api.repositories.history import HistoryRepository, get_history_repository
 from src.api.schemas.history import HistoryItem, HistoryPage, HistoryQuery
 from src.api.schemas.predictions import ForwardRequest, ForwardResponse, ModelVersions
@@ -21,8 +21,10 @@ from .auth_helpers import PASSWORD, SIGNING_KEY, IsolatedSettings, get_token
 
 
 @pytest.fixture
-def app() -> FastAPI:
-    return create_app()
+def app(monkeypatch: pytest.MonkeyPatch) -> FastAPI:
+    loader = Mock(side_effect=RuntimeError("ML выключен в тестах каркаса"))
+    monkeypatch.setattr(api_main, "load_inference_service", loader)
+    return api_main.create_app()
 
 
 @pytest.fixture
