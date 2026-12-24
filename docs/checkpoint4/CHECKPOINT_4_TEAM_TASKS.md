@@ -12,7 +12,7 @@ UV_PROJECT_ENVIRONMENT=.cache/api-venv uv run --locked --only-group api uvicorn 
 
 Откройте [Swagger UI](http://127.0.0.1:8000/docs) или выполните `curl http://127.0.0.1:8000/info`. Маршрут `/info` перечисляет активные модели из конфигурации. Для успешного ответа `/health` и валидного `/forward` нужны загруженные модели и БД с применёнными миграциями. При локальном запуске задайте `DATABASE_URL` для PostgreSQL. Пустое сообщение должно давать 422. Для доступа к `/stats` и `/history` [настройте администратора и JWT](API_SETUP.md) и получите токен через `POST /auth/token`. Без токена защищённые маршруты возвращают 401.
 
-Для запуска тестов API без PostgreSQL задайте в терминале `export DATABASE_URL=sqlite:///:memory:`. Тесты используют подмены моделей и тестовые ключи.
+Тесты API можно запускать без PostgreSQL, `DATABASE_URL` и файлов моделей. Они используют тестовые ключи, подмены моделей и временные базы SQLite.
 
 ```bash
 UV_PROJECT_ENVIRONMENT=.cache/api-venv uv run --locked --only-group api pytest -q tests/api

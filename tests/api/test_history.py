@@ -1,21 +1,23 @@
 from __future__ import annotations
 
+from collections.abc import Iterator
 from pathlib import Path
+from typing import Literal
 
 import pytest
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
 from src.api.db.base import Base
-from src.api.db.models import Prediction  # noqa: F401
 from src.api.repositories.history import HistoryRepository
 from src.api.schemas.history import HistoryQuery
 from src.api.schemas.predictions import ForwardRequest, ForwardResponse, ModelVersions
+from src.ml.contracts import Priority
 from src.ml.decision_engine import RoutingDecision
 
 
 @pytest.fixture
-def repo(tmp_path: Path):
+def repo(tmp_path: Path) -> Iterator[HistoryRepository]:
     engine = create_engine(f"sqlite:///{tmp_path / 'test.db'}")
     Base.metadata.create_all(engine)
     session = sessionmaker(bind=engine, autoflush=False, autocommit=False)()
@@ -33,8 +35,8 @@ def make_request(text: str = "Не работает Wi-Fi") -> ForwardRequest:
 def make_result(
     intent: str = "wifi_problem",
     category: str = "MAINTENANCE",
-    needs_escalation: int = 1,
-    priority: str = "medium",
+    needs_escalation: Literal[0, 1] = 1,
+    priority: Priority = "medium",
 ) -> ForwardResponse:
     return ForwardResponse(
         intent=intent,
@@ -148,3 +150,4 @@ def test_clear_history(repo: HistoryRepository) -> None:
 
     assert deleted == 2
     assert repo.list_predictions(HistoryQuery()).total == 0
+    assert repo.clear_history() == 0

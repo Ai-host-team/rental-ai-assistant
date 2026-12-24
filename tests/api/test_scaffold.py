@@ -4,6 +4,7 @@ import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
+from src.api.core.config import Settings
 from src.api.repositories.history import HistoryUnavailable
 from src.api.schemas.history import HistoryPage, HistoryQuery
 from src.api.schemas.predictions import ForwardRequest, ForwardResponse
@@ -80,3 +81,36 @@ def test_storage_failure(admin_client: TestClient, repository: Mock) -> None:
     response = admin_client.get("/history")
     assert response.status_code == 503
     assert "private" not in response.text
+
+
+@pytest.mark.parametrize(
+    "database_url",
+    [None, "invalid-url", "sqlite:///:memory:"],
+    ids=["not-configured", "invalid-url", "missing-table"],
+)
+def test_unavailable_database(
+    app: FastAPI,
+    client: TestClient,
+    auth_settings: Settings,
+    admin_headers: dict[str, str],
+    prediction: ForwardResponse,
+    database_url: str | None,
+) -> None:
+    """Настоящие сессия и репозиторий не должны скрывать ошибки входа и авторизации."""
+    auth_settings.database_url = database_url
+    service = Mock()
+    service.predict.return_value = prediction.model_dump(mode="json")
+    app.state.inference_service = service
+
+    assert client.post("/forward", json={"instruction": " "}).status_code == 422
+    service.predict.assert_not_called()
+    assert client.delete("/history").status_code == 401
+    assert client.get("/health").status_code == 503
+    response = client.post("/forward", json={"instruction": "Где ключ?"})
+    assert response.status_code == 503
+    assert response.json() == {"detail": "История недоступна"}
+    for method in ("GET", "DELETE"):
+        response = client.request(method, "/history", headers=admin_headers)
+        assert response.status_code == 503
+        assert response.json() == {"detail": "История недоступна"}
+    assert client.get("/stats", headers=admin_headers).json()["by_status"] == {"422": 1, "503": 1}
