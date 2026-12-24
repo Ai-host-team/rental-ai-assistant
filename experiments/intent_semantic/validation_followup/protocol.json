@@ -1,0 +1,100 @@
+{
+  "baseline": {
+    "encoder": "e5",
+    "algorithm": "logistic",
+    "preprocessing": "minimal",
+    "normalize": true,
+    "pca": null,
+    "parameters": {
+      "C": 4.0,
+      "class_weight": null
+    },
+    "phase": "tuning",
+    "macro_f1": 0.6979229475487144,
+    "weighted_f1": 0.7006731974102257,
+    "accuracy": 0.7152182782537739,
+    "training_seconds": 0.8864952080184594,
+    "validation_predict_seconds": 0.002222041948698461,
+    "warnings": [],
+    "encoder_config": {
+      "model_id": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "preprocessing": "minimal",
+      "max_length": 128,
+      "prefix": "query: ",
+      "batch_size": 16
+    },
+    "stem": "e5_logistic",
+    "cpu_latency_p95_ms": 20.610574865713716,
+    "artifact_bytes": 488317803
+  },
+  "baseline_reproduced": {
+    "macro_f1": 0.6979229475487144,
+    "weighted_f1": 0.7006731974102257,
+    "accuracy": 0.7152182782537739
+  },
+  "split_sha256": {
+    "train": "ae1ac8370f25d11428786e779ddabe73496f492092920c712ec7cf8458661051",
+    "validation": "2af702a2ac2709583e242940836ac4d18463853674b1b8301380d32aeb13e9d6"
+  },
+  "encoder_config": {
+    "model_id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "preprocessing": "minimal",
+    "max_length": 128,
+    "prefix": "query: ",
+    "batch_size": 16
+  },
+  "device": "cpu",
+  "char_parameters": {
+    "analyzer": "char_wb",
+    "binary": false,
+    "decode_error": "strict",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "max_df": 1.0,
+    "max_features": 50000,
+    "min_df": 2,
+    "ngram_range": [
+      3,
+      5
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null
+  },
+  "vocabulary_size": 25915,
+  "seed": 42,
+  "C_grid": [
+    1,
+    4,
+    8
+  ],
+  "char_weight_grid": [
+    0.5,
+    1,
+    2
+  ],
+  "test_evaluated": false,
+  "primary_model_replaced": false,
+  "cache_sources": {
+    "train": "/Users/leonidbeleckij/Documents/HSE/Year project/rental-ai-assistant/artifacts/intent_semantic/cache/e5/8ab150277c10fcc3d57fb31ab75cd2ba908f64e4c0ffb8cd3d6fac31b6d43c56/embeddings.npy",
+    "validation": "/Users/leonidbeleckij/Documents/HSE/Year project/rental-ai-assistant/artifacts/intent_semantic/cache/e5/f52586d9f70812ef248ac357a2902a41fbdae11ebdc201b70705b05486ec8cee/embeddings.npy"
+  },
+  "preprocessing_version": "1.1.1",
+  "dependencies": {
+    "scikit-learn": "1.9.1",
+    "sentence-transformers": "5.7.0",
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

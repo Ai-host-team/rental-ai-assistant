@@ -138,3 +138,14 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+
+# Data
+!data/
+/data/*
+
+!/data/samples/
+!/data/processed/
+!/data/evaluation/
+
+/data/raw/

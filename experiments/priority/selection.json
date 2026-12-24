@@ -1,0 +1,212 @@
+{
+  "selected": {
+    "stage": "datasets",
+    "dataset": "curated_original_core",
+    "eligible": true,
+    "algorithm": "logreg",
+    "field_set": "instruction_context",
+    "fields": [
+      "instruction",
+      "property_type",
+      "guest_stage",
+      "previous_dialogue",
+      "policy_context"
+    ],
+    "ngram": [
+      1,
+      3
+    ],
+    "analyzer": "word",
+    "min_df": 2,
+    "sublinear_tf": true,
+    "C": 4.0,
+    "class_weight": "balanced",
+    "knn_k": 15,
+    "knn_weights": "distance",
+    "oversample": false,
+    "macro_f1_mean": 0.847422478319122,
+    "macro_f1_std": 0.013153023536184635,
+    "macro_f1_min": 0.8296765760161156,
+    "recall_high_mean": 0.8297872340425533,
+    "recall_high_min": 0.7872340425531915,
+    "recall_critical_mean": 0.9031986531986531,
+    "recall_critical_std": 0.04155010393712087,
+    "recall_critical_min": 0.8444444444444444,
+    "precision_critical_mean": 0.8490608228980322,
+    "dangerous_downgrades": 0,
+    "fit_seconds": 0.472,
+    "per_fold_macro_f1": [
+      0.8514668421198306,
+      0.8611240168214198,
+      0.8296765760161156
+    ],
+    "per_fold_recall_critical": [
+      0.9333333333333333,
+      0.8444444444444444,
+      0.9318181818181818
+    ]
+  },
+  "metrics": {
+    "selection_metric": "macro_f1",
+    "selection_protocol": "group_cv_manifest_3_folds",
+    "selection_rule": [
+      "максимум средней Macro F1 по фолдам 0, 1 и 2",
+      "затем максимум среднего Recall critical",
+      "затем минимум Critical→low/medium",
+      "затем максимум минимальной Macro F1 фолда",
+      "при равенстве предпочтителен Safety Core"
+    ],
+    "excluded_from_selection": "filled dialogue/policy на held-out: реконструированный шаблон решения",
+    "stress_used_for_selection": false,
+    "research_recall_critical_threshold": 0.8,
+    "research_recall_critical_met": true,
+    "published_reference": {
+      "safety_core_group_cv_macro_f1": 0.8352,
+      "safety_core_stress_macro_f1": 0.9357,
+      "safety_core_stress_recall_critical": "21/22",
+      "curated_group_cv_macro_f1": 0.8321,
+      "curated_stress_macro_f1": 0.9434,
+      "curated_stress_recall_critical": "22/22",
+      "stress_recall_high": "20/21"
+    },
+    "selected": {
+      "architecture": "four_class",
+      "dataset": "curated_original_core",
+      "stage": "datasets",
+      "group_cv": {
+        "macro_f1_mean": 0.847422478319122,
+        "macro_f1_std": 0.013153023536184635,
+        "macro_f1_min": 0.8296765760161156,
+        "recall_high_mean": 0.8297872340425533,
+        "recall_critical_mean": 0.9031986531986531,
+        "recall_critical_min": 0.8444444444444444,
+        "precision_critical_mean": 0.8490608228980322,
+        "dangerous_downgrades": 0
+      },
+      "oof": {
+        "macro_f1": 0.8474132384628069,
+        "weighted_f1": 0.9003868962563888,
+        "accuracy": 0.8983708301008534,
+        "recall_high": 0.8297872340425532,
+        "recall_critical": 0.9029850746268657,
+        "precision_critical": 0.8461538461538461,
+        "critical_to_low_or_medium": 0,
+        "critical_predicted": 143,
+        "n_critical": 134,
+        "n": 1289
+      },
+      "threshold": null
+    },
+    "external_after_selection": {
+      "original_validation": {
+        "macro_f1": 0.9814814814814814,
+        "weighted_f1": 0.967741935483871,
+        "accuracy": 0.967741935483871,
+        "recall_high": 1.0,
+        "recall_critical": 1.0,
+        "precision_critical": 1.0,
+        "critical_to_low_or_medium": 0,
+        "critical_predicted": 2,
+        "n_critical": 2,
+        "n": 31,
+        "recall_critical_count": "2/2",
+        "recall_high_count": "2/2"
+      },
+      "original_test": {
+        "macro_f1": 0.8907407407407407,
+        "weighted_f1": 0.9307048984468339,
+        "accuracy": 0.9354838709677419,
+        "recall_high": 0.5,
+        "recall_critical": 1.0,
+        "precision_critical": 1.0,
+        "critical_to_low_or_medium": 0,
+        "critical_predicted": 1,
+        "n_critical": 1,
+        "n": 31,
+        "recall_critical_count": "1/1",
+        "recall_high_count": "1/2"
+      },
+      "complete_validation": {
+        "macro_f1": 0.9814814814814814,
+        "weighted_f1": 0.967741935483871,
+        "accuracy": 0.967741935483871,
+        "recall_high": 1.0,
+        "recall_critical": 1.0,
+        "precision_critical": 1.0,
+        "critical_to_low_or_medium": 0,
+        "critical_predicted": 2,
+        "n_critical": 2,
+        "n": 31,
+        "recall_critical_count": "2/2",
+        "recall_high_count": "2/2"
+      },
+      "complete_test": {
+        "macro_f1": 0.8907407407407407,
+        "weighted_f1": 0.9307048984468339,
+        "accuracy": 0.9354838709677419,
+        "recall_high": 0.5,
+        "recall_critical": 1.0,
+        "precision_critical": 1.0,
+        "critical_to_low_or_medium": 0,
+        "critical_predicted": 1,
+        "n_critical": 1,
+        "n": 31,
+        "recall_critical_count": "1/1",
+        "recall_high_count": "1/2"
+      },
+      "original_stress": {
+        "macro_f1": 0.840052418711085,
+        "weighted_f1": 0.841034604331861,
+        "accuracy": 0.84375,
+        "recall_high": 0.8571428571428571,
+        "recall_critical": 0.9090909090909091,
+        "precision_critical": 0.9523809523809523,
+        "critical_to_low_or_medium": 0,
+        "critical_predicted": 21,
+        "n_critical": 22,
+        "n": 64,
+        "recall_critical_count": "20/22",
+        "recall_high_count": "18/21"
+      },
+      "filled_stress": {
+        "macro_f1": 0.7373677248677248,
+        "weighted_f1": 0.7217013888888888,
+        "accuracy": 0.734375,
+        "recall_high": 0.42857142857142855,
+        "recall_critical": 1.0,
+        "precision_critical": 0.8461538461538461,
+        "critical_to_low_or_medium": 0,
+        "critical_predicted": 26,
+        "n_critical": 22,
+        "n": 64,
+        "recall_critical_count": "22/22",
+        "recall_high_count": "9/21"
+      },
+      "contrasts": {
+        "macro_f1": 0.7827380952380952,
+        "weighted_f1": 0.783068783068783,
+        "accuracy": 0.7777777777777778,
+        "recall_high": 0.8,
+        "recall_critical": 1.0,
+        "precision_critical": 0.75,
+        "critical_to_low_or_medium": 0,
+        "critical_predicted": 4,
+        "n_critical": 3,
+        "n": 36,
+        "recall_critical_count": "3/3",
+        "recall_high_count": "4/5"
+      }
+    },
+    "contrast_pairs": {
+      "n_pairs": 18,
+      "both_correct": 10,
+      "pair_accuracy": 0.5555555555555556
+    },
+    "inference": {
+      "single_ms": 0.456,
+      "batch_32_ms": 2.264,
+      "batch_size": 32
+    },
+    "note": "Опубликованный Group CV Safety Core 0.8352 воспроизводится конфигурацией LinearSVC C=1, word TF-IDF (1, 3), class_weight=balanced на исходных входах. Опубликованный stress Macro F1 этой процедурой не воспроизводится и не использовался для выбора."
+  }
+}

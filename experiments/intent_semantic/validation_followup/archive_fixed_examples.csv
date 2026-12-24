@@ -1,0 +1,31 @@
+request_id,instruction,intent,baseline_prediction,minimal_prediction,archive_prediction,hybrid_prediction
+REQ000412,"Блин, где можно посмотреть мои сета за проживание? Можете подсказать?",invoices,book_hotel,wifi_info,invoices,invoices
+REQ000779,"Блин, как проверить сбоы за отмену проживания? Где мне найти нужный раздел?",cancellation_fees,cancel_hotel_reservation,cancel_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ000821,"Да что же это такое, какая комиссия взимается за отмену бронирования? Нужна подробная информация.",cancellation_fees,cancel_hotel_reservation,cancel_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ000843,Как проверить сбоы за отмену проживания? Что нужно сделать?,cancellation_fees,cancel_hotel_reservation,cancel_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ001129,Как прроверить сборы за отмену проживания? Объясните порядок действий.,cancellation_fees,cancel_hotel_reservation,cancel_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ001292,"Чёрт возьми, как провеирть сборы за отмену проживания? Подскажите, где это можно сделать.",cancellation_fees,change_hotel_reservation,change_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ001372,"Да что же это такое, какая комиссия взимается за отемну бронирования? Поможете разобраться?",cancellation_fees,cancel_hotel_reservation,cancel_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ001395,"Блин, как проерить сборы за отмену проживания? Что нужно сделать?",cancellation_fees,cancel_hotel_reservation,cancel_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ002021,"Можно запросить раннее засеение? Расскажите, пожалуйста, подробнее.",check_in,early_check_in_request,early_check_in_request,check_in,early_check_in_request
+REQ002213,"Как прродлить время выезда? Подскажите, где это можно сделать.",check_out,late_check_out_request,late_check_out_request,check_out,late_check_out_request
+REQ002246,Как прдлить время выезда? Что нужно сделать?,check_out,late_check_out_request,late_check_out_request,check_out,late_check_out_request
+REQ002276,"Чёрт возьми, как продлть время выезда? Нужна ваша помощь.",check_out,late_check_out_request,late_check_out_request,check_out,late_check_out_request
+REQ002555,"Да что же это такое, как продлть время выезда? Подскажите, где это можно сделать.",check_out,late_check_out_request,late_check_out_request,check_out,late_check_out_request
+REQ002563,Как проодлить время выезда? Что нужно сделать?,check_out,late_check_out_request,late_check_out_request,check_out,late_check_out_request
+REQ002586,"Чёрт возьми, как продллить время выезда? Нужна подробная информация.",check_out,late_check_out_request,late_check_out_request,check_out,late_check_out_request
+REQ002633,"Как прдолить время выезда? Подскажите, где это можно сделать.",check_out,late_check_out_request,late_check_out_request,check_out,late_check_out_request
+REQ002687,Как продлть время выезда? Куда лучше обратиться?,check_out,late_check_out_request,check_out,check_out,late_check_out_request
+REQ004063,"Да что же это такое, мне необходима помощь сотрудника, а не бота. Куда лучше обратиться?",human_agent,customer_service,customer_service,human_agent,human_agent
+REQ004265,"Мне необхоидма помощь сотрудника, а не бота. Где мне найти нужный раздел?",human_agent,customer_service,customer_service,human_agent,human_agent
+REQ005955,Где написать отзыв о номере? Нужа ваша помощь.,leave_review,customer_service,leave_review,leave_review,leave_review
+REQ006085,"Да что же это такео, где написать отзыв о номере? Что для этого требуется?",leave_review,customer_service,customer_service,leave_review,leave_review
+REQ006414,"Чёрт возьми, где написать отзыв о номере? Где мне найти нужный раздел?",leave_review,customer_service,customer_service,leave_review,customer_service
+REQ006437,"Чёрт возьми, где написать отзв о номере? Проживание мне понравилось. Подскажите, где это можно сделать.",leave_review,customer_service,customer_service,leave_review,leave_review
+REQ008183,"Чёрт возьми, хочу аннулироваать бронь гостиницы. Как это оформить?",cancel_hotel_reservation,book_hotel,book_hotel,cancel_hotel_reservation,book_hotel
+REQ009107,"Блин, каике удобства доступны проживающим гостям? Как это оформить?",check_hotel_facilities,book_hotel,book_hotel,check_hotel_facilities,book_hotel
+REQ015332,"Чёрт возьми, хочу уточнить условия проживания с животными. Хотелось бы уточнить детали.",bring_pets,pet_issue,pet_issue,bring_pets,bring_pets
+REQ015561,"Чёрт возьми, хочу уточнить условия проижвания с животными. Нужна ваша помощь.",bring_pets,pet_issue,pet_issue,bring_pets,bring_pets
+REQ015567,"Чёрт возьми, хочу уточнить условия проживания с животными. Объясните порядок действий.",bring_pets,pet_issue,pet_issue,bring_pets,bring_pets
+REQ017486,"До приезда осталось несколько дней. Подтверждённая дата внезапно изменилась в системе. Можно подсказать, что делать дальше?",booking_dispute,add_night,add_night,booking_dispute,change_hotel_reservation
+REQ017572,"Хотелось бы связаться с администрацией после выезда. Возможно, оставили книгу и очки на столе. Можно подсказать, что делать дальше? Нам понравилось место, но есть вопрос.",lost_property,leave_review,leave_review,lost_property,leave_review

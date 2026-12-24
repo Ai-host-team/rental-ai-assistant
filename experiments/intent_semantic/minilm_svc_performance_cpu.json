@@ -1,0 +1,16 @@
+{
+  "model": "minilm_svc",
+  "cold_load_seconds": 5.488859000033699,
+  "platform": "macOS-26.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "torch_threads": 4,
+  "single_p50_ms": 21.83452050667256,
+  "single_p95_ms": 24.358810373814777,
+  "batch_throughput_per_second": 243.93003676505916,
+  "process_peak_ram_mb": 902.34375,
+  "ram_scope": "process_lifetime_high_water_mark",
+  "device": "cpu",
+  "sample_size": 256,
+  "repeats": 3,
+  "batch_size": 32
+}

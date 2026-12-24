@@ -1,0 +1,5 @@
+,low,medium,high,critical
+low,756,43,2,5
+medium,15,164,24,5
+high,1,11,117,12
+critical,0,0,13,121

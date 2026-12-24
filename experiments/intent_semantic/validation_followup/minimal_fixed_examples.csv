@@ -1,0 +1,31 @@
+request_id,instruction,intent,baseline_prediction,minimal_prediction,archive_prediction,hybrid_prediction
+REQ002687,Как продлть время выезда? Куда лучше обратиться?,check_out,late_check_out_request,check_out,check_out,late_check_out_request
+REQ003904,"Блин, мне необходима помощь сотрудника, а не бота. Что для этгоо требуется?",human_agent,check_hotel_facilities,human_agent,check_hotel_facilities,human_agent
+REQ005955,Где написать отзыв о номере? Нужа ваша помощь.,leave_review,customer_service,leave_review,leave_review,leave_review
+REQ017817,Пришлите ссылку для обратной связи. Хотелось бы связаться с администрацией после выезда.,leave_review,check_out,leave_review,leave_review,leave_review
+REQ018187,"Нужно учесть стоимость парковки при расчёте бюджета. Где посмотреть схему заезда для машины? Можно подсказать, что делать дальше? Приезжаем поздно вечером.",parking_information,check_hotel_prices,parking_information,parking_information,parking_information
+REQ018377,С моей карты списали оплату дважды. Мне важно сохранить документы в электронном виде.,billing_dispute,invoices,billing_dispute,billing_dispute,billing_dispute
+REQ018442,Можно постирать детские вещи во время проживания? Проверяем список доступных удобств. Мы остановились в гостевом доме. Мы приехали с ребёнком.,laundry_information,child_facilities,laundry_information,laundry_information,check_hotel_facilities
+REQ018677,Заехали только сегодня. Можно ли подъехать на коляске к ресепшену?,accessibility_request,child_facilities,accessibility_request,accessibility_request,child_facilities
+REQ019074,Как сдать апартаменты после проживания? Нужно заранее спланировать уборку и сборы.,check_out,check_in,check_out,check_out,book_hotel
+REQ019872,Добрый вечер. Парковку упоминали при бронировании. На въезде отказала система доступа.,parking_problem,booking_dispute,parking_problem,parking_problem,parking_problem
+REQ020140,Не хотим мешать другим жильцам. Можно ли оставить пакет у двери?,trash_disposal,store_luggage,trash_disposal,trash_disposal,trash_disposal
+REQ020354,Хотим учитывать правила соседей. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,host_event,visitor_rules,visitor_rules,host_event
+REQ020490,Можно ли оставить пакет у двери? Нужно договориться со всеми участниками поездки. Вопрос касается общих помещений.,trash_disposal,store_luggage,trash_disposal,trash_disposal,trash_disposal
+REQ020826,Можно уточнить один момент? Как сдать апартаменты после проживания?,check_out,store_luggage,check_out,check_out,store_luggage
+REQ021513,"Добрый вечер. Договорённости были через приложение. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,booking_dispute,change_hotel_reservation,change_hotel_reservation,change_hotel_reservation
+REQ021794,Нужно договориться со всеми участниками поездки. Не хотим мешать другим жильцам. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,host_event,visitor_rules,visitor_rules,visitor_rules
+REQ022800,С нами будут родственники. Можно ли оставить пакет у двери? Нам важно избежать недоразумений.,trash_disposal,store_luggage,trash_disposal,trash_disposal,trash_disposal
+REQ022895,Добрый вечер. Не хотим мешать другим жильцам. Можно ли оставить пакет у двери? Мы заселились недавно.,trash_disposal,store_luggage,trash_disposal,trash_disposal,trash_disposal
+REQ023101,Подтверждение пришло на электронную почту. Нужно оформить доплнительного проживающего.,extra_guests,invoices,extra_guests,extra_guests,extra_guests
+REQ023203,В холодильнике лежат продукты предыдущих гостей. Проблему обнаружили при осмтре комнаты.,cleaning_problem,pest_complaint,cleaning_problem,cleaning_problem,cleaning_problem
+REQ023221,"Номер заказа есть у меня в почте. Возникли изменения в составе гостей. В нашем номере шумно, хочу сменить комнату.",room_change_request,change_hotel_reservation,room_change_request,room_change_request,room_change_request
+REQ023293,Хочется отдохнуть перед ранним выездом. Из вентиляции доносится сильный гул. Хотелось бы понять порядок действий.,noise_complaint,check_out,noise_complaint,noise_complaint,noise_complaint
+REQ023681,"Возникли изменения в составе гостей. В нашем номере шумно, хочу сменить комнату.",room_change_request,change_hotel_reservation,room_change_request,room_change_request,room_change_request
+REQ023833,Хотим заранее соблюдать правила проживания. Можно ли организовать небольшую встречу без ночёвки? У нас есть небольшие особенности поездки.,visitor_rules,host_event,visitor_rules,visitor_rules,host_event
+REQ023837,Как сдать апартаменты после проживания? Мы оставались на несколько ночей.,check_out,add_night,check_out,check_out,check_out
+REQ023882,Останавливаемся на несколько дней. Можно постирать детские вещи во время проживания? В описании объекта эту информацию не нашли.,laundry_information,child_facilities,laundry_information,laundry_information,check_hotel_facilities
+REQ023992,Мы путешествуем семьёй. Хотим номер с отдельными кроватями вместо одной. Нужна помощь персонала.,room_change_request,linen_request,room_change_request,room_change_request,room_change_request
+REQ024019,В описании объекта эту информацию не нашли. Можно ли готовить горячий ужин самостоятельно? Как лучше поступить? Планируем работать из номера.,kitchen_usage,check_menu,kitchen_usage,kitchen_usage,kitchen_usage
+REQ025103,"На ноутбуке и телефоне ситуация одинаковая. Обновили подключение, но проблема осталась. Подскажите, интернет включён в стоимость?",wifi_info,wifi_problem,wifi_info,wifi_problem,wifi_problem
+REQ025661,"Хотелось бы узнать, где обычно бывают жители. Где купить продукты поздно вечером?",local_recommendation,check_menu,local_recommendation,local_recommendation,local_recommendation

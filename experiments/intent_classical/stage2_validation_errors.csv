@@ -1,0 +1,838 @@
+request_id,instruction,intent,property_type,has_typos,predicted_intent
+REQ000744,"Да что же это такое, какая комиссия взимается за отмену бронирования? Подскажите, где это можно сделать.",cancellation_fees,hotel,0,cancel_hotel_reservation
+REQ000754,"Чёрт возьми, какая комиссия взимается за отмену бронирования? Что нужно сделать?",cancellation_fees,hotel,0,cancel_hotel_reservation
+REQ000764,"Блин, как проверить сборы за отмену проживания? Можете подсказать?",cancellation_fees,hotel,0,check_hotel_prices
+REQ000766,"Блин, какая комиссия взимается за отмену бронирования? Объясните порядок действий.",cancellation_fees,hotel,0,cancel_hotel_reservation
+REQ000769,"Да что же это такое, как проверить сборы за отмену проживания? Можетте подсказать?",cancellation_fees,hotel,1,check_hotel_prices
+REQ000773,"Да что же это такое, как проверить сборы за отмену проживаня? Нужна подробная информация.",cancellation_fees,hotel,1,check_hotel_prices
+REQ000777,"Да что же это такое, как проверить сборы за отмену проживания? Можете пдосказать?",cancellation_fees,hotel,1,check_hotel_prices
+REQ000781,"Чёрт возьми, как проверить сборы за оттмену проживания? Что для этого требуется?",cancellation_fees,hotel,1,check_hotel_reservation
+REQ000790,Какая комиссия взимается за отмену бронирования? Нужна ваша помощь.,cancellation_fees,hotel,0,cancel_hotel_reservation
+REQ000793,Как проверить сборы за отмену проживвания? Поможете разобраться?,cancellation_fees,hotel,1,check_hotel_prices
+REQ000794,Как проверить сборы за омену проживания? Нужна ваша помощь.,cancellation_fees,hotel,1,check_hotel_prices
+REQ000815,Как проверить сборы за отмену проживания? Где мне наайти нужный раздел?,cancellation_fees,hotel,1,check_hotel_prices
+REQ000824,Как проверить сборы за отмену проживания? Хотелось бы уточнить детали.,cancellation_fees,hotel,0,check_hotel_prices
+REQ000849,Как проверить сборы за отмену проживания? Можно уточнить подробности?,cancellation_fees,hotel,0,check_hotel_prices
+REQ000852,Как провеить сборы за отмену проживания? Где мне найти нужный раздел?,cancellation_fees,hotel,1,check_hotel_prices
+REQ000855,"Чёрт воззьми, как проверить сборы за отмену проживания? Что нужно сделать?",cancellation_fees,hotel,1,check_hotel_prices
+REQ000866,"Блин, какая комиссия взимается за отмену бронирования? Поможете разобраться?",cancellation_fees,hotel,0,cancel_hotel_reservation
+REQ000877,"Чёрт возьми, как проверить сборы за отмену проживания? Поможете разобратья?",cancellation_fees,hotel,1,check_hotel_prices
+REQ000879,"Блин, как провверить сборы за отмену проживания? Нужна подробная информация.",cancellation_fees,hotel,1,check_hotel_prices
+REQ000889,"Чёрт возьми, какая кмоиссия взимается за отмену бронирования? Подскажите, пожалуйста.",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ000915,"Чёрт возьми, как проверить сборы за отмену проживания? Подскажите, где это можно сделать.",cancellation_fees,hotel,0,check_hotel_prices
+REQ000916,Как проверить сборы за отмену прроживания? Поможете разобраться?,cancellation_fees,hotel,1,check_hotel_prices
+REQ000921,Как проверить сборы за отмеун проживания? Объясните порядок действий.,cancellation_fees,hotel,1,check_hotel_reservation
+REQ000928,"Да что же это такое, как проверить сборы за отмену проживания? Расскажите, пожалуйста, подробнее.",cancellation_fees,hotel,0,check_hotel_prices
+REQ000933,"Да что же это такое, как проверить сборы за отмену проживания? Поможете разобраться?",cancellation_fees,hotel,0,check_hotel_prices
+REQ000945,Как проверить сбоыр за отмену проживания? Объясните порядок действий.,cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ000960,"Да что же это такое, как проверить сборы за отмену проживания? Что для этого требуется?",cancellation_fees,hotel,0,check_hotel_reservation
+REQ000963,Как проверить сбоыр за отмену проживания? Как это оформить?,cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ000978,"Блин, как проверить сборы за отмену проживания? Хотелось бы уточнить детлаи.",cancellation_fees,hotel,1,check_hotel_prices
+REQ000983,"Чёрт возьми, как проверить сборы за отмену проживания? Нужна ваша помощь.",cancellation_fees,hotel,0,check_hotel_prices
+REQ000995,"Да что же это такое, как проверить сборы за отмену проживания? Где мне найти нужный раздел?",cancellation_fees,hotel,0,check_hotel_prices
+REQ001036,"Какая комиссия взимается за отмнеу бронирования? Подскажите, где это можно сделать.",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001045,Как проверить сброы за отмену проживания? Нужна ваша помощь.,cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001056,"Чёрт возьми, как провериить сборы за отмену проживания? Объясните порядок действий.",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001058,"Блин, как проверить сборы за отмену проживания? Подскажите, пожалуйста.",cancellation_fees,hotel,0,check_hotel_prices
+REQ001075,Какая комиссия взимается за омтену бронирования? Где мне найти нужный раздел?,cancellation_fees,hotel,1,child_facilities
+REQ001088,Как проверить сборы за отмену проживаняи? Нужна подробная информация.,cancellation_fees,hotel,1,check_hotel_prices
+REQ001099,"Чёрт возьми, как проверить сборы за отмену проживания? Нужна подробная информация.",cancellation_fees,hotel,0,check_hotel_prices
+REQ001109,Какая комиссия взимается за отмену бронирования? Где мне найти нужный рааздел?,cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001129,Как прроверить сборы за отмену проживания? Объясните порядок действий.,cancellation_fees,hotel,1,check_hotel_prices
+REQ001136,"Блин, как провреить сборы за отмену проживания? Как это оформить?",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001160,"Блин, как проверить сборы за отмену проживания? Как это оформить?",cancellation_fees,hotel,0,cancel_hotel_reservation
+REQ001163,"Да что же это такое, какая комиссия взимается за отмену бронирования? Как это оформить?",cancellation_fees,hotel,0,cancel_hotel_reservation
+REQ001170,"Да что же это такое, как проверить сбооры за отмену проживания? Нужна ваша помощь.",cancellation_fees,hotel,1,check_hotel_reservation
+REQ001177,"Да что же это такое, какая комиссия взимается за отмнеу бронирования? Расскажите, пожалуйста, подробнее.",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001218,"Да что же это такое, как провериьт сборы за отмену проживания? Хотелось бы уточнить детали.",cancellation_fees,hotel,1,check_hotel_prices
+REQ001227,"Да что же это такое, как проверить сборы за отмеу проживания? Можете подсказать?",cancellation_fees,hotel,1,check_hotel_reservation
+REQ001229,Как проверить сборы за оттмену проживания? Можете подсказать?,cancellation_fees,hotel,1,check_hotel_prices
+REQ001234,Как проверить сборы за отмену проживания? Где мне нйти нужный раздел?,cancellation_fees,hotel,1,check_hotel_prices
+REQ001261,Как проверить сборы за отмену проживнаия? Можете подсказать?,cancellation_fees,hotel,1,check_hotel_prices
+REQ001276,Какая кмоиссия взимается за отмену бронирования? Как это оформить?,cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001292,"Чёрт возьми, как провеирть сборы за отмену проживания? Подскажите, где это можно сделать.",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001308,"Да что же это такое, как проверить сборы за отмену проживания? Куда лучше обратиться?",cancellation_fees,hotel,0,check_hotel_prices
+REQ001314,"Да что же это такое, какая комиссия взимается за отмену бронирования? Можно уточнить подробности?",cancellation_fees,hotel,0,cancel_hotel_reservation
+REQ001332,"Блин, как проверитть сборы за отмену проживания? Что нужно сделать?",cancellation_fees,hotel,1,check_hotel_prices
+REQ001349,"Да что же это такое, как проверить сборы за отмену проживания? Объясните порядок действий.",cancellation_fees,hotel,0,check_hotel_prices
+REQ001352,Как проверить сборы за отемну проживания? Объясните порядок действий.,cancellation_fees,hotel,1,check_hotel_reservation
+REQ001360,"Чёрт возьми, как проверить сборы за отмену проживаняи? Нужна ваша помощь.",cancellation_fees,hotel,1,check_hotel_prices
+REQ001372,"Да что же это такое, какая комиссия взимается за отемну бронирования? Поможете разобраться?",cancellation_fees,hotel,1,check_hotel_reservation
+REQ001373,Как проверить сборы за отмену проживания? Поможете разобрраться?,cancellation_fees,hotel,1,check_hotel_prices
+REQ001393,"Блин, как проверить сборы за омену проживания? Поможете разобраться?",cancellation_fees,hotel,1,check_hotel_reservation
+REQ001395,"Блин, как проерить сборы за отмену проживания? Что нужно сделать?",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001401,Как провеить сборы за отмену проживания? Нужна ваша помощь.,cancellation_fees,hotel,1,check_hotel_prices
+REQ001406,"Блин, как проверить сборы за отменну проживания? Нужна ваша помощь.",cancellation_fees,hotel,1,check_hotel_reservation
+REQ001419,Как проверить сбооры за отмену проживания? Как это оформить?,cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001425,"Чёрт возьми, каакя комиссия взимается за отмену бронирования? Где мне найти нужный раздел?",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001426,"Да что же это такое, как проверить сборы за отмену проживания? Что нужно сделать?",cancellation_fees,hotel,0,check_hotel_prices
+REQ001427,"Чёрт возььми, как проверить сборы за отмену проживания? Куда лучше обратиться?",cancellation_fees,hotel,1,check_hotel_prices
+REQ001446,"Да что же это такое, какая комиссия взимается за отмену бронироавния? Подскажите, пожалуйста.",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001447,"Да что же это такое, какая комиссия вимается за отмену бронирования? Можете подсказать?",cancellation_fees,hotel,1,cancel_hotel_reservation
+REQ001448,Как проверить сборы за отмену проживания? Нжуна ваша помощь.,cancellation_fees,hotel,1,check_hotel_prices
+REQ001453,Как проверить сборы за отменну проживания? Поможете разобраться?,cancellation_fees,hotel,1,check_hotel_prices
+REQ001497,Можно запрросить раннее заселение? Нужна ваша помощь.,check_in,hotel,1,early_check_in_request
+REQ001519,"Чёрт возьми, можно запросить ранннее заселение? Объясните порядок действий.",check_in,hotel,1,early_check_in_request
+REQ001540,"Чёрт возьми, можно запросить раннее заселение? Нужна подробная информация.",check_in,hotel,0,early_check_in_request
+REQ001582,"Да что же это такое, можно запросить раннее заселение? Нужна пордобная информация.",check_in,hotel,1,early_check_in_request
+REQ001594,Можно запросить раннее заселение? Можее подсказать?,check_in,hotel,1,early_check_in_request
+REQ001619,Можно запросить раннее заселение? Объясните поряддок действий.,check_in,hotel,1,early_check_in_request
+REQ001628,Можно заапросить раннее заселение? Поможете разобраться?,check_in,hotel,1,early_check_in_request
+REQ001631,"Чёрт возьми, можно запросить ранннее заселение? Можете подсказать?",check_in,hotel,1,early_check_in_request
+REQ001635,"Да что же это такое, можно запросить раннее заселение? Можете подсказать?",check_in,hotel,0,early_check_in_request
+REQ001637,"Блин, можно запросить раннее заселение? Куда луччше обратиться?",check_in,hotel,1,early_check_in_request
+REQ001679,"Да что же это такое, можно запросить раннее заселение? Объясните порядок действий.",check_in,hotel,0,early_check_in_request
+REQ001684,Можно запросить раннее заселение? Объясните порядок действвий.,check_in,hotel,1,early_check_in_request
+REQ001687,"Можно запросить раннее заселение? Рассажите, пожалуйста, подробнее.",check_in,hotel,1,early_check_in_request
+REQ001697,"Чёрт возьми, можно запросить раннее заселение? Как это оформить?",check_in,hotel,0,early_check_in_request
+REQ001704,"Чёрт возьми, можно запросить ранннее заселение? Расскажите, пожалуйста, подробнее.",check_in,hotel,1,early_check_in_request
+REQ001715,Можно запросить раннее заселение? Где мне наййти нужный раздел?,check_in,hotel,1,early_check_in_request
+REQ001726,"Да что же это такое, можно запросить раннее заеление? Как это оформить?",check_in,hotel,1,early_check_in_request
+REQ001730,"Да что же это таоке, можно запросить раннее заселение? Где мне найти нужный раздел?",check_in,hotel,1,early_check_in_request
+REQ001741,Можно запросить ранне заселение? Нужна ваша помощь.,check_in,hotel,1,early_check_in_request
+REQ001761,"Блин, мжоно запросить раннее заселение? Что нужно сделать?",check_in,hotel,1,early_check_in_request
+REQ001771,"Блин, можно запросить раннее заселение? Где мне найтти нужный раздел?",check_in,hotel,1,early_check_in_request
+REQ001799,Можон запросить раннее заселение? Как это оформить?,check_in,hotel,1,early_check_in_request
+REQ001805,"Чёрт возьми, можно запросить раннее заселение? Куда лучеш обратиться?",check_in,hotel,1,early_check_in_request
+REQ001823,"Да что же это такое, можно запросить раннее заселение? Хотелось бы уточнить детали.",check_in,hotel,0,early_check_in_request
+REQ001842,Можно запросить раннее заселение? Нужнна ваша помощь.,check_in,hotel,1,early_check_in_request
+REQ001869,"Да что же это такое, монжо запросить раннее заселение? Расскажите, пожалуйста, подробнее.",check_in,hotel,1,early_check_in_request
+REQ001882,Можно запросить раннее заеление? Поможете разобраться?,check_in,hotel,1,early_check_in_request
+REQ001893,Можно запросить раннее заселение? Объясните порядок деействий.,check_in,hotel,1,early_check_in_request
+REQ001902,"Можно запросить раннее заселнеие? Расскажите, пожалуйста, подробнее.",check_in,hotel,1,early_check_in_request
+REQ001905,Можно запросить раннее заселенние? Нужна ваша помощь.,check_in,hotel,1,early_check_in_request
+REQ001914,"Блин, можжно запросить раннее заселение? Поможете разобраться?",check_in,hotel,1,early_check_in_request
+REQ001957,"Чёрт возьми, можно запросить раннее заселение? Где мне найти нужный раздел?",check_in,hotel,0,early_check_in_request
+REQ001970,"Чёрт возьми, можно запросить раннее заселение? Объясните порядк действий.",check_in,hotel,1,early_check_in_request
+REQ001971,"Блин, можно запросить раннее заселение? Объясните порядок дейсвий.",check_in,hotel,1,early_check_in_request
+REQ001979,"Блин, можно запросить раннее зааселение? Можете подсказать?",check_in,hotel,1,early_check_in_request
+REQ001998,"Чёрт возьми, можно запросить раннее заселение? Что нужно сделать?",check_in,hotel,0,early_check_in_request
+REQ002008,Можно запроисть раннее заселение? Можете подсказать?,check_in,hotel,1,early_check_in_request
+REQ002013,"Блин, можно запросить раннее заселение? Нжуна подробная информация.",check_in,hotel,1,early_check_in_request
+REQ002021,"Можно запросить раннее засеение? Расскажите, пожалуйста, подробнее.",check_in,hotel,1,early_check_in_request
+REQ002023,"Да что же это такое, можно запросить раннее заселение? Поможете разобраться?",check_in,hotel,0,early_check_in_request
+REQ002024,Можно запросить раннее заселение? Нуна ваша помощь.,check_in,hotel,1,early_check_in_request
+REQ002025,"Чёрт возьми, можно запросить раннее заселение? Хотелось бы уточниить детали.",check_in,hotel,1,early_check_in_request
+REQ002029,"Чёрт возьми, можно запросить раннее заселение? Подскажите, где это можно сделать.",check_in,hotel,0,early_check_in_request
+REQ002054,"Можно запросить раннее заселение? Подскажите, где это можон сделать.",check_in,hotel,1,early_check_in_request
+REQ002062,"Да что же это такое, можно запросить раннее заселение? Куда лучше обратиться?",check_in,hotel,0,early_check_in_request
+REQ002065,"Да что же это такое, можно запросить раннее заселение? Нужна ваша помощь.",check_in,hotel,0,early_check_in_request
+REQ002080,"Да что же это такое, можно запросить раннее заселение? Как это офоримть?",check_in,hotel,1,early_check_in_request
+REQ002101,"Чёрт возьми, можно запросить рннее заселение? Нужна ваша помощь.",check_in,hotel,1,early_check_in_request
+REQ002107,Можно запроситть раннее заселение? Нужна ваша помощь.,check_in,hotel,1,early_check_in_request
+REQ002138,Можно запросить раннее заселение? Объясните порядоок действий.,check_in,hotel,1,early_check_in_request
+REQ002157,Как продлить вреям выезда? Можете подсказать?,check_out,hotel,1,add_night
+REQ002182,"Да что же это такое, как продлить время выезда? Подскажите, где это можнно сделать.",check_out,hotel,1,late_check_out_request
+REQ002188,"Блин, как продлить время выезда? Где мне найти нужный раздел?",check_out,hotel,0,late_check_out_request
+REQ002213,"Как прродлить время выезда? Подскажите, где это можно сделать.",check_out,hotel,1,late_check_out_request
+REQ002232,Как продлить время выезда? Нжна ваша помощь.,check_out,hotel,1,late_check_out_request
+REQ002241,"Блин, как продлить время выезда? Как это офомить?",check_out,hotel,1,add_night
+REQ002246,Как прдлить время выезда? Что нужно сделать?,check_out,hotel,1,late_check_out_request
+REQ002247,Как продлить время выезда? Что нунжо сделать?,check_out,hotel,1,late_check_out_request
+REQ002250,Как подлить время выезда? Можете подсказать?,check_out,hotel,1,late_check_out_request
+REQ002256,Как продлить время выезда? Нужна подробная информмация.,check_out,hotel,1,late_check_out_request
+REQ002257,"Да что же это такое, как продлить время выезад? Что нужно сделать?",check_out,hotel,1,add_night
+REQ002262,"Да что же это такое, как продлить время выезда? Что нужно сделать?",check_out,hotel,0,late_check_out_request
+REQ002272,"Чёрт возьми, как продлить время выезда? Нужна ваша помощь.",check_out,hotel,0,late_check_out_request
+REQ002276,"Чёрт возьми, как продлть время выезда? Нужна ваша помощь.",check_out,hotel,1,late_check_out_request
+REQ002278,Как продлить время выезда? Где мне нйти нужный раздел?,check_out,hotel,1,add_night
+REQ002283,Как продлить время выезда? Что нужно сдделать?,check_out,hotel,1,add_night
+REQ002301,Как продлить время веызда? Нужна ваша помощь.,check_out,hotel,1,add_night
+REQ002318,Как продлить время выезда? Помоете разобраться?,check_out,hotel,1,add_night
+REQ002327,"Как продлить время выезад? Подскажите, где это можно сделать.",check_out,hotel,1,add_night
+REQ002342,Как продлить время выезда? Нужна пдоробная информация.,check_out,hotel,1,late_check_out_request
+REQ002354,Как продлить время выеда? Как это оформить?,check_out,hotel,1,add_night
+REQ002356,Как продлить время выезда? Поможете разобратьяс?,check_out,hotel,1,late_check_out_request
+REQ002357,"Блин, как продлить время выезда? Поможеете разобраться?",check_out,hotel,1,late_check_out_request
+REQ002376,"Как продлить время выезда? Подскажтие, где это можно сделать.",check_out,hotel,1,late_check_out_request
+REQ002393,"Да что же это такое, как продлить время выезад? Как это оформить?",check_out,hotel,1,add_night
+REQ002421,"Блин, как продлть время выезда? Можете подсказать?",check_out,hotel,1,late_check_out_request
+REQ002436,"Как продлить время выезда? Расскажите, пожалуйсат, подробнее.",check_out,hotel,1,late_check_out_request
+REQ002486,Как продлить вреемя выезда? Хотелось бы уточнить детали.,check_out,hotel,1,add_night
+REQ002489,"Блин, как продлиь время выезда? Что нужно сделать?",check_out,hotel,1,late_check_out_request
+REQ002523,"Блин, как продлить время выезда? Обясните порядок действий.",check_out,hotel,1,add_night
+REQ002526,"Чёрт возьми, как продлить время выезда? Как это оформить?",check_out,hotel,0,add_night
+REQ002533,"Блин, как продлить время выезда? Нужна подробная информцаия.",check_out,hotel,1,late_check_out_request
+REQ002534,"Чёрт возьми, как продлить время выезда? Что нужно сделать?",check_out,hotel,0,add_night
+REQ002548,"Чёрт возьми, как продлить время выезда? Поможете разобраться?",check_out,hotel,0,late_check_out_request
+REQ002549,Как продлить время выезда? Где мне найти нужный радзел?,check_out,hotel,1,add_night
+REQ002555,"Да что же это такое, как продлть время выезда? Подскажите, где это можно сделать.",check_out,hotel,1,late_check_out_request
+REQ002563,Как проодлить время выезда? Что нужно сделать?,check_out,hotel,1,late_check_out_request
+REQ002566,"Да что же это такое, как продлить время выезда? Можете подсказать?",check_out,hotel,0,add_night
+REQ002572,"Чёрт возьми, как продлить время выезда? Можете подсказать?",check_out,hotel,0,add_night
+REQ002586,"Чёрт возьми, как продллить время выезда? Нужна подробная информация.",check_out,hotel,1,late_check_out_request
+REQ002591,Как продлить время веызда? Поможете разобраться?,check_out,hotel,1,add_night
+REQ002592,Как пордлить время выезда? Нужна ваша помощь.,check_out,hotel,1,late_check_out_request
+REQ002600,"Блин, как продлить время выезда? Куда лучше обатиться?",check_out,hotel,1,add_night
+REQ002614,Как продлить время выезад? Нужна ваша помощь.,check_out,hotel,1,add_night
+REQ002616,Как продлить времмя выезда? Нужна ваша помощь.,check_out,hotel,1,late_check_out_request
+REQ002617,"Блин, как продлить время выезда? Можтее подсказать?",check_out,hotel,1,add_night
+REQ002620,Как продлить вреемя выезда? Как это оформить?,check_out,hotel,1,add_night
+REQ002633,"Как прдолить время выезда? Подскажите, где это можно сделать.",check_out,hotel,1,late_check_out_request
+REQ002641,"Блин, как продлить время выезда? Расскажите, пожалуйста, подробннее.",check_out,hotel,1,late_check_out_request
+REQ002660,"Чёрт возьи, как продлить время выезда? Расскажите, пожалуйста, подробнее.",check_out,hotel,1,late_check_out_request
+REQ002661,"Блин, как продлить время выезда? Можете подсказзать?",check_out,hotel,1,add_night
+REQ002663,"Как продлить время выезда? Расскажитте, пожалуйста, подробнее.",check_out,hotel,1,late_check_out_request
+REQ002673,"Как продлить время выезда? Подскажиет, где это можно сделать.",check_out,hotel,1,late_check_out_request
+REQ002682,Как продлить время выезда? Хотелось бы уточнить детлаи.,check_out,hotel,1,add_night
+REQ002687,Как продлть время выезда? Куда лучше обратиться?,check_out,hotel,1,late_check_out_request
+REQ002693,"Чёрт возьми, как продлить время выезда? Как это офромить?",check_out,hotel,1,add_night
+REQ002704,"Да что же это такое, как продлить время выезда? Объясните порядок действий.",check_out,hotel,0,late_check_out_request
+REQ002706,"Да что же это такое, как продилть время выезда? Объясните порядок действий.",check_out,hotel,1,late_check_out_request
+REQ002712,"Блин, как продлить время выезда? Объясинте порядок действий.",check_out,hotel,1,add_night
+REQ002721,"Да что же это такое, как продлить время выезда? Нужна подробная информация.",check_out,hotel,0,late_check_out_request
+REQ002729,Как продлить вермя выезда? Поможете разобраться?,check_out,hotel,1,add_night
+REQ002733,"Да что же это такое, как продлить время выезда? Куда лучше обратиться?",check_out,hotel,0,late_check_out_request
+REQ002734,Как продлить время выезда? Нунжа ваша помощь.,check_out,hotel,1,add_night
+REQ002745,"Да что же это такое, как продлить время выезда? Хотелось бы уточнить детали.",check_out,hotel,0,add_night
+REQ002746,Как продлить время выезда? Можеете подсказать?,check_out,hotel,1,add_night
+REQ002748,"Да что же это такое, как продлить время выедза? Подскажите, где это можно сделать.",check_out,hotel,1,add_night
+REQ002750,Как продлиьт время выезда? Нужна ваша помощь.,check_out,hotel,1,late_check_out_request
+REQ002759,"Да что же это такое, как продлить время выезда? Поможете разобраться?",check_out,hotel,0,late_check_out_request
+REQ002761,"Да что же это такое, как продлить время выезда? Нужна ваша помощь.",check_out,hotel,0,late_check_out_request
+REQ002765,"Да что же это такое, как продлить время выезда? Расскажте, пожалуйста, подробнее.",check_out,hotel,1,late_check_out_request
+REQ002788,Как продлить время выезда? Что нужно сделлать?,check_out,hotel,1,add_night
+REQ002793,Как продлить время выезда? Как это офоримть?,check_out,hotel,1,add_night
+REQ002802,Как продлить время выезда? Поожете разобраться?,check_out,hotel,1,add_night
+REQ002810,"Да что же это такое, как продлить вреемя выезда? Подскажите, где это можно сделать.",check_out,hotel,1,late_check_out_request
+REQ002828,"Блин, как пролить время выезда? Как это оформить?",check_out,hotel,1,check_in
+REQ002838,"Блин, как продлить время выезда? Рассскажите, пожалуйста, подробнее.",check_out,hotel,1,late_check_out_request
+REQ002852,"Блин, как продлить время выезда? Хотелось бы уточнтиь детали.",check_out,hotel,1,late_check_out_request
+REQ002853,"Блин, как продлить времмя выезда? Что нужно сделать?",check_out,hotel,1,add_night
+REQ002854,"Как продлить время выезда? Подскажите, где это можно сдеать.",check_out,hotel,1,add_night
+REQ002860,"Чёрт возьми, как продлить время выезда? Подскажите, где это можно сделать.",check_out,hotel,0,late_check_out_request
+REQ002861,Как продлить время выезда? Где мне натйи нужный раздел?,check_out,hotel,1,add_night
+REQ004091,"Мне необходима помощь сотрдуника, а не бота. Нужна ваша помощь.",human_agent,hotel,1,accessibility_request
+REQ005333,Помогите оформить жалоу.,file_complaint,hotel,1,book_parking_space
+REQ005335,Помогите оформить жаолбу. Поможете разобраться?,file_complaint,hotel,1,book_parking_space
+REQ005350,Помогите оформить жлаобу. Куда лучше обратиться?,file_complaint,hotel,1,book_parking_space
+REQ005490,"Блин, помогите оформить жаолбу. Нужна ваша помощь.",file_complaint,hotel,1,book_parking_space
+REQ005584,"Помогите оформить жалбоу. Подскажите, где это можно сделать.",file_complaint,hotel,1,book_parking_space
+REQ005607,"Да что же это такое, помогите оформить жалоу. Можно уточнить подробности?",file_complaint,hotel,1,book_parking_space
+REQ005715,Помогите оформить жлобу. Как это оформить?,file_complaint,hotel,1,book_parking_space
+REQ005801,Помогите оформить жаллобу. Можете подсказать?,file_complaint,hotel,1,book_parking_space
+REQ007480,Хочу аннулировать бронь гостиницы.,cancel_hotel_reservation,hotel,0,book_hotel
+REQ007484,"Чёрт возьми, хочу аннулировать бронь гостинцы. Нужна ваша помощь.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007494,"Да что же это такое, хочу аннулировать бронь гостиницы. Куда луучше обратиться?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007496,"Блин, хочу аннулировать броннь гостиницы. Можете подсказать?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007500,"Да что же это такое, хочу аннулировать бронь гостиницы. Можно уточнить подробности?",cancel_hotel_reservation,hotel,0,book_hotel
+REQ007503,"Блин, хочу аннулировать бронь гостиницы. Где мне найти нужный раздел?",cancel_hotel_reservation,hotel,0,book_hotel
+REQ007507,"Хочу аннулирвоать бронь гостиницы. Подскажите, пожалуйста.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007514,"Блин, хочу аннулировать бронь гостиницы. Что нужно сделать?",cancel_hotel_reservation,hotel,0,book_hotel
+REQ007517,"Да что же это такое, хочу аннулировать бронь гостиницы. Нужна ваша помощь.",cancel_hotel_reservation,hotel,0,book_hotel
+REQ007520,"Хочу аннулировать бронь гостинницы. Подскажите, пожалуйста.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007530,"Чёрт возьми, хочу аннулировать броь гостиницы. Поможете разобраться?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007535,"Блин, хочу аннулировать бронь гостиинцы. Поможете разобраться?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007548,"Чёрт возьми, хочу аннулировать бронь гостиницы. Можете подсказать?",cancel_hotel_reservation,hotel,0,book_hotel
+REQ007554,Хочу аннулировать бронь готсиницы.,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007587,"Блин, хочу аннулировать бронь гостиницы. Что для этого требуется?",cancel_hotel_reservation,hotel,0,book_hotel
+REQ007592,"Блин, хочу аннулировать бронь гостиницы. Поожете разобраться?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007598,Хочу аннулировать броннь гостиницы. Поможете разобраться?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007607,Хочу аннулирвать бронь гостиницы. Как это оформить?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007637,Хочу аннулировать борнь гостиницы. Поможете разобраться?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007648,Хочу аннулировать бронь гостиницы. Можно уточниьт подробности?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007695,"Хочу аннулировать бронь гостницы. Подскажите, пожалуйста.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007704,Хочу аннулировать брноь гостиницы. Поможете разобраться?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007725,"Да что же это такое, хочу аннулриовать бронь гостиницы.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007775,Хочу аннулировать бронь гостиниыц. Что для этого требуется?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007777,"Да что же это такое, хочу аннулировать бронь гостиницы. Как это оформить?",cancel_hotel_reservation,hotel,0,book_hotel
+REQ007781,"Блин, хочу аннулировать бонь гостиницы. Нужна ваша помощь.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007791,"Да что же это такое, хочу аннулировать бронь гостиницы. Поможете разобраться?",cancel_hotel_reservation,hotel,0,book_hotel
+REQ007794,Хочу аннулировать бронь гостиницы. Моете подсказать?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007802,"Блин, хочу аннулировать бронь гостиниы. Нужна ваша помощь.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007816,Хочу аннулировать бронь гостиницы. Нужна ваша поммощь.,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007827,Хочу аннулировать бронь гостиниы. Что нужно сделать?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007833,Хочу аннлуировать бронь гостиницы. Нужна ваша помощь.,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007849,"Да что же это такое, хочу аннулировать бронь гостиинцы. Подскажите, где это можно сделать.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007851,"Чёрт возьми, хочу аннулировать бронь госитницы. Можете подсказать?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007852,"Блин, хочу аннулировать бронь госиницы. Нужна ваша помощь.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007858,"Да что же это такое, хочу аннулировать брнь гостиницы.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007860,Хочу аннулировать бронь гостиницы. Нжна ваша помощь.,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007869,Хочу аннулировать броьн гостиницы. Что нужно сделать?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007877,Хочу аннулировать бронь гостиниицы. Можно уточнить подробности?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007895,"Блин, хочу аннулировать бронь гостиницы. Нужжна ваша помощь.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007896,"Чёрт возьми, хочу аннлуировать бронь гостиницы. Поможете разобраться?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007899,"Блин, хочу аннулировать борнь гостиницы. Нужна ваша помощь.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007908,Хочу аннулировать бронь гостиницы. Помжоете разобраться?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007917,"Блин, хочу аннулировать бронь гсотиницы. Подскажите, пожалуйста.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007921,"Чёрт возьми, хочу аннулировать броьн гостиницы. Можете подсказать?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007937,Хочу аннулировать бронь гостиницы. Объясните порядок действий.,cancel_hotel_reservation,hotel,0,book_hotel
+REQ007940,Хочу аннулировать брноь гостиницы. Как это оформить?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007967,"Блин, хочу аннулировать бронь гостиницы. Можете подскаазать?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ007969,Хочу аннулировать бронь гостиницы. Можете подказать?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ007983,"Блин, хочу аннулировать бронь гостиницы. Что для этгоо требуется?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ008026,Хочу аннулировать бронь гостиницы. Можете пдосказать?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008030,Хочу аннулировать броннь гостиницы. Как это оформить?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008033,"Да что же это такое, хочу аннулировать бронь гостиницы. Подскажите, пожалуйста.",cancel_hotel_reservation,hotel,0,book_hotel
+REQ008074,"Чёрт возьми, хочу аннулиовать бронь гостиницы. Нужна ваша помощь.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ008075,"Блин, хочу аннулировать бронь гостиницы. Куда лучше обратиться?",cancel_hotel_reservation,hotel,0,book_hotel
+REQ008076,Хочу аннулировать бронь гостиницы. Пможете разобраться?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008080,Хочу аннулировать бронь гостиницы. Нужан ваша помощь.,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008084,Хочу аннулировать брронь гостиницы. Можете подсказать?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008095,"Блин, хочу аннулировать борнь гостиницы. Куда лучше обратиться?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ008100,Хочу аннулировать бронь гостиницы. Помможете разобраться?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008101,Хочу аннулировать бронь гостиниыц. Можете подсказать?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008104,"Блин, хочу аннулировать брнь гостиницы. Нужна ваша помощь.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ008116,Хочу аннулировать бронь гостиницы. Поможете разбораться?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008124,"Хочу аннулировать бронь гостиницы. Подскажие, пожалуйста.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ008133,Хочу аннулировать броннь гостиницы. Можно уточнить подробности?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008138,"Блин, хочу аннулировать брронь гостиницы. Подскажите, пожалуйста.",cancel_hotel_reservation,hotel,1,book_hotel
+REQ008149,"Да что же это такое, хочу аннулировать бронь гостиницы. Можете подскаазть?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ008151,Хочу аннулировать бонь гостиницы. Можете подсказать?,cancel_hotel_reservation,hotel,1,book_hotel
+REQ008183,"Чёрт возьми, хочу аннулироваать бронь гостиницы. Как это оформить?",cancel_hotel_reservation,hotel,1,book_hotel
+REQ008191,"Блин, хочу аннулировать бронь гостиницы. Подскажите, где это можно сделать.",cancel_hotel_reservation,hotel,0,book_hotel
+REQ008221,"Чёрт возьми, можно имзенить параметры забронированного номера? Как это оформить?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008235,"Да что же это такое, можно изменить параметры забронированного ноера?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008236,"Чёрт возьми, можно изменить параметры забронированного номера? Подскажите, пожалуйста.",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008269,Можно изменить параметры забронированного номеа? Можете подсказать?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008270,"Да что же это такое, можно изменить параметры забронированного номера? Что для этого требуется?",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008286,Можно изменить параметры забронироованного номера? Поможете разобраться?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008320,"Блин, можно изменить параметры забронированного номера? Мжоно уточнить подробности?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008335,"Чёрт возьми, можно изменить параемтры забронированного номера? Поможете разобраться?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008355,"Да что же это такое, можно изменить параметры забронированного номера? Что нужно сделать?",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008373,Можно измениьт параметры забронированного номера? Поможете разобраться?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008390,"Блин, можно изменитть параметры забронированного номера? Нужна ваша помощь.",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008397,Можно изменить параметры забронированного ноера? Что нужно сделать?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008407,"Блин, можно изменить параметры забронированного номера? Что нужно сделаать?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008408,"Можно изменить параметры забронированного номера? Подскажи, плиз.",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008416,Можно измменить параметры забронированного номера? Поможете разобраться?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008477,"Да что же это такое, можно изменить параметры забронированного номера? Где мне найти нужный раздел?",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008496,"Да что же это такое, можно изменить параметры забронированного ноемра? Можете подсказать?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008502,Можно изменить параметры забронированного номра? Нужна ваша помощь.,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008513,"Чёрт возьми, мжоно изменить параметры забронированного номера? Можете подсказать?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008536,"Да что же это такое, можно изменить параметры забронированного номера? Нужна ваша помощь.",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008541,"Блин, моожно изменить параметры забронированного номера? Подскажите, где это можно сделать.",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008554,"Чёрт возьми, можно изменить параметры забронированного номера? Можно уточнить подробности?",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008602,Можно изменить парамтеры забронированного номера? Поможете разобраться?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008668,"Да что же это такое, можно изменить параметры забронированного номера? Как это оформить?",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008692,Можно изменить параметры забронированного номеар? Поможете разобраться?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008727,Можно изменить параметры забронированного номера? Объясните порядок действий.,change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008738,"Блин, можно изменить параметры забронированного номера? Монжо уточнить подробности?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008747,Можно изменить параметры забронированного номеар? Что нужно сделать?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008758,"Блин, можно изменить параметры забронированного номера? Можете подсказать?",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008766,Можнно изменить параметры забронированного номера?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008802,Можно изменить параметры забронированного нмоера?,change_hotel_reservation,hotel,1,check_hotel_reservation
+REQ008819,Можно изменить парамерты забронированного номера?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008828,"Чёрт возьми, можно изменить пармаетры забронированного номера? Поможете разобраться?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008847,"Можно изменить параметры забронированного номера? Посдкажите, где это можно сделать.",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008867,"Блин, можно изменить параметры забронированного номеар? Можете подсказать?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008868,Можно изменить параметры забронрованного номера? Поможете разобраться?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008890,"Блин, можно изменить параметры забронированного номера? Что для этого треуется?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008892,"Да что же это такое, можно изменить параметры забронированного ноомера? Подскажите, пожалуйста.",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008921,"Чёрт возьми, можно изменить параметры забронированного номера? Как это оформтиь?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008931,"Да что же это такое, можно изменить параметры забронированного номера? Поможете разобраться?",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008944,"Чёрт воьзми, можно изменить параметры забронированного номера? Поможете разобраться?",change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ008956,"Да что же это такое, можно изменить параметры забронированного номера? Куда лучше обратиться?",change_hotel_reservation,hotel,0,cancel_hotel_reservation
+REQ008959,Можно иззменить параметры забронированного номера? Как это оформить?,change_hotel_reservation,hotel,1,cancel_hotel_reservation
+REQ011230,"Да что же это такое, подскажите, где посмотреть заказанный номер. Можете подсакзать?",check_hotel_reservation,hotel,1,check_menu
+REQ011235,"Подскажите, где посмотреть заказанынй номер. Как это оформить?",check_hotel_reservation,hotel,1,book_hotel
+REQ011263,"Блин, подскажите, где посмотреть заказанный номер. Что для этого требуется?",check_hotel_reservation,hotel,0,book_hotel
+REQ011275,"Блин, подскажите, где посмотреть заказанный номре. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ011278,"Блин, подскажите, где посмотреть заказаннйы номер. Поможете разобраться?",check_hotel_reservation,hotel,1,check_menu
+REQ011282,"Да что же это такое, подскажите, где посмотреть заказанный номер. Поможете разобраться?",check_hotel_reservation,hotel,0,check_menu
+REQ011335,"Подскажите, где посмотрть заказанный номер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ011342,"Блин, подскажите, где посмотреть заказанный номер. Как это оформить?",check_hotel_reservation,hotel,0,book_hotel
+REQ011344,"Подскажите, где посммотреть заказанный номер.",check_hotel_reservation,hotel,1,check_menu
+REQ011357,"Подскажите, где посмотреть заказанный номре. Можете подсказать?",check_hotel_reservation,hotel,1,check_menu
+REQ011367,"Чёрт возьми, подскажите, где посмотреть заказанный ноер. Расскажите, пожалуйста, подробнее.",check_hotel_reservation,hotel,1,check_menu
+REQ011392,"Подскажите, где посмтореть заказанный номер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ011423,"Подскажите, где посмотреть заказанный номер. Где мне найти нужный раздел?",check_hotel_reservation,hotel,0,check_menu
+REQ011431,"Да что же это такое, подскажите, где посмотреть заказанный нмоер. Где мне найти нужный раздел?",check_hotel_reservation,hotel,1,check_menu
+REQ011437,"Подскажите, где посмотреть зааказанный номер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ011440,"Чёрт возьми, подскажите, где посмотреть зааказанный номер.",check_hotel_reservation,hotel,1,check_menu
+REQ011451,"Да что же это такое, подскажите, где посмотреть заказанный номер. Мжете подсказать?",check_hotel_reservation,hotel,1,check_menu
+REQ011454,"Блин, подскажите, где посмотреть заказанный номер. Объясните порядок действий.",check_hotel_reservation,hotel,0,check_menu
+REQ011468,"Чёрт возьми, подскажите, где посмотреть заказанный ноемр. Как это оформить?",check_hotel_reservation,hotel,1,check_menu
+REQ011469,"Блин, подскажите, где посмотреть заказанный номер. Можете подсказзать?",check_hotel_reservation,hotel,1,check_menu
+REQ011487,"Подскажие, где посмотреть заказанный номер. Поможете разобраться?",check_hotel_reservation,hotel,1,check_menu
+REQ011489,"Блин, подскажите, где посмотреть заказанный ноомер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ011512,"Чёрт возьми, подскажите, где посмотреть закаазнный номер. Можно уточнить подробности?",check_hotel_reservation,hotel,1,check_menu
+REQ011522,"Подскажите, где посомтреть заказанный номер. Поможете разобраться?",check_hotel_reservation,hotel,1,book_hotel
+REQ011529,"Подскажите, где помсотреть заказанный номер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ011540,"Подскажите, где посмотреть заказаанный номер. Поможете разобраться?",check_hotel_reservation,hotel,1,check_menu
+REQ011548,"Подскажите, где посмотреть заказанный номер. Можете подсазать?",check_hotel_reservation,hotel,1,check_menu
+REQ011577,"Подскажите, где посмотреть заказанный номер. Нужна ваша помоь.",check_hotel_reservation,hotel,1,check_menu
+REQ011583,"Подскажите, где посмотреть заказанный номер. Поможете разобратсья?",check_hotel_reservation,hotel,1,check_menu
+REQ011591,"Да что же это такое, подскажите, где посмотреть заказанный номер. Что нужно сделать?",check_hotel_reservation,hotel,0,check_menu
+REQ011594,"Подскажите, где посмотреть заказанный номер. Можно уточнить подробности?",check_hotel_reservation,hotel,0,check_menu
+REQ011599,"Подскажите, где посмотреть заказанный номер. Нужна подробная информация.",check_hotel_reservation,hotel,0,check_menu
+REQ011604,"Да что же это таке, подскажите, где посмотреть заказанный номер.",check_hotel_reservation,hotel,1,check_menu
+REQ011613,"Чёрт возьми, подскажите, где посмотреть заказанный номер. Можете подсказать?",check_hotel_reservation,hotel,0,check_menu
+REQ011614,"Чёрт возьми, подскажите, где поссмотреть заказанный номер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ011617,"Подсккажите, где посмотреть заказанный номер. Поможете разобраться?",check_hotel_reservation,hotel,1,check_menu
+REQ011620,"Блин, подскажите, где посмотреть заказанный номер. Где мне найти нужнйы раздел?",check_hotel_reservation,hotel,1,check_menu
+REQ011635,"Блин, подскажите, где посмтреть заказанный номер. Можете подсказать?",check_hotel_reservation,hotel,1,check_menu
+REQ011641,"Чёрт возьми, подскажите, где посмотреть заказанный номер. Подскажите, где это можно сделать.",check_hotel_reservation,hotel,0,check_menu
+REQ011648,"Подскажите, где посмотреть заказанный номер. Подскажите, пожалуйста.",check_hotel_reservation,hotel,0,check_menu
+REQ011665,"Чёрт возьми, подскажите, где посмотреть заказанный нмоер. Можете подсказать?",check_hotel_reservation,hotel,1,check_menu
+REQ011666,"Подскажите, где посмотреть заказанный ноер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ011727,"Подсккажите, где посмотреть заказанный номер. Куда лучше обратиться?",check_hotel_reservation,hotel,1,check_menu
+REQ011744,"Подскажите, где посмотртеь заказанный номер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,book_hotel
+REQ011762,"Подскажите, где посмотреть заказанный ноер. Поможете разобраться?",check_hotel_reservation,hotel,1,check_menu
+REQ011767,"Подскажите, где посмотреть заказанный ноемр. Поможете разобраться?",check_hotel_reservation,hotel,1,check_menu
+REQ011778,"Блин, посдкажите, где посмотреть заказанный номер. Поможете разобраться?",check_hotel_reservation,hotel,1,book_hotel
+REQ011787,"Подскажите, где посмотреть заказанный номер. Подскажите, где это мжоно сделать.",check_hotel_reservation,hotel,1,check_menu
+REQ011790,"Блин, подскажите, где посмотреть заказанный нмер. Можете подсказать?",check_hotel_reservation,hotel,1,check_menu
+REQ011799,"Блин, подскажите, где помотреть заказанный номер. Можете подсказать?",check_hotel_reservation,hotel,1,check_menu
+REQ011801,"Блин, подскажите, где посмотреть заказанный номер. Расскажите, плиз, подробнее.",check_hotel_reservation,hotel,0,check_menu
+REQ011806,"Подскажите, где посмотреть заказанный номер. Поможете разобарться?",check_hotel_reservation,hotel,1,check_menu
+REQ011813,"Да что же это такое, подскажите, где посмотрееть заказанный номер. Как это оформить?",check_hotel_reservation,hotel,1,book_hotel
+REQ011826,"Подскажите, где посмотерть заказанный номер. Можно уточнить подробности?",check_hotel_reservation,hotel,1,check_menu
+REQ011836,"Чёрт возьми, подскажите, где посмотреть заказанный номер. Хотелось бы уточнить детали.",check_hotel_reservation,hotel,0,check_menu
+REQ011860,"Да что же это такое, подскжите, где посмотреть заказанный номер. Можете подсказать?",check_hotel_reservation,hotel,1,check_menu
+REQ011861,"Блин, подскажите, где посмотреть закаазанный номер. Поможете разобраться?",check_hotel_reservation,hotel,1,book_hotel
+REQ011866,"Да что же это такое, подскажите, где посмотреть заказанный номер. Нужна ваша помощь.",check_hotel_reservation,hotel,0,check_menu
+REQ011872,"Чёрт возми, подскажите, где посмотреть заказанный номер. Что нужно сделать?",check_hotel_reservation,hotel,1,book_hotel
+REQ011875,"Да что же это такое, подскажите, где посмотреть заказанный номер. Расскажите, пожалуйста, подробнее.",check_hotel_reservation,hotel,0,check_menu
+REQ011886,"Да что же это такое, подскажите, где посмотреть заказанный номер. Подскажите, где это можжно сделать.",check_hotel_reservation,hotel,1,check_menu
+REQ011896,"Подскажите, где посмотреть заказанный номер. Поможете разорбаться?",check_hotel_reservation,hotel,1,check_menu
+REQ011914,"Подскажите, где посмотреть заказаннйы номер. Хотелось бы уточнить детали.",check_hotel_reservation,hotel,1,check_menu
+REQ011920,"Блин, подскажтие, где посмотреть заказанный номер.",check_hotel_reservation,hotel,1,check_menu
+REQ011923,"Подскажите, где посмотреть заказанный нмер. Нужна ваша помощь.",check_hotel_reservation,hotel,1,check_menu
+REQ017344,"Подскажите, пожалуйста. Останавливаемся на несколько дней. Есть ли отдельная полка в холодильнике для номера?",kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ017361,Останавливаемся на несколько дней. Плита не реагирует на нажатия. Нужна помощь персонала.,appliance_problem,guesthouse,0,medical_emergency
+REQ017369,"Возможно, оставили книгу и очки на столе.",lost_property,hotel,0,cleaning_problem
+REQ017381,Можно получить свежий комплект простыней?,linen_request,apartment,0,additional_towels
+REQ017401,Есть ли отдельная полка в холодильнике для номера? Мы остановились в гостевом доме.,kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ017415,"Привет! После поездки не могу найти наушники, могли остаться у вас.",lost_property,hotel,0,lost_key
+REQ017449,Проверяем список доступных удобств. Плита не реагирует на нажатия.,appliance_problem,guesthouse,0,medical_emergency
+REQ017452,"Изменились планы на поездку. Бронирование подтеврждено, однако заселиться невозможно.",booking_dispute,hotel,1,room_change_request
+REQ017465,"Подскажите, пожалуйста. Хотелось бы уточнить до заселения. Есть ли у вас стиральная машина?",check_hotel_facilities,guesthouse,0,laundry_information
+REQ017469,Хотим пользоваться оборудованием аккуратно. Есть ли высокий стул в общей столовой? К кому можно обратиться? У нас есть особые бытовые потребности.,child_facilities,guesthouse,0,kitchen_usage
+REQ017474,Где прочитать правила по шуму для гостей?,quiet_hours,apartment,0,visitor_rules
+REQ017486,"До приезда осталось несколько дней. Подтверждённая дата внезапно изменилась в системе. Можно подсказать, что делать дальше?",booking_dispute,apartment,0,room_change_request
+REQ017494,Хотим избежать ожидания возле входа. Как получить доступ в квартиру после подтверждения брони?,check_in,guesthouse,0,access_problem
+REQ017506,"Номер заказа есть у меня в почте. Нужно оформить дополнительного проживающего. Пожалуйста, помогите.",extra_guests,apartment,0,change_hotel_reservation
+REQ017534,Добрый вечер. Есть ли утюг и гладильная доска?,laundry_information,hotel,0,check_hotel_facilities
+REQ017543,С нами пожилой родственник. Есть ли высокий стул в общей столовой? У нас есть особые бытовые потребности.,child_facilities,apartment,0,kitchen_usage
+REQ017565,В номере не нашли инструкцию. Можно попросить номер на первом этаже? Хотелось бы понять порядок действий.,accessibility_request,hotel,0,room_change_request
+REQ017600,"На ноутбуке и телефоне ситуация одинаковая. Подскажите, интернет включён в стоимость?",wifi_info,hotel,0,wifi_problem
+REQ017644,Добрый день. Плита не реагирует на нажатия.,appliance_problem,apartment,0,medical_emergency
+REQ017653,Планируем работать из номера. В номере предусмотрена защита на розетках?,child_facilities,guesthouse,0,power_outage
+REQ017655,Где купить продукты поздно вечером? Автомобиля с собой нет.,local_recommendation,apartment,0,kitchen_usage
+REQ017665,"Проверяем список доступных удобств. Есть ли у вас стиральная машина? Можно подсказать, что делать дальше?",check_hotel_facilities,hotel,0,laundry_information
+REQ017680,"Хотим остаться в квартире до вечера, это возможно?",late_check_out_request,apartment,0,safety_incident
+REQ017694,В номере предусмотрена защита на розетках? Останавливаемся на несколько дней.,child_facilities,hotel,0,power_outage
+REQ017701,Предпочитаем передвигаться пешком. Как добраться до центра общественным транспортом?,local_recommendation,guesthouse,0,shuttle_service
+REQ017710,Полотенца при заселении оказались несвежими. Мы пока не распаковали вещи.,cleaning_problem,apartment,0,additional_towels
+REQ017719,Заехали только сегодня. В описании объекта эту информацию не нашли. Можно попросить номер на первом этаже?,accessibility_request,apartment,0,room_change_request
+REQ017726,С нами будут родственники. Можно ли оставить пакет у двери?,trash_disposal,guesthouse,0,parking_information
+REQ017735,На въезде отказала система доступа. Планируем заселиться на выходных.,parking_problem,guesthouse,0,access_problem
+REQ017787,"Даты указаны в полученном подтверждении. Подтверждённая дата внезапно изменилась в системе. Сообщите, что делать дальше.",booking_dispute,guesthouse,0,cancel_hotel_reservation
+REQ017796,"Нужно понять, что взять с собой. Плита не реагирует на нажатия. Хотелось бы понять порядок действий. Хотелось бы уточнить до заселения.",appliance_problem,apartment,0,medical_emergency
+REQ017817,Пришлите ссылку для обратной связи. Хотелось бы связаться с администрацией после выезда.,leave_review,guesthouse,0,lost_property
+REQ017839,"Вечером шлагбаум не открывается, мы у ворот.",parking_problem,apartment,0,access_problem
+REQ017840,Есть ли отдельная полка в холодильнике для номера? Заехали только сегодня. Проверяем список доступных удобств.,kitchen_usage,apartment,0,check_hotel_facilities
+REQ017852,"Дверь заклинило, зайти внутрь невозможно.",access_problem,guesthouse,0,safety_incident
+REQ017859,Вопрос касается общих помещений. Добрый вечер. В памятке гостя не нашли ответа. Где прочитать правила по шуму для гостей?,quiet_hours,guesthouse,0,visitor_rules
+REQ017876,"Добырй вечер. Мы будем рядом в 11:00, получится войти?",early_check_in_request,guesthouse,1,local_recommendation
+REQ017890,В номере предусмотрена защита на розетках? В описании объекта эту информацию не нашли.,child_facilities,guesthouse,0,check_hotel_facilities
+REQ017922,Здравствуйте. Нужно оформить дополнительного проживающего.,extra_guests,guesthouse,0,add_night
+REQ017932,Хотим заранее поннять условия. На въезде отказала система доступа.,parking_problem,hotel,1,access_problem
+REQ017941,"Заехали только сегодня. Можно попросить номер на первом этаже? Надеюсь, это получится решить.",accessibility_request,hotel,0,room_change_request
+REQ017980,"Подскажите, пожалуйста. Останавливаемся на несколько дней. Есть ли высокий стул в общей столовой?",child_facilities,apartment,0,kitchen_usage
+REQ017991,Добрый вечер. На панели никаких понятных сообщений. Температура в квартире заметно ниже обычной. Ночью температура резко изменилась.,heating_problem,apartment,0,air_conditioning_problem
+REQ017997,"Мы будем рядом в 11:00, получится войти? Путешествуем с ребёнком.",early_check_in_request,apartment,0,local_recommendation
+REQ017998,Останавливаемся на несколько дней. В описании объекта эту информацию не нашли. Есть ли у вас стиральная машина? Как лучше поступить?,check_hotel_facilities,guesthouse,0,laundry_information
+REQ018005,"Здравствуйте. Пробовали подключиться несколько раз. Wi-Fi подключается, но сайты не открываются.",wifi_problem,apartment,0,wifi_info
+REQ018015,"В номере не нашли инструкцию. Нужно понять, что взять с собой. Посудомоечная машина не сливает воду.",appliance_problem,guesthouse,0,kitchen_usage
+REQ018045,"Хочу узнать, осталось ли свободное место на завтра.",book_parking_space,apartment,0,check_hotel_facilities
+REQ018061,Из вентиляции доносится сильный гул.,noise_complaint,apartment,0,smell_complaint
+REQ018070,Есть возможность получить доступ к кватрире утром?,early_check_in_request,apartment,1,late_check_out_request
+REQ018082,"В комнате слабый сигнал. Wi-Fi подключается, но сайты не открываются.",wifi_problem,guesthouse,0,wifi_info
+REQ018109,"Мы приехали на собственной машине. Хочу узнать, осталось ли свободное место на заввтра. Хотим заранее понять условия.",book_parking_space,guesthouse,1,parking_problem
+REQ018123,"Номер заказа есть у меня в почте. У нас изменилось время приезда, обновите информацию. Даты указаны в полученном подтверждении. Пишу по квартире, которую мы сняли.",change_hotel_reservation,apartment,0,booking_dispute
+REQ018159,Обращаемся сразу после обнаружения. Полотенца при заселении оказались несвежими.,cleaning_problem,apartment,0,additional_towels
+REQ018161,"У нас ночной рейс и много вещей. Нам нужно заранее постротиь маршрут от вокзала. Мы будем рядом в 11:00, получится войти?",early_check_in_request,apartment,1,check_in
+REQ018178,"Вопрос возник во время проживания. Есть ли интернет в общей зоне? Подскажите, как лучше поступить.",wifi_info,apartment,0,wifi_problem
+REQ018179,С нами пожилой родственник. В номере предусмотрена защита на розетках?,child_facilities,apartment,0,power_outage
+REQ018192,Здравствуйте. Ночью температура резко изменилась. Температура в квартире заметно ниже обычной.,heating_problem,guesthouse,0,air_conditioning_problem
+REQ018198,Можно уточнить один момент? Можно ли подъехать на коляске к ресепшену?,accessibility_request,hotel,0,parking_information
+REQ018216,"На ноутбуке и теелфоне ситуация одинаковая. Wi-Fi подключается, но сайты не открываются.",wifi_problem,apartment,1,wifi_info
+REQ018221,Где купить продукты поздно вечером?,local_recommendation,hotel,0,kitchen_usage
+REQ018275,Мы не знаем местные правила стоянки. На въезде отказала система доступа.,parking_problem,apartment,0,parking_information
+REQ018282,В памятке гостя не нашли ответа. Можно ли оставить пакет у двери?,trash_disposal,apartment,0,visitor_rules
+REQ018338,У нас есть особые бытовые потребности. Плита не реагирует на нажатия. В описании объекта эту информацию не нашли.,appliance_problem,guesthouse,0,accessibility_request
+REQ018378,"Нужно детское одеяло, к кому обратиться?",linen_request,apartment,0,child_facilities
+REQ018394,Хотим пользоваться оборудованием аккуратно. Есть ли высокий стул в общей столовой?,child_facilities,hotel,0,kitchen_usage
+REQ018432,Можно получить документ с суммой и датами проживания? Мы уже выехали и сейчас проверяем документы.,invoices,hotel,0,billing_dispute
+REQ018440,"Подскажите, интернет включён в стоимость? В комнате слабый сигнал. Нужно отправить рабочие документы.",wifi_info,hotel,0,wifi_problem
+REQ018475,Есть ли у вас стиральная машина? Планируем работать из номера.,check_hotel_facilities,apartment,0,laundry_information
+REQ018544,"Пришлите ссылку для обратной связи. Нам понравилось место, но есть ворпос.",leave_review,hotel,1,lost_property
+REQ018545,Есть ли высокий стул в общей столовой?,child_facilities,hotel,0,kitchen_usage
+REQ018574,Из соседнего номера слышна шумная вечеринка.,noise_complaint,apartment,0,safety_incident
+REQ018591,"На панели никаких понятных сообщений. Температура в квартире заметно ниже обычной. Можно подсказать, что делать дальше?",heating_problem,guesthouse,0,air_conditioning_problem
+REQ018623,Ситуация мешает пользоваться помещением. Полотенца при заселении оказались несвежими. Нам важно решить вопрос до вечера.,cleaning_problem,hotel,0,additional_towels
+REQ018693,Есть ли отдельные места для гостей с инвалидностью?,book_parking_space,hotel,0,accessibility_request
+REQ018699,"Добрый вечер. Вопрос возник во время проживания. Подскажите, интернет включён в стоимость?",wifi_info,hotel,0,wifi_problem
+REQ018726,"Изменились планы на поездку. Мы путешествуем семьёй. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,apartment,0,booking_dispute
+REQ018738,Нам важно избежать недоразумений. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,apartment,0,host_event
+REQ018784,Где посмотреть схему заезда для машины?,parking_information,hotel,0,early_check_in_request
+REQ018790,Как забрать доставку из общей зоны? Что можете посоветовать?,delivery_access,apartment,0,local_recommendation
+REQ018802,Есть фотографии состояния помещения. Полотенца при заселении оказались несвежими.,cleaning_problem,guesthouse,0,additional_towels
+REQ018860,Обогреватель не включается после проверки розетки.,heating_problem,hotel,0,appliance_problem
+REQ018866,Где посмотреть схему заезда для машины? У нас два автомобиля.,parking_information,guesthouse,0,local_recommendation
+REQ018879,На въезде отказала система доступа. Мы приехали на собственной машине.,parking_problem,hotel,0,parking_information
+REQ018914,Нужна помощь с уборкой после ребёнка. Нужна помощь персонала.,cleaning_request,apartment,0,cleaning_problem
+REQ018960,"Пробовали открыть дверь несколько раз. Уезжали на экскурсию и забыли, куда положили ключ. У нас не получается попасть внутрь самостоятельно.",lost_key,hotel,0,access_problem
+REQ018981,Оплата была проведена банковской картой. Можно получить документ с суммой и датами проживания? Хотелось бы понять порядок действий. Бронирование оформляли через приложение.,invoices,guesthouse,0,billing_dispute
+REQ018982,С нами маленький ребёнок. Куда оставить ключ при отезде? Как лучше поступить?,check_out,hotel,1,lost_key
+REQ019009,С нами пожилой родственник. Включены ли полотенца и постельное бельё? В описании объекта эту информацию не нашли.,check_hotel_facilities,hotel,0,additional_towels
+REQ019045,"Нужно понять, что взять с собой. Плита не реагирует на нажатия.",appliance_problem,guesthouse,0,medical_emergency
+REQ019079,Мы планировали спокойное проживание. Передайте просьбу об уборке на ближайшее время. Нужна помощь персонала.,cleaning_request,guesthouse,0,check_hotel_offers
+REQ019082,В описании объекта эту информацию не нашли. Есть ли отдельная полка в холодильнике для номера?,kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ019087,В номере предусмотрена защита на розетках?,child_facilities,hotel,0,power_outage
+REQ019091,Пришлите ссылку для обратной связи.,leave_review,apartment,0,invoices
+REQ019124,Поездка была на прошлой неделе. Пришлите ссылку для обратной связи.,leave_review,guesthouse,0,lost_property
+REQ019140,"У нас впереди видеозвонок. Есть ли интернет в общей зоне? Можно подсказать, что делать дальше?",wifi_info,hotel,0,laundry_information
+REQ019157,Можно получить свежий комплект простыней? У нас будет много багажа.,linen_request,guesthouse,0,additional_towels
+REQ019173,Парковку упоминали при бронировании. Хотим заранее понять условия. Есть ли отдельные места для гостей с инвалидностью?,book_parking_space,guesthouse,0,parking_information
+REQ019191,В номере не нашли инструкцию. Есть ли высокий стул в общей столовой? Можно уточнить порядок действий?,child_facilities,apartment,0,kitchen_usage
+REQ019192,"Подскажите, пожалуйста. Проверяем список доступных удобств. Посудомоечная машина не сливает воду.",appliance_problem,guesthouse,0,kitchen_usage
+REQ019222,Нам нужно оставить машину на ночь. Есть ли отдельные места для гостей с инвалидностью?,book_parking_space,hotel,0,parking_information
+REQ019233,Включены ли полотенца и постельное бельё?,check_hotel_facilities,apartment,0,additional_towels
+REQ019250,Здравствуйте. Хотим номер с отдельнмыи кроватями вместо одной.,room_change_request,guesthouse,1,booking_dispute
+REQ019263,"Подскажите, пожалуйста. Мы путешествуем семьёй. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,hotel,0,check_in
+REQ019275,"Подскажите, пожалуйста. Мы приехали на собственной машине. Есть ли отдельные места для гостей с инвалидностью?",book_parking_space,apartment,0,parking_information
+REQ019321,"Здравствуйте. Возникли изменения в составе гостей. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,hotel,0,booking_dispute
+REQ019391,Приезжаем поздно вечером. Где посмотреть схему заезда для машины?,parking_information,apartment,0,parking_problem
+REQ019396,"Температура в квартире замметно ниже обычной. Пишу по квартире, которую мы сняли.",heating_problem,apartment,1,air_conditioning_problem
+REQ019398,Планируем работать из номера. Есть ли утюг и гладильная доска? Проверяем список доступных удобств.,laundry_information,guesthouse,0,check_hotel_facilities
+REQ019466,"Хотим провести день с ребёнком. Как добраться до центра общественным транспортом? Подскажите, как лучше поступить.",local_recommendation,guesthouse,0,shuttle_service
+REQ019483,"Как добраться до центра общественным транспортом? Подскажите, как лучше поступить.",local_recommendation,apartment,0,shuttle_service
+REQ019501,Здравствуйте. Заехали только сегодня. Есть ли отдельная полка в холодильнике для номера?,kitchen_usage,apartment,0,check_hotel_facilities
+REQ019506,Есть ли высокий стул в общей столовой? Планируем работать из номера. Хотелось бы уточнить до заселения.,child_facilities,apartment,0,kitchen_usage
+REQ019511,"Подскажите, пожалуйста. Хотим заранее понять условия. Где посмотреть схему заезда для машины?",parking_information,apartment,0,early_check_in_request
+REQ019534,Проверяем список доступных удобств. Добрый вечер. С нами пожилой родственник. Плита не реагирует на нажатия.,appliance_problem,guesthouse,0,medical_emergency
+REQ019537,Можно попросить номер на первом этаже? Мне нужен понятный ответ.,accessibility_request,apartment,0,room_change_request
+REQ019604,"Нужно отправить рабочие документы. Wi-Fi подключается, но сайты не открываются. Можно подсказать, что делать дальше?",wifi_problem,hotel,0,wifi_info
+REQ019607,"Можно ли оставить пакет у двери? Надеюсь, это получится решить.",trash_disposal,guesthouse,0,parking_information
+REQ019625,"Подскажите, пожалуйста. Предпочитаем тихий район и нормальный интернет. Предусмотрен ли тариф для длительного заезда?",check_hotel_offers,apartment,0,early_check_in_request
+REQ019643,Планируем работать из номера. Есть ли высокий стул в общей столовой? Хотелось бы понять порядок действий. У нас есть особые бытовые потребности.,child_facilities,hotel,0,kitchen_usage
+REQ019713,Автомобиля с собой нет. Как добраться до центра общественным транспортом? Можно уточнить порядок действий?,local_recommendation,apartment,0,shuttle_service
+REQ019729,Мы впервые в этом городе. Как получить доступ в квартиру после подтверждения брони? У нас ночной рейс и много вещей.,check_in,guesthouse,0,early_check_in_request
+REQ019742,Есть ли у вас стиральная машина? Хотим пользоваться оборудованием аккуратно.,check_hotel_facilities,guesthouse,0,laundry_information
+REQ019756,Нам нужно заранее построить маршрут от вокзала. Как получить доступ в квартиру после подтверждения брони? На руках есть подтверждение бронирования.,check_in,guesthouse,0,early_check_in_request
+REQ019757,"Хочу узнать срок перечисления денег обратно. Пожалуйста, помогите.",get_refund,apartment,0,add_night
+REQ019763,До приезда осталось несколько дней. Хотим номер с отдельными кроватями вместо одной.,room_change_request,hotel,0,booking_dispute
+REQ019773,Здравствуйте. Заехали только сегодня. Есть ли высокий стул в общей столовой?,child_facilities,hotel,0,kitchen_usage
+REQ019785,"Подскажите, пожалуйста. Нужно договориться со всеми участниками поездки. Можно ли организовать небольшую встречу без ночёвки?",visitor_rules,hotel,0,host_event
+REQ019801,"Мы не хотим вскрывать оборудование сами. Температура в квартире заметно ниже обычной. Можно подсказать, что делать дальше?",heating_problem,hotel,0,air_conditioning_problem
+REQ019815,Хотим пользоваться оборудованием аккуратно. В номере предусмотрена защита на розетках?,child_facilities,hotel,0,check_hotel_facilities
+REQ019836,Хотелось бы уточнить до заселения. Есть ли утюг и гладильная доска? К кому можно обратиться?,laundry_information,apartment,0,check_hotel_facilities
+REQ019872,Добрый вечер. Парковку упоминали при бронировании. На въезде отказала система доступа.,parking_problem,hotel,0,parking_information
+REQ019899,Полотенца при заселении оказались несвежими. Мы заселились сегодня.,cleaning_problem,guesthouse,0,additional_towels
+REQ019906,Нужна помщоь с уборкой после ребёнка. Хотелось бы избежать повторения ситуации.,cleaning_request,apartment,1,cleaning_problem
+REQ019912,"Это повторяется вторую ночь. Из вентиляции доносится сильный гул. Пожалуйста, помогите. Мы остановились в гостевом доме.",noise_complaint,guesthouse,0,smell_complaint
+REQ019920,Связь по прежнему бронированию сохранена. Пришлите ссылку для обратной связи. Мы остановились в гостевом доме.,leave_review,guesthouse,0,lost_property
+REQ019937,Вчера всё работало нормально. Есть ли интернет в общей зоне? Хотелось бы понять порядок действий. Вопрос возник во время проживания.,wifi_info,hotel,0,wifi_problem
+REQ019988,Проверили правильность названия сети. Есть ли интернет в общей зоне?,wifi_info,guesthouse,0,wifi_problem
+REQ019996,"Подскажите, пожалуйста. Мы уже написали по этому поводу, ответа пока нет. Бронирование подтверждено, однако заселиться невозможно.",booking_dispute,guesthouse,0,check_hotel_reservation
+REQ020004,Мы заселились недавно. Здравствуйте. В памятке гостя не нашли ответа. Где прочитать правила по шуму для гостей?,quiet_hours,guesthouse,0,visitor_rules
+REQ020010,"Ключ остался в квартире, дверь захлопнулась.",lost_key,guesthouse,0,safety_incident
+REQ020063,В номере не нашли инструкцию. Есть ли утюг и гладильная доска? Заехали только сегодня.,laundry_information,guesthouse,0,check_hotel_facilities
+REQ020075,Как добраться до центра общественным транспортом? Мы в этом городе впервые.,local_recommendation,guesthouse,0,shuttle_service
+REQ020091,"Нужно понять, что взять с собой. Есть ли отдельная полка в холодильнике для номера?",kitchen_usage,apartment,0,check_hotel_facilities
+REQ020140,Не хотим мешать другим жильцам. Можно ли оставить пакет у двери?,trash_disposal,hotel,0,visitor_rules
+REQ020147,"Подскажите, пожалуйста. В описании объекта информация неполная. Можно получить свежий комплект простыней?",linen_request,hotel,0,additional_towels
+REQ020149,В описании объекта эту информацию не нашли. Включены ли полотенца и постельное бельё? Хотелось бы понять порядок действий.,check_hotel_facilities,guesthouse,0,additional_towels
+REQ020161,"Проверили правильность названия сети. Wi-Fi подключается, но сайты не открываются. Нужна помощь персонала.",wifi_problem,apartment,0,wifi_info
+REQ020182,Как получить доступ в квартиру после подтверждения брони? Что можете посоветовать?,check_in,apartment,0,book_hotel
+REQ020187,Бюджет поездки ограничен. Предусмотрен ли тариф для длительного заезда?,check_hotel_offers,hotel,0,early_check_in_request
+REQ020197,Добрый вечер. Нам нужна помощь персонала. Температура в квартире заметно ниже обычной.,heating_problem,guesthouse,0,air_conditioning_problem
+REQ020205,В описании объекта эту информацию не нашли. Хотелось бы уточнить до заселения. Есть ли утюг и гладильная доска?,laundry_information,apartment,0,check_hotel_facilities
+REQ020211,Добрый вечер. На въезде откказала система доступа.,parking_problem,guesthouse,1,access_problem
+REQ020230,Останавливаемся на несколько дней. Есть ли утюг и гладильная доска? Как лучше поступить?,laundry_information,apartment,0,check_hotel_facilities
+REQ020239,"Привет! Подскажите, интернет включён в стоимость?",wifi_info,apartment,0,check_hotel_prices
+REQ020267,Подтверждённая дата внезапно изменилась в системе.,booking_dispute,hotel,0,medical_emergency
+REQ020278,Мы приехали с ребёнком. Включены ли полотенца и постельное бельё?,check_hotel_facilities,apartment,0,additional_towels
+REQ020291,Добрый вечер. Есть ли у вас стиральная машина?,check_hotel_facilities,hotel,0,laundry_information
+REQ020292,Хотелось бы избежать повторения ситуации. Нужна помощь с уборкой после ребёнка. В помещении находится ребёнок.,cleaning_request,guesthouse,0,cleaning_problem
+REQ020354,Хотим учитывать правила соседей. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,guesthouse,0,host_event
+REQ020356,Путешествуем с ребёнком. Есть возможность получить доступ к квартире утром? Как лучше поступить?,early_check_in_request,hotel,0,accessibility_request
+REQ020361,Оплату за проживание внесли заранее. Подтверждённая дата внезапно изменилась в системе. Нужна помощь персонала.,booking_dispute,guesthouse,0,change_hotel_reservation
+REQ020373,Есть ли утюг и гладильная доска? Мы приехали с ребёнком.,laundry_information,guesthouse,0,check_hotel_facilities
+REQ020387,"Даты указаны в полученном подтверждении. Бронирование уже подтверждено. У нас изменилось время приезда, обновите информацию. Как лучше поступить?",change_hotel_reservation,hotel,0,booking_dispute
+REQ020486,"Подскажите, пожалуйста. Можно ли разговаривать на общей террасе поздно вечером?",quiet_hours,hotel,0,noise_complaint
+REQ020490,Можно ли оставить пакет у двери? Нужно договориться со всеми участниками поездки. Вопрос касается общих помещений.,trash_disposal,guesthouse,0,visitor_rules
+REQ020522,Предусмотрен ли тариф для длительного заезда? Хотим остаться на три ночи.,check_hotel_offers,guesthouse,0,early_check_in_request
+REQ020547,"Подскажите, пожалуйста. Бронирование оформляли через приложение. Хочу узнать срок перечисления денег обратно.",get_refund,hotel,0,add_night
+REQ020627,Планируем работать из номера. Можно попросить номер на первом этаже? Хотелось бы понять порядок действий.,accessibility_request,hotel,0,room_change_request
+REQ020647,"Подскажите, пожалуйста. Путешествуем с детьми. Можно получить свежий комплект простыней?",linen_request,guesthouse,0,additional_towels
+REQ020666,"Здравствуйте. Хотелось бы решить вопрос без повторного оформления. Бронирование подтверждено, однако заселиться невозможно.",booking_dispute,hotel,0,check_hotel_reservation
+REQ020688,"Мы будем рядом в 11:00, получится войти? Наше прибытие приходится на выходной.",early_check_in_request,hotel,0,store_luggage
+REQ020760,"Хотим пользоваться оборудованием аккуратно. Есть ли отдельная полка в холодильнике для номера? Можно подсказать, что делать дальше?",kitchen_usage,apartment,0,check_hotel_facilities
+REQ020762,Добрый день. Незнакомый человек пытается открыть дверь номера.,safety_incident,hotel,0,access_problem
+REQ020764,Проблему обнаружили при осмотре комнаты. Уже пробовали связаться с уборкой. Полотенца при заселении оказались несвежими.,cleaning_problem,apartment,0,additional_towels
+REQ020800,Можно получить свежий комплект простыней? Мы планируем длительное проживание.,linen_request,hotel,0,additional_towels
+REQ020826,Можно уточнить один момент? Как сдать апартаменты после проживания?,check_out,apartment,0,customer_service
+REQ020838,"У нас будет много багажа. Хотим знать, какие правила действуют. Можно получить свежий комплект простыней?",linen_request,guesthouse,0,additional_towels
+REQ020860,Хотим учитывать правила соседей. Где прочитать правила по шуму для гостей?,quiet_hours,hotel,0,visitor_rules
+REQ020862,Планируем работать из номера. Посудомоечная машина не сливает воду.,appliance_problem,guesthouse,0,kitchen_usage
+REQ020908,Полотенца при заселении оказались несвежими. В помещении находится ребёнок.,cleaning_problem,apartment,0,additional_towels
+REQ020919,Я проверяю вещи после возвращения домой. Пришлите ссылку для обратной связи.,leave_review,guesthouse,0,lost_property
+REQ020934,Подтверждение пришло на электронную почту. Подтверждённая дата внезапно изменилась в системе. Как лучше поступить?,booking_dispute,guesthouse,0,medical_emergency
+REQ020954,"Не хотим мешать другим жильцам. Можно ли организовать небольшую встречу без ночёвки? Можно подсказать, что делать дальше?",visitor_rules,apartment,0,host_event
+REQ020957,Привет! Где найти актуальные цены в меню?,check_menu,hotel,0,check_hotel_prices
+REQ020974,"Бронирование уже подтверждено. Бронирование подтверждено, однако заселиться невозможно. Можно подсказать, что делать дальше? Мы уже написали по этому поводу, ответа пока нет.",booking_dispute,hotel,0,room_change_request
+REQ021041,В номере не нашли инструкцию. Плита не реагирует на нажатия.,appliance_problem,apartment,0,medical_emergency
+REQ021077,Мы впервые в этом городе. Как получить доступ в квартиру после подтверждения брони?,check_in,guesthouse,0,book_hotel
+REQ021090,Хотим всё согласовать до покупки билетов. Предусмотрен ли тариф для длительного заезда?,check_hotel_offers,hotel,0,early_check_in_request
+REQ021187,"Пишу с того же номера, что при бронировании. Поездка была на прошлой неделе. Пришлите ссылку для обратной связи.",leave_review,apartment,0,lost_property
+REQ021278,После перезапуска роутера ничего не изменилось.,wifi_problem,guesthouse,0,change_hotel_reservation
+REQ021300,В номере предусмотрена защита на розетках? У нас есть особые бытовые потребности.,child_facilities,hotel,0,check_hotel_facilities
+REQ021337,У нас есть особые бытовые потребности. Посудомоечная машина не сливает воду. Как лучше поступить? Планируем работать из номера.,appliance_problem,hotel,0,kitchen_usage
+REQ021359,Предусмотрен ли тариф для длительного заезда? Сравниваем несколько вариантов проживания.,check_hotel_offers,guesthouse,0,early_check_in_request
+REQ021513,"Добрый вечер. Договорённости были через приложение. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,apartment,0,check_in
+REQ021540,Изменились планы на поездку. Хотим номер с отдельными кроватями вместо одной.,room_change_request,hotel,0,booking_dispute
+REQ021544,В номере не нашли инструкцию. Планируем работать из номера. Есть ли высокий стул в общей столовой?,child_facilities,apartment,0,kitchen_usage
+REQ021553,Добрый день. Посудомоечная машина не сливает воду.,appliance_problem,apartment,0,kitchen_usage
+REQ021577,Добрый день. Можно ли узнать о напитках и десертах?,check_menu,guesthouse,0,check_hotel_prices
+REQ021591,"Здравствуйте. Бронирование поддтверждено, однако заселиться невозможно.",booking_dispute,apartment,1,check_in
+REQ021603,Есть ли отдельные места для гостей с инвалидностью? Нужно учесть стоимость парковки при расчёте бюджета.,book_parking_space,guesthouse,0,parking_information
+REQ021632,До какого времени могут находиться посетиители?,visitor_rules,apartment,1,safety_incident
+REQ021643,Проблему обнаружили при осмотре комнаты. Полотенца при заселении оказались несвежими.,cleaning_problem,hotel,0,additional_towels
+REQ021686,"Подскажите, интернет включён в стоимость? В комнате слабый сигнал.",wifi_info,guesthouse,0,wifi_problem
+REQ021688,"В номере не нашли инструкцию. В номере предусмотрена защита на розетках? Можно подсказать, что делать дальше? Планируем работать из номера.",child_facilities,guesthouse,0,check_hotel_facilities
+REQ021711,"Пишу с того же номера, что при бронировании. Пришлите ссылку для обратной связи.",leave_review,guesthouse,0,lost_property
+REQ021762,Здравствуйте. Питомец обычно спокойно ведёт себя в помещении. Есть ли доплата за размещение животного?,bring_pets,apartment,0,pet_issue
+REQ021766,У нас ночной рейс и много вещей. Как получить доступ в квартиру после подтверждения брони?,check_in,guesthouse,0,access_problem
+REQ021794,Нужно договориться со всеми участниками поездки. Не хотим мешать другим жильцам. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,hotel,0,host_event
+REQ021804,Уточняем это до приезда. Где прочитать правила по шуму для гостей? Буду благодарен за ответ.,quiet_hours,hotel,0,visitor_rules
+REQ021859,У нас свободно несколько часов. Где купить продукты поздно вечером?,local_recommendation,hotel,0,kitchen_usage
+REQ021875,Останавливаемся на несколько дней. Есть ли высокий стул в общей столовой? С нами пожилой родственник.,child_facilities,hotel,0,kitchen_usage
+REQ021881,Хотим заранее понять условия. Есть ли отдельные места для гостей с инвалидностью? Хотелось бы понять порядок действий.,book_parking_space,guesthouse,0,accessibility_request
+REQ021882,"В номере не нашли инструкцию. Нужно понять, что взять с собой. Можно попросить номер на первом этаже? Как лучше поступить?",accessibility_request,guesthouse,0,room_change_request
+REQ021885,Заехали только сегодня. Включены ли полоттенца и постельное бельё? Как лучше поступить?,check_hotel_facilities,apartment,1,additional_towels
+REQ021893,"Можно уточнить один момент? Wi-Fi подключается, но сайты не открываются.",wifi_problem,hotel,0,access_problem
+REQ021902,У нас два автомобиля. На въезде отказала система доступа. Приезжаем поздно вечером.,parking_problem,apartment,0,parking_information
+REQ021956,Здравствуйте. Приезжаем поздно вечером. Есть ли отдельные места для гостей с инвалидностью?,book_parking_space,apartment,0,parking_information
+REQ021989,На въезде отказала система доступа. Приезжаем поздно вечером.,parking_problem,hotel,0,access_problem
+REQ021995,"Вопрос возник во время проживания. Wi-Fi подключается, но сайты не открываются. У нас впереди видеозвонок.",wifi_problem,hotel,0,wifi_info
+REQ022018,"В номере предусмотрена защита на розетках? Нужно понять, что взять с собой.",child_facilities,hotel,0,power_outage
+REQ022023,"Вчера всё работало нормально. Wi-Fi подключается, но сайты не открываются. Как лучше поступить? Пробовали подключиться несколько раз.",wifi_problem,guesthouse,0,wifi_info
+REQ022054,Проверяем список доступных удобств. Плита не реагирует на нажатия. В номере не нашли инструкцию.,appliance_problem,apartment,0,medical_emergency
+REQ022058,"Пробовали подключиться несколько раз. Подскажите, интернет включён в стоимость? Вчера всё работало нормально.",wifi_info,hotel,0,wifi_problem
+REQ022067,"Хотелось бы избежать повторения ситуации. Полотенца при заселении оказались несвежими. Сообщите, что делать дальше.",cleaning_problem,hotel,0,additional_towels
+REQ022092,Проблема затрагивает два устройства. Есть ли интернет в общей зоне?,wifi_info,hotel,0,wifi_problem
+REQ022096,Мы только что заселились. У нас впереди видеозвонок. Есть ли интернет в общей зоне?,wifi_info,apartment,0,wifi_problem
+REQ022099,"С нами пожилой родственник. У нас есть особые бытовые потребности. Плита не реагирует на нажатия. Сообщите, что делать дальше.",appliance_problem,hotel,0,kitchen_usage
+REQ022108,На руках есть подтверждение бронирования. Есть возможность получить доступ к квартире утром? Хотелось бы понять порядок действий.,early_check_in_request,apartment,0,late_check_out_request
+REQ022114,Мы заселились недавно. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,apartment,0,host_event
+REQ022144,"В описании объекта эту информацию не нашли. Здравствуйте. Нужно понять, что взять с собой. Плита не реагирует на нажатия.",appliance_problem,guesthouse,0,medical_emergency
+REQ022145,Мы приехали с ребёнком. Посудомоечная машина не сливает воду.,appliance_problem,guesthouse,0,kitchen_usage
+REQ022146,Есть ли отдельные места для гостей с инвалидностью? Водитель ждёт возле въезда.,book_parking_space,apartment,0,parking_information
+REQ022156,"Проблема затрагивает два устройства. Wi-Fi подключается, но сайты не открываются.",wifi_problem,guesthouse,0,wifi_info
+REQ022192,"Подскажите, пожалуйста. Возникли изменения в составе гостей. Подтверждённая дата внезапно изменилась в системе.",booking_dispute,hotel,0,change_hotel_reservation
+REQ022235,Добрый вечер. С нами маленький ребёнок. Из вентиляции доносится сильный гул.,noise_complaint,guesthouse,0,smell_complaint
+REQ022285,Планируем поездку вдвоём. Предусмотрен ли тариф для длительного заезда?,check_hotel_offers,apartment,0,early_check_in_request
+REQ022287,Мы приехали с ребёнком. Есть ли высокий стул в общей столовой? Заехали только сегодня.,child_facilities,apartment,0,kitchen_usage
+REQ022326,В номере не нашли инструкцию. Здравствуйте. С нами пожилой родственник. Есть ли у вас стиральная машина?,check_hotel_facilities,hotel,0,laundry_information
+REQ022330,Хотелось бы уточнить до заселения. Добрый вечер. Останавливаемся на несколько дней. В номере предусмотрена защита на розетках?,child_facilities,guesthouse,0,check_hotel_facilities
+REQ022334,"Поездка была на прошлой неделе. После поездки не могу найти наушники, могли остаться у вас. Хотелось бы понять порядок действий.",lost_property,apartment,0,leave_review
+REQ022374,Есть ли отдельная полка в холодильнике для номера? У нас есть особые бытовые потребности. С нами пожилой родственник.,kitchen_usage,apartment,0,check_hotel_facilities
+REQ022380,Даты указаны в полученном подтверждении. Хотим номер с отдельными кроватями вместо одной. Хотелось бы понять порядок действий.,room_change_request,guesthouse,0,booking_dispute
+REQ022450,"Пробовали подключиться несколько раз. Есть ли интернет в общей зоне? Можно подсказать, что делать дальше?",wifi_info,hotel,0,wifi_problem
+REQ022463,"Подскажите, пожалуйста. Хотелось бы уточнить до заселения. Плита не реагирует на нажатия.",appliance_problem,hotel,0,medical_emergency
+REQ022467,Есть ли высокий стул в общей столовой? В описании объекта эту информацию не нашли.,child_facilities,hotel,0,kitchen_usage
+REQ022528,Мы заселились сегодня. Здравствуйте. Хотелось бы избежать повторения ситуации. Нужна помощь с уборкой после ребёнка.,cleaning_request,hotel,0,cleaning_problem
+REQ022533,У нас есть небольшие особенности поездки. Можно ли разговаривать на общей террасе поздно вечером?,quiet_hours,apartment,0,noise_complaint
+REQ022540,Здравствуйте. Предусмотрен ли тариф для длительного заезда?,check_hotel_offers,guesthouse,0,early_check_in_request
+REQ022548,"Хотелось бы уточнить до заселения. Подскажите, пожалуйста. Заехали только сегодня. Плита не реагирует на нажатия.",appliance_problem,apartment,0,medical_emergency
+REQ022614,Во время проживания накопились впечатления. Пришлите ссылку для обратной связи.,leave_review,hotel,0,lost_property
+REQ022619,Хотим номер с отдельными кроватями вместо одной. Номер заказа есть у меня в почте.,room_change_request,guesthouse,0,booking_dispute
+REQ022621,"Важно, чтобы дорога была несложной. Как добраться до центра общественным трансопртом?",local_recommendation,apartment,1,shuttle_service
+REQ022622,"Подтверждение пришло на электронную почту. Бронирование подтверждено, однако заселиться невозможно.",booking_dispute,hotel,0,check_hotel_reservation
+REQ022660,Хотим пользоваться оборудованием аккуратно. Посудомоечная машина не сливает воду. Останавливаемся на несколько дней.,appliance_problem,guesthouse,0,kitchen_usage
+REQ022697,Останавливаемся на несколько дней. В номере предусмотрена защита на розетках? Хотим пользоваться оборудованием аккуратно.,child_facilities,guesthouse,0,check_hotel_facilities
+REQ022732,Мы приехали с ребёнком. В номере предусмотрена защита на розетках? Проверяем список доступных удобств.,child_facilities,apartment,0,check_hotel_facilities
+REQ022737,Подтверждение пришло на электронную почту. Хотим номер с отдельными кроватями вместо одной.,room_change_request,hotel,0,booking_dispute
+REQ022752,Номер заказа есть у меня в почте. Изменились планы на поездку. Хотим номер с отдельными кроватями вмсето одной.,room_change_request,hotel,1,booking_dispute
+REQ022768,"После отъезда заметили одну деталь. Возможно, оставили книгу и очки на столе. Хотелось бы понять порядок действий.",lost_property,hotel,0,leave_review
+REQ022800,С нами будут родственники. Можно ли оставить пакет у двери? Нам важно избежать недоразумений.,trash_disposal,apartment,0,visitor_rules
+REQ022827,Хотим номер с отдельными кроватями вместо одной. Оплату за проживание внесли заранее.,room_change_request,hotel,0,booking_dispute
+REQ022884,С нами пожилой родственник. В номере предусмотрена защита на розетках? В номере не нашли инструкцию.,child_facilities,hotel,0,check_hotel_facilities
+REQ022895,Добрый вечер. Не хотим мешать другим жильцам. Можно ли оставить пакет у двери? Мы заселились недавно.,trash_disposal,guesthouse,0,visitor_rules
+REQ022906,"У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,hotel,0,check_in
+REQ022914,"Wi-Fi подключается, но сайты не открываются. Обновили подключение, но проблема осталась.",wifi_problem,apartment,0,wifi_info
+REQ022924,У нас есть небольшие особенности поездки. Где прочитать правила по шуму для гостей? Планируем остановиться на несколько ночей.,quiet_hours,apartment,0,visitor_rules
+REQ022942,Добрый вечер. В комнате слабый сигнал. Есть ли интернет в общей зоне?,wifi_info,guesthouse,0,wifi_problem
+REQ022976,"Проблема затрагивает два устройства. В комнате слабый сигнал. Подскажите, интернет включён в стоимость?",wifi_info,hotel,0,wifi_problem
+REQ022996,"Из электрощитка идёт дым. Пожалуйста, помогите.",safety_incident,hotel,0,power_outage
+REQ023003,Сумма платежа отобразилась в банковской выписке. Хочу узнать срок перечисления денег обратно. Документы нужны для отчёта по командировке.,get_refund,hotel,0,billing_dispute
+REQ023005,Есть ли утюг и гладильная доска? Планируем работать из номера.,laundry_information,guesthouse,0,check_hotel_facilities
+REQ023048,"В номере не нашли инструкцию. Есть ли отдельная полка в холодильнике для номера? Можно подсказать, что делать дальше?",kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ023075,Есть ли утюг и гладильная доска? У нас есть особые бытовые потребности.,laundry_information,hotel,0,check_hotel_facilities
+REQ023085,Из вентиляции доносится сильный гул. Ранее уже сообщали об этом.,noise_complaint,guesthouse,0,smell_complaint
+REQ023088,Где прочитать правила по шуму для гостей? Не хотим мешать другим жильцам. Мы остановились в гостевом доме.,quiet_hours,guesthouse,0,visitor_rules
+REQ023130,Планируем работать из номера. Плита не реагирует на нажатия.,appliance_problem,hotel,0,medical_emergency
+REQ023137,У нас есть особые бытовые потребности. Есть ли у вас стиральная машина?,check_hotel_facilities,guesthouse,0,laundry_information
+REQ023165,"Планируем приехать на машине. Мы будем рядом в 11:00, получится войти?",early_check_in_request,apartment,0,local_recommendation
+REQ023171,Уточняем это до приезда. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,hotel,0,host_event
+REQ023172,Нужно отправить рабочие документы. Есть ли интернет в общей зоне?,wifi_info,apartment,0,wifi_problem
+REQ023185,Связь по прежнему бронированию сохранена. Вещи собирали очень быстро. Пришлите ссылку для обратной связи. Можно уточнить порядок действий?,leave_review,hotel,0,lost_property
+REQ023231,Планируем заселиться на выходных. Где посмотреть схему заезда для машины?,parking_information,apartment,0,early_check_in_request
+REQ023246,Хочу узнать срок перечисления денег обратно. Хотелось бы решить вопрос до закрытия бухгалтерского периода.,get_refund,apartment,0,billing_dispute
+REQ023248,"Нужно понять, что взять с собой. Есть ли отдельная полка в холодильнике для номера? У нас есть особые бытовые потребности.",kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ023256,"У нас впереди видеозвонок. Wi-Fi подключается, но сайты не открываются.",wifi_problem,guesthouse,0,wifi_info
+REQ023259,"Пишу с того же номера, что при бронировании. После поездки не могу найти наушники, могли остаться у вас.",lost_property,hotel,0,leave_review
+REQ023372,Здравствуйте. Любим небольшие местные заведения. Как добраться до центра общественным транспортом?,local_recommendation,apartment,0,shuttle_service
+REQ023386,Нужно договориться со всеми участниками поездки. Можно ли оставить пакет у двери? Хотелось бы понять порядок действий.,trash_disposal,hotel,0,smoking_rules
+REQ023398,"Включены ли полотенца и постельное бельё? Нужно понять, что взять с собой.",check_hotel_facilities,hotel,0,additional_towels
+REQ023418,Пришлите ссылку для обратной связи. Мы уже завершили поездку. Во время проживания накопились впечатления.,leave_review,guesthouse,0,lost_property
+REQ023510,"В комнате слабый сигнал. Подскажите, интернет включён в стоимость? У нас впереди видеозвонок.",wifi_info,apartment,0,wifi_problem
+REQ023522,С нами пожилой родственник. Хотелось бы уточнить до заселения. Есть ли утюг и гладильная доска?,laundry_information,apartment,0,check_hotel_facilities
+REQ023544,Где прочитать правила по шуму для гостей? Нужно договориться со всеми участниками поездки. Мы сейчас в отеле.,quiet_hours,hotel,0,visitor_rules
+REQ023546,Добрый вечер. Проблему обнаружили при осмотре комнаты. Нужна помощь с уборкой после ребёнка. Хотелось бы избежать повторения ситуации.,cleaning_request,hotel,0,cleaning_problem
+REQ023553,"Бронирование подтверждено, однако заселиться невозможно. Оплату за проживание внесли заранее.",booking_dispute,apartment,0,room_change_request
+REQ023563,Плита не реагирует на нажатия. Хотим пользоваться оборудованием аккуратно.,appliance_problem,hotel,0,medical_emergency
+REQ023576,Не хотим мешать другим жильцам. Можно ли оставить пакет у двери? Нужно договориться со всеми участниками поездки.,trash_disposal,apartment,0,visitor_rules
+REQ023581,"Пишу прямо с площадки возле двери. С нами маленький ребёнок. Ключ остался в квартире, дверь захлопнулась. Можно подсказать, что делать дальше?",lost_key,hotel,0,access_problem
+REQ023597,"Подтверждение пришло на электронную почту. Бронирование подтверждено, однако заселиться невозможно. Договорённости были через приложение.",booking_dispute,hotel,0,check_hotel_reservation
+REQ023598,Как получить доступ в квартиру после подтверждения брони? На руках есть подтверждение бронирования.,check_in,apartment,0,access_problem
+REQ023610,Хотим заранее соблюдать правила проживания. Можно ли оставить пакет у двери?,trash_disposal,hotel,0,visitor_rules
+REQ023617,"Мы уже написали по этому поводу, ответа пока нет. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,guesthouse,0,check_in
+REQ023650,Есть ли доплата за размещение животного? Питомец обычно спокойно ведёт себя в помещении. С нами будет пожилой кот.,bring_pets,apartment,0,pet_issue
+REQ023729,Проверяем список доступных удобств. Есть ли высокий стул в общей столовой? Хотим пользоваться оборудованием аккуратно.,child_facilities,hotel,0,kitchen_usage
+REQ023732,Посудомоечная машина не сливает воду. Заехали только сегодня.,appliance_problem,guesthouse,0,kitchen_usage
+REQ023764,Нам важно избежать недоразумений. С нами будут родственники. Где прочитать правила по шуму для гостей? Как лучше поступить?,quiet_hours,guesthouse,0,visitor_rules
+REQ023781,В описании объекта эту информацию не нашли. Плита не реагирует на нажатия.,appliance_problem,apartment,0,medical_emergency
+REQ023783,Можно получить документ с суммой и датами проживания? Оплата была проведена банковской картой.,invoices,apartment,0,billing_dispute
+REQ023786,"Въезд на территорию нашли, но детали неясны. Мы приехали на собственной машине. На въезде отказала система доступа. Хотелось бы понять порядок действий.",parking_problem,apartment,0,parking_information
+REQ023833,Хотим заранее соблюдать правила проживания. Можно ли организовать небольшую встречу без ночёвки? У нас есть небольшие особенности поездки.,visitor_rules,hotel,0,host_event
+REQ023837,Как сдать апартаменты после проживания? Мы оставались на несколько ночей.,check_out,guesthouse,0,lost_property
+REQ023838,Не хотим мешать другим жильцам. Где прочитать правила по шуму для гостей? Как лучше поступить? Вопрос касается общих помещений.,quiet_hours,hotel,0,visitor_rules
+REQ023840,"Похоже, стандартная настройка не помогает. Температура в квартире заметно ниже обычной. Хотелось бы понять порядок действий.",heating_problem,hotel,0,air_conditioning_problem
+REQ023856,Можно попросить номер на первом этаже? С нами пожилой родственник.,accessibility_request,hotel,0,room_change_request
+REQ023872,"Бронирование подтверждено, однако заселиться невозможно. Даты указаны в полученном подтверждении.",booking_dispute,guesthouse,0,room_change_request
+REQ023884,Добрый вечер. Останавливаемся на несколько дней. Можно попросить номер на первом этаже?,accessibility_request,apartment,0,room_change_request
+REQ023943,"Wi-Fi подкключается, но сайты не открываются. Мы только что заселились. Обновили подключение, но проблема осталась.",wifi_problem,guesthouse,1,wifi_info
+REQ023954,Планируем работать из номера. Включены ли полотенца и постельное бельё?,check_hotel_facilities,guesthouse,0,additional_towels
+REQ023970,"Нужно отправить рабочие документы. Вчера всё работало нормально. Wi-Fi подключается, но сайты не открываются. Мы остановились в гостевом доме.",wifi_problem,guesthouse,0,wifi_info
+REQ023992,Мы путешествуем семьёй. Хотим номер с отдельными кроватями вместо одной. Нужна помощь персонала.,room_change_request,hotel,0,booking_dispute
+REQ023999,Полотенца при заселении оказались несвежими.,cleaning_problem,hotel,0,additional_towels
+REQ024007,Здравствуйте. У нас есть особые бытовые потребности. Можно попросить номер на первом этаже?,accessibility_request,hotel,0,room_change_request
+REQ024043,У нас есть небольшие особенности поезддки. Где прочитать правила по шуму для гостей? Не хотим мешать другим жильцам.,quiet_hours,guesthouse,1,visitor_rules
+REQ024066,"Поездка короткая, всего на выходные. Как добраться до центра общественным транспортом?",local_recommendation,hotel,0,shuttle_service
+REQ024090,"Влажность в помещении быстро растёт. В номере мокрый пол из-за неисправной сантехники. Можно подсказать, что делать дальше?",water_problem,apartment,0,room_change_request
+REQ024092,"Оплату за проживание внесли заранее. У нас изменилось время приезда, обновите информацию. Хотелось бы понять порядок действий.",change_hotel_reservation,guesthouse,0,check_in
+REQ024122,"Есть ли интернет в общей зоне? Надеюсь, это получится решить.",wifi_info,guesthouse,0,laundry_information
+REQ024146,Есть ли утюг и гладильная доска? В номере не нашли инструкцию.,laundry_information,guesthouse,0,check_hotel_facilities
+REQ024147,Мы приехали на собственной машине. Где посмотреть схему заезда для машины?,parking_information,hotel,0,parking_problem
+REQ024148,Хотим заранее понять условия. Парковку упоминали при бронировании. На въезде отказала система доступа.,parking_problem,hotel,0,parking_information
+REQ024179,В номере не нашли инструкцию. Включены ли полотенца и постельное бельё? Можно уточнить порядок действий?,check_hotel_facilities,apartment,0,additional_towels
+REQ024202,"Нам важно решить вопрос до вечера. Полотенца при заселении оказались несвежими. Можно подсказать, что делать дальше?",cleaning_problem,hotel,0,additional_towels
+REQ024217,У нас есть небольшие особенности поездки. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,guesthouse,0,host_event
+REQ024229,У нас есть небольшие особенности поездки. Можно ли оставить пакет у двери?,trash_disposal,guesthouse,0,parking_information
+REQ024232,Можно ли оставить пакет у двери? Уточняем это до приезда.,trash_disposal,apartment,0,parking_information
+REQ024320,"Бронирование уже подтверждено. У нас изменилось время приезда, обновите информацию. Можно подсказать, что делать дальше?",change_hotel_reservation,apartment,0,room_change_request
+REQ024331,Хотим провести день с ребёнком. Где купить продукты поздно вечером? К кому можно обратиться?,local_recommendation,guesthouse,0,kitchen_usage
+REQ024340,Связь по прежнему бронированию сохранена. Поездка была на прошлой неделе. Пришлите ссылку для обратной связи.,leave_review,guesthouse,0,lost_property
+REQ024361,Есть ли отдельная полка в холодильнике для номера? Мы приехали с ребёнком.,kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ024371,Мы только что заселились. Есть ли интернет в общей зоне? Как лучше поступить?,wifi_info,hotel,0,wifi_problem
+REQ024397,Мы приехали с ребёнком. В номере предусмотрена защита на розетках?,child_facilities,guesthouse,0,power_outage
+REQ024410,"У нас есть особые бытоые потребности. Есть ли высокий стул в общей столовой? Можно уточнить порядок действий? Нужно понять, что взять с собой.",child_facilities,guesthouse,1,laundry_information
+REQ024424,"Мы путешествуем семьёй. Хотим номер с отдельными кроватями вместо одной. Мы уже написали по этому поводу, ответа пока нет.",room_change_request,hotel,0,booking_dispute
+REQ024453,"Здравствуйте. Хотелось бы решить вопрос без повторного оформления. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,guesthouse,0,check_in
+REQ024477,На въезде отказала система доступа. У нас два автомобиля.,parking_problem,guesthouse,0,access_problem
+REQ024515,Включены ли полотенца и постельное бельё? С нами пожилой родственник. Планируем работать из номера.,check_hotel_facilities,apartment,0,additional_towels
+REQ024524,Здравствуйте. В описании объекта эту информацию не нашли. Можно попросить номер на первом этаже?,accessibility_request,apartment,0,room_change_request
+REQ024565,Проверяем список доступных удобств. Хотелось бы уточнить до заселения. Можно поросить номер на первом этаже?,accessibility_request,guesthouse,1,room_change_request
+REQ024567,"Ключ остался в квартире, дверь захлопнулась. Нужна помощь, чтобы попасть в помещение. Пробовали открыть дверь несколько раз.",lost_key,hotel,0,access_problem
+REQ024572,У нас есть особые бытовые потребности. Включены ли полотенца и постельное бельё?,check_hotel_facilities,apartment,0,additional_towels
+REQ024575,"Мы путешествуем семьёй. Подтверждённая дата внезапно изменилась в системе. Пожалуйста, помогите. Бронирование уже подтверждено.",booking_dispute,hotel,0,check_hotel_reservation
+REQ024597,"Подскажите, пожалуйста. Останавливаемся на несколько дней. В номере предусмотрена защита на розетках? Мы приехали с ребнком.",child_facilities,guesthouse,1,check_hotel_facilities
+REQ024604,Включены ли полотенца и постельное бельё? У нас есть особые бытовые потребности. Останавливаемся на несколько дней.,check_hotel_facilities,apartment,0,additional_towels
+REQ024615,Заехали только сегодня. Есть ли утюг и гладильная доска?,laundry_information,apartment,0,check_hotel_facilities
+REQ024623,"Мы приехали с ребёнком. Подскажите, пожалуйста. Проверяем список доступных удобств. Есть ли у вас стиральная машина?",check_hotel_facilities,guesthouse,0,laundry_information
+REQ024629,Хотим пользоваться оборудованием аккуратно. Можно попросить номер на первом этаже?,accessibility_request,apartment,0,room_change_request
+REQ024658,Где купить продукты поздно вечером? Мы в этом городе впервые.,local_recommendation,hotel,0,kitchen_usage
+REQ024686,Мы приехали с ребёнком. Здравствуйте. Заехали только сегодня. Посудомоечная машина не сливает воду.,appliance_problem,guesthouse,0,kitchen_usage
+REQ024719,Заехали только сегодня. В номере предусмотрена защита на розетках? В номере не нашли инструкцию.,child_facilities,hotel,0,check_hotel_facilities
+REQ024762,Добрый вечер. Мы заселились недавно. Можно ли организовать небольшую встречу без ночёвки? Нам важно избежать недоразмуений.,visitor_rules,apartment,1,host_event
+REQ024858,"Даты указаны в полученном подтверждении. Номер заказа есть у меня в почте. Бронирование подтверждено, однако заселиться невозможно. Можно подсказать, что делать дальше?",booking_dispute,guesthouse,0,room_change_request
+REQ024878,"Заехали только сегодня. Плита не реагирует на нажатия. Нужно понять, что взять с собой.",appliance_problem,apartment,0,medical_emergency
+REQ024881,Хотелось бы решить вопрос без повторного оформления. Хотим номер с отдельными кроватями вместо одной. Номер заказа есть у меня в почте.,room_change_request,guesthouse,0,booking_dispute
+REQ024904,Как сдать апартаменты после проживания? Поезд отправляется после обеда.,check_out,guesthouse,0,lost_property
+REQ024916,Есть ли утюг и гладильная доска? С нами пожилой родстевнник.,laundry_information,hotel,1,check_hotel_facilities
+REQ024922,Посудомоечная машина не сливает воду. В описании объекта эту информацию не нашли. Мы остановились в гостевом доме. Планируем работать из номера.,appliance_problem,guesthouse,0,kitchen_usage
+REQ024960,"Номер заказа есть у меня в почте. У нас изменилось время приезда, обновите информацию. Хотелось бы понять порядок действий.",change_hotel_reservation,hotel,0,check_in
+REQ025047,У нас автомобиль с большим багажником. На въезде отказала система доступа. Хотелось бы понять порядок действий.,parking_problem,guesthouse,0,parking_information
+REQ025075,Вопрос касается общих помещений. Можно ли организовать небольшую встречу без ночёвки? Как лучше поступить?,visitor_rules,apartment,0,host_event
+REQ025103,"На ноутбуке и телефоне ситуация одинаковая. Обновили подключение, но проблема осталась. Подскажите, интернет включён в стоимость?",wifi_info,apartment,0,wifi_problem
+REQ025117,Нужно подтвердить расход для работодателя. Хочу узнать срок перечисления денег обратно. Нужна помощь персонала.,get_refund,hotel,0,billing_dispute
+REQ025131,Хотелось бы решить вопрос без повторного оформления. Хотим номер с отдельными кроватями вместо одной. Возникли изменения в составе гостей.,room_change_request,guesthouse,0,booking_dispute
+REQ025193,Питомец обыно спокойно ведёт себя в помещении. Хочется соблюдать правила размещения. Есть ли доплата за размещение животного?,bring_pets,apartment,1,pet_issue
+REQ025206,"Добрый вечер. Мы впервые в этом городе. Мы будем рядом в 11:00, получится войти?",early_check_in_request,guesthouse,0,local_recommendation
+REQ025210,Заехали только сегодня. В описании объекта эту информацию не нашли. Плита не реагирует на нажатия.,appliance_problem,guesthouse,0,medical_emergency
+REQ025216,"Сумма платежа отобразилась в банковской выписке. Хочу узнать срок перечисления денег обратно. Сообщите, что делать дальше.",get_refund,apartment,0,billing_dispute
+REQ025231,Хотим пользоваться оборудованием аккуратно. Добрый вечер. Проверяем список доступных удобств. Есть ли отдельная полка в холодильнике для номера?,kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ025241,У нас есть особые бытовые потребности. Здравствуйте. С нами пожилой родственник. Включены ли полотенца и постельное бельё?,check_hotel_facilities,guesthouse,0,additional_towels
+REQ025245,"Нужно отправить рабочие документы. Wi-Fi подключается, но сайты не открываются. Проверили правильность названия сети.",wifi_problem,hotel,0,wifi_info
+REQ025280,"Мы путешествуем семьёй. Бронирование подтверждено, однако заселиться невозможно. Сообщите, что делать дальше.",booking_dispute,apartment,0,room_change_request
+REQ025347,Предусмотрен ли тариф для длительного заезда? Поездка назначена на ближайший месяц. Планируем приехать на машине.,check_hotel_offers,apartment,0,check_hotel_prices
+REQ025357,Оборудование ранее работало исправно. Нам нужна помощь персонала. Температура в квартире заметно ниже обычной.,heating_problem,hotel,0,air_conditioning_problem
+REQ025387,Можно ли оставить пакет у двери? Нам важно избежать недоразумений.,trash_disposal,apartment,0,visitor_rules
+REQ025406,"Нужно договориться со всеми участниками поездки. До какого времени могут находиться посетители? Надеюсь, это получится решить.",visitor_rules,apartment,0,quiet_hours
+REQ025468,"Мы путешествуем семьёй. Хочу убедиться, что размещение закреплено за мной. К кому можно обратиться? Мы остановились в гостевом доме. Мы уже написали по этому поводу, ответа пока нет.",check_hotel_reservation,guesthouse,0,room_change_request
+REQ025472,Мы приехали с ребёнком. Есть ли утюг и гладильная доска? Хотелось бы уточнить до заселения.,laundry_information,apartment,0,check_hotel_facilities
+REQ025476,"Мы уже написали по этому поводу, ответа пока нет. До приезда осталось несколько дней. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,hotel,0,booking_dispute
+REQ025497,"Договорённости были через приложение. Бронирование подтверждено, однако заселиться невозможно. Как лучше поступить? Возникли изменения в составе гостей.",booking_dispute,hotel,0,check_hotel_reservation
+REQ025498,"Хочу узнать, осталось ли свободное место на завтра. Парковку упоминали при бронировании. Планируем заселиться на выходных.",book_parking_space,hotel,0,parking_problem
+REQ025548,Есть возможность получить доступ к квартире утром? Нужно спланировать день приезда.,early_check_in_request,hotel,0,late_check_out_request
+REQ025551,Включены ли полотенца и постельное бельё? У нас есть особые бытовые потребности. Хотим пользоваться оборудованием аккуратно.,check_hotel_facilities,apartment,0,additional_towels
+REQ025553,В памятке гостя не нашли ответа. Можно ли оставить пакет у двери? Нам важно избежать недоразумений.,trash_disposal,guesthouse,0,visitor_rules
+REQ025560,"Мы приехали с ребёнком. Есть ли утюг и гладильная доска? Нужно понять, что взять с собой.",laundry_information,apartment,0,check_hotel_facilities
+REQ025589,Нам важно избежать недоразумений. Где прочитать правила по шуму для гостей? Хотим учитывать правила соседей.,quiet_hours,guesthouse,0,visitor_rules
+REQ025630,"Wi-Fi подключается, но сайты не открываются. Мы только что заселились. Вопрос возник во время проживания.",wifi_problem,guesthouse,0,wifi_info
+REQ025632,"На улице уже темно. Ключ остался в квартире, дверь захлопнулась. Пишу прямо с площадки возле двери.",lost_key,hotel,0,access_problem
+REQ025638,Можно попросить номер на первом этаже? Проверяем список доступных удобств.,accessibility_request,guesthouse,0,room_change_request
+REQ025654,"На ноутбуке и телефоне ситуация одинаковая. Подскажите, интернет включён в стоимость? В комнате слабый сигнал.",wifi_info,apartment,0,wifi_problem
+REQ025679,Хотелось бы уточнить до заселения. Есть ли отдельная полка в холодильнике для номера?,kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ025720,"Пробовали подключиться несколько раз. Wi-Fi подключается, но сайты не открываются. Нужно отправить рабочие документы.",wifi_problem,guesthouse,0,wifi_info
+REQ025739,"Пробовали подключиться несколько раз. Wi-Fi подключается, но сайты не открываются. Как лучше поступить? Вопрос возник во время проживания.",wifi_problem,apartment,0,wifi_info
+REQ025798,"Подскажите, пожалуйста. Проверяем список доступных удобств. Есть ли утюг и гладильная доска?",laundry_information,guesthouse,0,check_hotel_facilities
+REQ025801,Мы заселились недавно. Можно ли организовать небольшую встречу без ночёвки? Хотим учитывать правила соседей.,visitor_rules,apartment,0,host_event
+REQ025831,Нам нужно оставить машину на ночь. На въезде отказала система доступа. Планируем заселиться на выходных.,parking_problem,hotel,0,parking_information
+REQ025859,Мы приехали с ребёнком. Есть ли у вас стиральная машина?,check_hotel_facilities,apartment,0,laundry_information
+REQ025935,"Возникли изменения в составе гостей. Бронирование подтверждено, однако заселиться невозможно.",booking_dispute,apartment,0,check_hotel_reservation
+REQ025977,"Можно попросить номер на первом этаже? Нужно понять, что взять с собой.",accessibility_request,guesthouse,0,room_change_request
+REQ026002,"Мы приезжаем в выходные. Можно получить свежий комплект простыней? Пожалуйста, помогите. Важно понять доступные услуги до заезда.",linen_request,hotel,0,additional_towels
+REQ026053,На следующий день у нас вечерний самолёт. У нас несколько больших чемоданов. Как сдать апартаменты после проживания? Хотелось бы понять порядок действий.,check_out,hotel,0,late_check_out_request
+REQ026103,В описании объекта эту информацию не нашли. У нас есть особые бытовые потребности. Посудомоечная машина не сливает воду.,appliance_problem,hotel,0,kitchen_usage
+REQ026130,Температура в квартире заметно ниже обычной. Уже несколько часов нет улучшений.,heating_problem,apartment,0,air_conditioning_problem
+REQ026169,В описании объекта эту информацию не нашли. Есть ли утюг и гладдильная доска?,laundry_information,guesthouse,1,check_hotel_facilities
+REQ026179,В описании объекта информация неполная. У нас будет много багажа. Можно получить свежий комплект простыней?,linen_request,hotel,0,additional_towels
+REQ026198,Проверяем список доступных удобств. В номере предусмотрена защита на розетках? С нами пожилой родственник.,child_facilities,apartment,0,check_hotel_facilities
+REQ026235,В памятке гостя не нашли ответа. Где прочитать правила по шуму для гостей?,quiet_hours,guesthouse,0,visitor_rules
+REQ026279,"Wi-Fi подключается, но сайты не открываются. Проверили правильность названия сети. Обновили подключение, но проблема осталась.",wifi_problem,hotel,0,wifi_info
+REQ026392,Хотелось бы избежать повторения ситуации. Передайте просьбу об уборке на ближайшее время. Как лучше поступить?,cleaning_request,hotel,0,file_complaint
+REQ026397,Добрый вечер. В номере не нашли инструкцию. В номере предусмотрена защита на розетках?,child_facilities,hotel,0,power_outage
+REQ026407,У нас небольшая семейная поездка. Можно получить свежий комплект простыней? Хотелось бы понять порядок действий.,linen_request,apartment,0,additional_towels
+REQ026417,Как получить доступ в квартиру после подтверждения брони? Нужно спланировать день приезда.,check_in,guesthouse,0,book_hotel
+REQ026421,Здравствуйте. Планируем заселиться на выходных. Есть ли отдельные места для гостей с инвалидностью?,book_parking_space,apartment,0,parking_information
+REQ026426,Полотенца при заселении оказались несвежими. Уже пробовали связться с уборкой.,cleaning_problem,hotel,1,additional_towels
+REQ026430,У нас есть небольшие особенности поездки. Где прочитать правила по шуму для гостей? Как лучше поступить?,quiet_hours,guesthouse,0,visitor_rules
+REQ026453,Хотелось бы уточнить до заселения. Включены ли полотенца и постельное бельё? Планируем работать из номера.,check_hotel_facilities,hotel,0,additional_towels
+REQ026454,Здравствуйте. Нужно уточнить всё до оплаты. Можно получить свежий комплект простыней?,linen_request,hotel,0,additional_towels
+REQ026466,В описании объекта эту информацию не нашли. Хотелось бы уточнить до заселения. Плита не реагирует на нажатия. Как лучше поступить?,appliance_problem,hotel,0,accessibility_request
+REQ026471,Планируем остановиться на несколько ночей. Можно ли организовать небольшую встречу без ночёвки?,visitor_rules,guesthouse,0,host_event
+REQ026524,"Нам понравилось место, но есть вопрос. После поездки не могу найти наушники, могли остаться у вас. Хотелось бы понять порядок действий.",lost_property,guesthouse,0,leave_review
+REQ026535,"На въезде отказала система доступа. Въезд на территорию нашли, но детали неясны.",parking_problem,hotel,0,parking_information
+REQ026574,"У нас ночной рейс и много вещей. Мы будем рядом в 11:00, получится войти?",early_check_in_request,hotel,0,store_luggage
+REQ026615,Мы приезжаем с детьми. Можно ли узнать о напитках и десертах?,check_menu,hotel,0,child_facilities
+REQ026637,Есть ли отдельная полка в холодильнике для номера? Проверяем список доступных удобств. Мы остановились в гостевом доме.,kitchen_usage,guesthouse,0,check_hotel_facilities
+REQ026650,"До приезда осталось несколько дней. Бронирование подтверждено, однако заселиться невозможно. Можно подсказать, что делать дальше?",booking_dispute,guesthouse,0,room_change_request
+REQ026652,Добрый вечер. В описании объекта эту информацию не нашли. В номере предусмотрена защита на розетках? С нами пожилой родственник.,child_facilities,apartment,0,accessibility_request
+REQ026670,Хотелось бы заранее согласовать детали. Планируем пользоваться общими зонами. Можно получить свежий комплект простыней?,linen_request,guesthouse,0,additional_towels
+REQ026675,Хотелось бы уточнить до заселения. Есть ли высокий стул в общей столовой? Как лучше поступить?,child_facilities,guesthouse,0,kitchen_usage
+REQ026679,"Подтверждение пришшло на электронную почту. У нас изменилось время приезда, обновите информацию.",change_hotel_reservation,hotel,1,check_in
+REQ026731,"У нас изменилось время приезда, обновите информацию. До приезда осталось несколько дней. Мы остановились в гостевом доме.",change_hotel_reservation,guesthouse,0,check_in
+REQ026733,В описании объекта эту информацию не нашли. Посудомоечная машина не сливает воду.,appliance_problem,hotel,0,kitchen_usage
+REQ026849,Хотим пользоваться оборудованием аккуратно. Планируем работать из номера. Включены ли полотенца и постельное бельё? Хотелось бы понять порядок действий.,check_hotel_facilities,hotel,0,additional_towels
+REQ026867,Можно получить свежий комплект простыней? Планируем пользоваться общими зонами. Нужно уточнить всё до оплаты.,linen_request,apartment,0,additional_towels
+REQ026927,Важно понять доступные услуги до заезда. Можно получить свежий комплект простыней? Хотелось бы понять порядок действий.,linen_request,apartment,0,additional_towels
+REQ026948,На ноутбуке и телефоне ситуация одинаковая. Есть ли интернет в общей зоне? Хотелось бы понять порядок действий. Проблема затрагивает два устройства.,wifi_info,apartment,0,wifi_problem
+REQ026982,Хотим остаться на три ночи. Поездка назначена на ближайший месяц. Предусмотрен ли тариф для длительного заезда?,check_hotel_offers,guesthouse,0,check_hotel_prices
+REQ026987,Мне нужен интернет для работы. Мы только что заселились. Есть ли интернет в общей зоне?,wifi_info,apartment,0,wifi_problem
+REQ027018,Планируем работать из номера. С нами пожилой родственник. Посудомоечная машина не сливает воду. Хотелось бы понять порядок действий.,appliance_problem,guesthouse,0,kitchen_usage

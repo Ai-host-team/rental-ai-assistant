@@ -1,0 +1,38 @@
+[
+  {
+    "model": "minilm_knn",
+    "max_abs_difference": 7.897615432739258e-07,
+    "predictions_identical": true,
+    "control_count": 128
+  },
+  {
+    "model": "minilm_logistic",
+    "max_abs_difference": 7.897615432739258e-07,
+    "predictions_identical": true,
+    "control_count": 128
+  },
+  {
+    "model": "minilm_svc",
+    "max_abs_difference": 7.897615432739258e-07,
+    "predictions_identical": true,
+    "control_count": 128
+  },
+  {
+    "model": "e5_knn",
+    "max_abs_difference": 2.682209014892578e-07,
+    "predictions_identical": true,
+    "control_count": 128
+  },
+  {
+    "model": "e5_logistic",
+    "max_abs_difference": 2.682209014892578e-07,
+    "predictions_identical": true,
+    "control_count": 128
+  },
+  {
+    "model": "e5_svc",
+    "max_abs_difference": 2.682209014892578e-07,
+    "predictions_identical": true,
+    "control_count": 128
+  }
+]

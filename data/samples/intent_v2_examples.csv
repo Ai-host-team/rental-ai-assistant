@@ -1,0 +1,374 @@
+﻿instruction,intent,source
+"Ключ у меня на руках, но личинка замка не поворачивается.",access_problem,synthetic_manual_v2
+Электронный пропуск перестал открывать входную дверь.,access_problem,synthetic_manual_v2
+"Набираю правильную комбинацию, панель не реагирует.",access_problem,synthetic_manual_v2
+"Заело дверной замок, не могу выйти из комнаты.",access_problem,synthetic_manual_v2
+"Карту прикладываю, а дверь не разблокируется.",access_problem,synthetic_manual_v2
+Можно ли проехать от входа до номера на инвалидной коляске?,accessibility_request,synthetic_manual_v2
+Нужны поручни возле унитаза для маломобильного гостя.,accessibility_request,synthetic_manual_v2
+Есть подъёмник вместо ступеней на входе?,accessibility_request,synthetic_manual_v2
+Предоставляете номер с широким дверным проёмом?,accessibility_request,synthetic_manual_v2
+Имеется ли безбарьерный доступ к душу?,accessibility_request,synthetic_manual_v2
+Оставьте за нами комнату ещё на сутки.,add_night,synthetic_manual_v2
+Хотим продлить проживание на две ночи без смены номера.,add_night,synthetic_manual_v2
+Можно добавить к действующей брони одну ночь?,add_night,synthetic_manual_v2
+"Нужно остаться до следующего утра, оплачиваем дополнительные сутки.",add_night,synthetic_manual_v2
+Продлите текущий заказ на день.,add_night,synthetic_manual_v2
+Принесите ещё пару банных полотенец.,additional_towels,synthetic_manual_v2
+Можно заменить мокрое полотенце на сухое?,additional_towels,synthetic_manual_v2
+Не хватает полотенца для лица.,additional_towels,synthetic_manual_v2
+Нужны дополнительные полотенца для всех гостей.,additional_towels,synthetic_manual_v2
+Заберите использованные полотенца и выдайте свежие.,additional_towels,synthetic_manual_v2
+Сплит-система дует тёплым воздухом вместо холодного.,air_conditioning_problem,synthetic_manual_v2
+Охлаждение не запускается с пульта.,air_conditioning_problem,synthetic_manual_v2
+"Кондиционер гудит, но температура не снижается.",air_conditioning_problem,synthetic_manual_v2
+У блока кондиционера не работает режим охлаждения.,air_conditioning_problem,synthetic_manual_v2
+"В комнате душно, климатическая установка не включается.",air_conditioning_problem,synthetic_manual_v2
+Барабан стирального автомата застрял на середине программы.,appliance_problem,synthetic_manual_v2
+После цикла стирки бельё заперто внутри аппарата.,appliance_problem,synthetic_manual_v2
+Насос стирального агрегата перестал откачивать жидкость.,appliance_problem,synthetic_manual_v2
+Стиралка мигает индикатором ошибки и останавливается.,appliance_problem,synthetic_manual_v2
+Стиральный автомат не выполняет отжим.,appliance_problem,synthetic_manual_v2
+У машинки для стирки вышел из строя мотор.,appliance_problem,synthetic_manual_v2
+Посудомойка завершает цикл с грязной посудой.,appliance_problem,synthetic_manual_v2
+Чайник не нагревает содержимое.,appliance_problem,synthetic_manual_v2
+У варочной панели не включается конфорка.,appliance_problem,synthetic_manual_v2
+Холодильный шкаф перестал морозить.,appliance_problem,synthetic_manual_v2
+Фен больше не подаёт воздух.,appliance_problem,synthetic_manual_v2
+"У стирального аппарата засорился фильтр, программа прервана.",appliance_problem,synthetic_manual_v2
+Стиралка зависла на этапе полоскания.,appliance_problem,synthetic_manual_v2
+Машинка для белья не откачивает жидкость после полоскания.,appliance_problem,synthetic_manual_v2
+На дисплее стирального автомата код неисправности.,appliance_problem,synthetic_manual_v2
+"Стирка остановилась, барабан не вращается.",appliance_problem,synthetic_manual_v2
+"Машинка не отжимает бельё, программа висит.",appliance_problem,synthetic_manual_v2
+В стиралке не запускается режим слива.,appliance_problem,synthetic_manual_v2
+"Оплатили один раз, но банк показывает два списания за номер.",billing_dispute,synthetic_manual_v2
+"В итоговом расчёте появилась услуга, которую мы не заказывали.",billing_dispute,synthetic_manual_v2
+"С меня удержали сумму больше согласованной, прошу разобраться.",billing_dispute,synthetic_manual_v2
+"Оспариваю начисление за уборку, она входила в тариф.",billing_dispute,synthetic_manual_v2
+Почему в счёте лишний платёж за проживание?,billing_dispute,synthetic_manual_v2
+Хочу оформить новый заказ на комнату на выходные.,book_hotel,synthetic_manual_v2
+Забронируйте свободные апартаменты для двоих на пятницу.,book_hotel,synthetic_manual_v2
+"Планируем впервые остановиться у вас, как оформить проживание?",book_hotel,synthetic_manual_v2
+Нужен новый номер с двуспальной кроватью на завтра.,book_hotel,synthetic_manual_v2
+Готов подтвердить новую бронь на три ночи.,book_hotel,synthetic_manual_v2
+Закрепите за нами место на стоянке на завтра.,book_parking_space,synthetic_manual_v2
+Хочу заранее зарезервировать машиноместо.,book_parking_space,synthetic_manual_v2
+Оформите бронь парковочного места для нашего автомобиля.,book_parking_space,synthetic_manual_v2
+Можно заказать конкретный слот в гараже?,book_parking_space,synthetic_manual_v2
+Прошу оставить свободное место под машину на даты проживания.,book_parking_space,synthetic_manual_v2
+"В ваучере указан двухместный номер, а по приезде дали одноместный.",booking_dispute,synthetic_manual_v2
+Подтверждённое размещение отменили в день приезда без согласия.,booking_dispute,synthetic_manual_v2
+"На стойке говорят, что заказа нет, хотя у меня действующая бронь.",booking_dispute,synthetic_manual_v2
+"В оплаченном заказе была отдельная ванная, а её нет.",booking_dispute,synthetic_manual_v2
+Отказываются выполнить условия подтверждённого проживания.,booking_dispute,synthetic_manual_v2
+Допускается ли проживание со своим домашним питомцем?,bring_pets,synthetic_manual_v2
+Разрешено приехать с небольшим псом?,bring_pets,synthetic_manual_v2
+Какие условия размещения с кошкой?,bring_pets,synthetic_manual_v2
+Принимаете ли путешественников с собакой-поводырём?,bring_pets,synthetic_manual_v2
+Можно привезти собственного кота на время отпуска?,bring_pets,synthetic_manual_v2
+Прошу аннулировать действующий заказ на проживание.,cancel_hotel_reservation,synthetic_manual_v2
+"Не смогу приехать, отмените уже оформленную бронь.",cancel_hotel_reservation,synthetic_manual_v2
+Уберите мою резервацию на понедельник.,cancel_hotel_reservation,synthetic_manual_v2
+"Хочу отказаться от подтверждённого номера, оформите отмену.",cancel_hotel_reservation,synthetic_manual_v2
+"Снимите действующий заказ, поездка сорвалась.",cancel_hotel_reservation,synthetic_manual_v2
+Как отменить уже подтверждённое размещение?,cancel_hotel_reservation,synthetic_manual_v2
+"Нужно аннулировать заказ, а не перенести даты.",cancel_hotel_reservation,synthetic_manual_v2
+Удалите бронь из системы по моей просьбе.,cancel_hotel_reservation,synthetic_manual_v2
+Какова неустойка за отказ от номера?,cancellation_fees,synthetic_manual_v2
+Какую часть оплаты удерживают при аннулировании заказа?,cancellation_fees,synthetic_manual_v2
+Предусмотрен ли штраф за отмену в день заезда?,cancellation_fees,synthetic_manual_v2
+"Будет ли комиссия, если я откажусь от брони?",cancellation_fees,synthetic_manual_v2
+"Интересует размер сбора за отмену, пока заказ не отменяйте.",cancellation_fees,synthetic_manual_v2
+До какого срока отмена без штрафа?,cancellation_fees,synthetic_manual_v2
+Сколько денег потеряю при отказе от проживания?,cancellation_fees,synthetic_manual_v2
+Какие финансовые санкции за аннулирование тарифа?,cancellation_fees,synthetic_manual_v2
+Перенесите уже оформленный заказ с мая на июнь.,change_hotel_reservation,synthetic_manual_v2
+В действующем бронировании нужно исправить фамилию.,change_hotel_reservation,synthetic_manual_v2
+"Хочу заменить даты проживания, число ночей прежнее.",change_hotel_reservation,synthetic_manual_v2
+Измените тип комнаты в существующей резервации до приезда.,change_hotel_reservation,synthetic_manual_v2
+Можно скорректировать параметры подтверждённого заказа?,change_hotel_reservation,synthetic_manual_v2
+Перепишите бронь на другое имя.,change_hotel_reservation,synthetic_manual_v2
+Сдвиньте текущие даты на неделю вперёд.,change_hotel_reservation,synthetic_manual_v2
+Какие удобства включены в оснащение обычного номера?,check_hotel_facilities,synthetic_manual_v2
+Имеется ли лифт на верхние этажи?,check_hotel_facilities,synthetic_manual_v2
+"Расскажите, есть ли бассейн и тренажёрный зал.",check_hotel_facilities,synthetic_manual_v2
+В комнате имеется рабочий стол и шкаф?,check_hotel_facilities,synthetic_manual_v2
+Какие общие помещения доступны проживающим?,check_hotel_facilities,synthetic_manual_v2
+Есть ли сейчас специальные акции на проживание?,check_hotel_offers,synthetic_manual_v2
+Действует ли промокод для постоянных гостей?,check_hotel_offers,synthetic_manual_v2
+Предлагаете скидку в межсезонье?,check_hotel_offers,synthetic_manual_v2
+Какие пакетные спецпредложения доступны на выходные?,check_hotel_offers,synthetic_manual_v2
+Есть ли льготная акция при недельной поездке?,check_hotel_offers,synthetic_manual_v2
+Какой стандартный тариф за ночь для двух человек?,check_hotel_prices,synthetic_manual_v2
+Сколько стоит размещение в будние дни?,check_hotel_prices,synthetic_manual_v2
+Назовите обычную цену апартаментов без скидки.,check_hotel_prices,synthetic_manual_v2
+Как рассчитывается стоимость номера на указанные даты?,check_hotel_prices,synthetic_manual_v2
+Где посмотреть расценки на проживание?,check_hotel_prices,synthetic_manual_v2
+Где найти идентификатор моего существующего заказа?,check_hotel_reservation,synthetic_manual_v2
+"Подтвердите, что оплаченная резервация остаётся действующей.",check_hotel_reservation,synthetic_manual_v2
+Хочу узнать текущий статус оформленного проживания.,check_hotel_reservation,synthetic_manual_v2
+На какие даты записан уже подтверждённый номер?,check_hotel_reservation,synthetic_manual_v2
+"Получена ли моя заявка, покажите сведения о действующем заказе.",check_hotel_reservation,synthetic_manual_v2
+"Проверьте, на кого зарегистрирована моя бронь.",check_hotel_reservation,synthetic_manual_v2
+Можно узнать номер подтверждения в системе?,check_hotel_reservation,synthetic_manual_v2
+Уточните параметры уже оформленной резервации.,check_hotel_reservation,synthetic_manual_v2
+С какого часа начинается стандартный заезд?,check_in,synthetic_manual_v2
+Какова обычная процедура получения номера при приезде?,check_in,synthetic_manual_v2
+Где регистрироваться по прибытии?,check_in,synthetic_manual_v2
+Когда выдаются ключи согласно обычному графику?,check_in,synthetic_manual_v2
+Какие документы показать при регистрации заселения?,check_in,synthetic_manual_v2
+Сообщите официальное время начала размещения.,check_in,synthetic_manual_v2
+Нужна инструкция для обычного заезда без изменения времени.,check_in,synthetic_manual_v2
+Какие блюда входят в сегодняшний завтрак?,check_menu,synthetic_manual_v2
+Есть меню ресторана с перечнем блюд?,check_menu,synthetic_manual_v2
+Что подают на обед гостям?,check_menu,synthetic_manual_v2
+Можно ознакомиться с ассортиментом готовых блюд?,check_menu,synthetic_manual_v2
+Какие варианты питания доступны в столовой?,check_menu,synthetic_manual_v2
+В котором часу заканчивается обычное проживание в день отъезда?,check_out,synthetic_manual_v2
+Куда сдать карточку после стандартного выезда?,check_out,synthetic_manual_v2
+Как проходит процедура освобождения номера?,check_out,synthetic_manual_v2
+Какое официальное время окончания проживания?,check_out,synthetic_manual_v2
+Требуется ли сдавать комнату администратору при отъезде?,check_out,synthetic_manual_v2
+К какому часу по правилам нужно покинуть апартаменты?,check_out,synthetic_manual_v2
+"Что сделать с ключом, когда уезжаем в установленное время?",check_out,synthetic_manual_v2
+Есть ли высокий стул для малыша за обеденным столом?,child_facilities,synthetic_manual_v2
+Можно получить бортик для детской кровати?,child_facilities,synthetic_manual_v2
+Предусмотрены ли заглушки для розеток для безопасности детей?,child_facilities,synthetic_manual_v2
+Есть ли игровая комната для дошкольников?,child_facilities,synthetic_manual_v2
+Выдают ли детские ванночки для младенцев?,child_facilities,synthetic_manual_v2
+Можно взять кроватку для грудного ребёнка?,child_facilities,synthetic_manual_v2
+Есть место для детской прогулочной коляски?,child_facilities,synthetic_manual_v2
+Предоставляете сиденье для кормления маленького гостя?,child_facilities,synthetic_manual_v2
+Имеется ли площадка для игр детей во дворе?,child_facilities,synthetic_manual_v2
+Нужна ступенька для ребёнка возле раковины.,child_facilities,synthetic_manual_v2
+На полу осталась грязь от предыдущих жильцов.,cleaning_problem,synthetic_manual_v2
+После уборки в комнате всё ещё пыль и пятна.,cleaning_problem,synthetic_manual_v2
+Персонал не убрал номер в согласованное время.,cleaning_problem,synthetic_manual_v2
+Постель при заселении оказалась грязной.,cleaning_problem,synthetic_manual_v2
+В ванной обнаружили мусор сразу после въезда.,cleaning_problem,synthetic_manual_v2
+Запланируйте уборку нашей комнаты на завтра.,cleaning_request,synthetic_manual_v2
+Просим освежить номер после обеда.,cleaning_request,synthetic_manual_v2
+Можно вызвать уборщицу в удобное нам время?,cleaning_request,synthetic_manual_v2
+Закажите стандартную уборку на среду.,cleaning_request,synthetic_manual_v2
+Хотим согласовать график следующей уборки.,cleaning_request,synthetic_manual_v2
+Какой телефон дежурного администратора?,customer_service,synthetic_manual_v2
+По какому каналу можно связаться со службой поддержки?,customer_service,synthetic_manual_v2
+До скольких работает ресепшен?,customer_service,synthetic_manual_v2
+Где найти контактные данные персонала?,customer_service,synthetic_manual_v2
+Сообщите часы работы стойки регистрации.,customer_service,synthetic_manual_v2
+Как курьеру пройти к нашему подъезду?,delivery_access,synthetic_manual_v2
+Разрешена ли доставка продуктов до двери апартаментов?,delivery_access,synthetic_manual_v2
+Где получить привезённую посылку?,delivery_access,synthetic_manual_v2
+Можно оставить заказ курьера на стойке?,delivery_access,synthetic_manual_v2
+Нужно передать код входа доставщику еды.,delivery_access,synthetic_manual_v2
+Разрешите въехать до установленного часа регистрации.,early_check_in_request,synthetic_manual_v2
+Можно попасть в номер утром вместо стандартного времени?,early_check_in_request,synthetic_manual_v2
+Нужно перенести наш заезд на более ранний час в тот же день.,early_check_in_request,synthetic_manual_v2
+"Приезжаем на рассвете, можно заселиться до начала регистрации?",early_check_in_request,synthetic_manual_v2
+Предоставьте раннее размещение за доплату.,early_check_in_request,synthetic_manual_v2
+Хотим добавить ещё одного проживающего к действующей броне.,extra_guests,synthetic_manual_v2
+"Друг останется ночевать с нами, как его оформить?",extra_guests,synthetic_manual_v2
+Можно увеличить число гостей в заказе на одного?,extra_guests,synthetic_manual_v2
+"Родственник будет жить у нас две ночи, оформите его.",extra_guests,synthetic_manual_v2
+Нужно зарегистрировать дополнительного человека на ночь.,extra_guests,synthetic_manual_v2
+Хочу оформить официальную претензию к объекту.,file_complaint,synthetic_manual_v2
+Где зарегистрировать письменную жалобу?,file_complaint,synthetic_manual_v2
+Подскажите процедуру подачи формального обращения руководству.,file_complaint,synthetic_manual_v2
+Прошу присвоить номер моей претензии.,file_complaint,synthetic_manual_v2
+Как направить официальную жалобу администрации?,file_complaint,synthetic_manual_v2
+Когда вернут деньги по уже оформленному возврату?,get_refund,synthetic_manual_v2
+Прошу перечислить обратно оплаченную сумму.,get_refund,synthetic_manual_v2
+Где проверить статус возврата средств?,get_refund,synthetic_manual_v2
+Как подать заявку на возврат денег на карту?,get_refund,synthetic_manual_v2
+"Возмещение ещё не поступило, уточните срок.",get_refund,synthetic_manual_v2
+Радиаторы полностью остыли посреди ночи.,heating_problem,synthetic_manual_v2
+Обогреватель помещения больше не даёт тепла.,heating_problem,synthetic_manual_v2
+"Система отопления отключилась, в комнате холодно.",heating_problem,synthetic_manual_v2
+Котёл не нагревает батареи.,heating_problem,synthetic_manual_v2
+"Термостат отопления включён, но воздух остаётся холодным.",heating_problem,synthetic_manual_v2
+Хотим арендовать зал для небольшого банкета.,host_event,synthetic_manual_v2
+Можно провести деловую встречу на вашей площадке?,host_event,synthetic_manual_v2
+Организуете семейный праздник в помещении объекта?,host_event,synthetic_manual_v2
+Нужна площадка для конференции с оборудованием.,host_event,synthetic_manual_v2
+Какие условия проведения мероприятия у вас?,host_event,synthetic_manual_v2
+Переключите этот разговор на живого сотрудника.,human_agent,synthetic_manual_v2
+"Хочу общаться с человеком, а не с автоматической системой.",human_agent,synthetic_manual_v2
+Соедините меня сейчас с ответственным менеджером.,human_agent,synthetic_manual_v2
+Передайте диалог оператору поддержки.,human_agent,synthetic_manual_v2
+"Позовите администратора лично, пожалуйста.",human_agent,synthetic_manual_v2
+Нужен кассовый чек за проживание.,invoices,synthetic_manual_v2
+Пришлите счёт с реквизитами нашей организации.,invoices,synthetic_manual_v2
+Как получить закрывающий акт за поездку?,invoices,synthetic_manual_v2
+Исправьте имя в платёжном документе.,invoices,synthetic_manual_v2
+Выдайте квитанцию для бухгалтерии.,invoices,synthetic_manual_v2
+Можно самостоятельно готовить на общей кухне?,kitchen_usage,synthetic_manual_v2
+Есть кастрюли и столовые приборы для гостей?,kitchen_usage,synthetic_manual_v2
+Разрешено пользоваться плитой для приготовления еды?,kitchen_usage,synthetic_manual_v2
+Где находится кухонная зона для самостоятельной готовки?,kitchen_usage,synthetic_manual_v2
+Имеется ли посуда для разогрева пищи?,kitchen_usage,synthetic_manual_v2
+Разрешите покинуть номер после установленного часа выезда.,late_check_out_request,synthetic_manual_v2
+Нужны дополнительные несколько часов перед отъездом.,late_check_out_request,synthetic_manual_v2
+Можно задержаться в комнате дольше стандартного времени?,late_check_out_request,synthetic_manual_v2
+Хотим оформить более позднее освобождение апартаментов.,late_check_out_request,synthetic_manual_v2
+"Самолёт вечером, согласуйте выезд на несколько часов позже.",late_check_out_request,synthetic_manual_v2
+Входит ли использование стирального автомата в тариф?,laundry_information,synthetic_manual_v2
+Как выбрать режим стирки в общей прачечной?,laundry_information,synthetic_manual_v2
+Где взять порошок для машинки?,laundry_information,synthetic_manual_v2
+Можно ли пользоваться отжимом и сушилкой для белья?,laundry_information,synthetic_manual_v2
+Какая стоимость одного цикла стирки?,laundry_information,synthetic_manual_v2
+Нужно узнать правила использования барабанной машинки.,laundry_information,synthetic_manual_v2
+Разрешено стирать личную одежду на территории объекта?,laundry_information,synthetic_manual_v2
+Где найти инструкцию по запуску исправной стиралки?,laundry_information,synthetic_manual_v2
+Есть ли услуга стирки и глажения рубашек?,laundry_information,synthetic_manual_v2
+В какое время открыта общая прачечная?,laundry_information,synthetic_manual_v2
+Где поставить оценку нашему проживанию?,leave_review,synthetic_manual_v2
+Хочу поделиться впечатлениями и оставить отзыв.,leave_review,synthetic_manual_v2
+Как опубликовать комментарий о поездке?,leave_review,synthetic_manual_v2
+Можно написать отзыв после отъезда?,leave_review,synthetic_manual_v2
+Пришлите ссылку для оценки качества размещения.,leave_review,synthetic_manual_v2
+Нужна дополнительная простыня и наволочка.,linen_request,synthetic_manual_v2
+Принесите ещё одно одеяло.,linen_request,synthetic_manual_v2
+Можно получить чистый комплект постельного белья?,linen_request,synthetic_manual_v2
+Замените пододеяльник на свежий.,linen_request,synthetic_manual_v2
+Не хватает подушки на второй кровати.,linen_request,synthetic_manual_v2
+Посоветуйте интересный музей поблизости.,local_recommendation,synthetic_manual_v2
+Куда сходить вечером рядом с домом?,local_recommendation,synthetic_manual_v2
+Какие местные кафе рекомендуете туристам?,local_recommendation,synthetic_manual_v2
+Подскажите красивый пеший маршрут по городу.,local_recommendation,synthetic_manual_v2
+Где в окрестностях купить продукты?,local_recommendation,synthetic_manual_v2
+Уронил ключ от номера по дороге и не могу найти.,lost_key,synthetic_manual_v2
+Потерялась электронная карта доступа.,lost_key,synthetic_manual_v2
+Ключ-карточка пропала из кармана.,lost_key,synthetic_manual_v2
+Утерян брелок от входа в апартаменты.,lost_key,synthetic_manual_v2
+Не могу найти выданный объектом физический ключ.,lost_key,synthetic_manual_v2
+Оставил зарядное устройство в комнате после отъезда.,lost_property,synthetic_manual_v2
+"Не нахожу собственные очки, возможно забыл в номере.",lost_property,synthetic_manual_v2
+"Пропал мой чемодан, помогите разыскать.",lost_property,synthetic_manual_v2
+Забыта куртка в шкафу при выезде.,lost_property,synthetic_manual_v2
+Нашли ли личный кошелёк гостя в комнате?,lost_property,synthetic_manual_v2
+"Человек потерял сознание, нужна срочная медицинская помощь.",medical_emergency,synthetic_manual_v2
+У проживающего внезапно начались судороги.,medical_emergency,synthetic_manual_v2
+"Гость задыхается и не может говорить, вызовите медиков.",medical_emergency,synthetic_manual_v2
+"Сильное кровотечение, требуется скорая помощь.",medical_emergency,synthetic_manual_v2
+"Ребёнку стало резко плохо, он не реагирует на голос.",medical_emergency,synthetic_manual_v2
+Соседи включили громкую музыку и мешают спать.,noise_complaint,synthetic_manual_v2
+За стеной всю ночь слышны крики.,noise_complaint,synthetic_manual_v2
+"В коридоре шумят, невозможно отдохнуть.",noise_complaint,synthetic_manual_v2
+Сверху постоянный топот после полуночи.,noise_complaint,synthetic_manual_v2
+Громкая вечеринка в соседней комнате уже мешает нам.,noise_complaint,synthetic_manual_v2
+Сколько стоит обычное пользование парковкой?,parking_information,synthetic_manual_v2
+Есть ли места для машины рядом с объектом?,parking_information,synthetic_manual_v2
+Какие правила въезда на стоянку?,parking_information,synthetic_manual_v2
+Уточните условия бесплатной парковки для гостей.,parking_information,synthetic_manual_v2
+Где располагается гараж и каковы часы работы?,parking_information,synthetic_manual_v2
+Оплаченное место оказалось занято чужой машиной.,parking_problem,synthetic_manual_v2
+Шлагбаум стоянки не открывается при действующем пропуске.,parking_problem,synthetic_manual_v2
+Автомобиль заблокировали на парковке.,parking_problem,synthetic_manual_v2
+"Паркомат не принимает оплату, не можем выехать.",parking_problem,synthetic_manual_v2
+Нам не предоставили обещанное парковочное место.,parking_problem,synthetic_manual_v2
+В кухонном шкафу обнаружены крысиные экскременты.,pest_complaint,synthetic_manual_v2
+По кладовой пробежал крупный грызун с длинным хвостом.,pest_complaint,synthetic_manual_v2
+"Из вентиляции вылезла крыса, нужна обработка помещения.",pest_complaint,synthetic_manual_v2
+На полу следы крысиных лап и погрызенные упаковки.,pest_complaint,synthetic_manual_v2
+"В комнате появились блохи, требуется дезинсекция.",pest_complaint,synthetic_manual_v2
+"За шкафом слышны грызуны, обнаружены норы.",pest_complaint,synthetic_manual_v2
+Возле мусорного ведра нашли крысиный помёт.,pest_complaint,synthetic_manual_v2
+Внутри жилья поселились грызуны.,pest_complaint,synthetic_manual_v2
+Между стенами скребётся крыса ночью.,pest_complaint,synthetic_manual_v2
+Нашли живого вредителя в кухонной тумбе.,pest_complaint,synthetic_manual_v2
+Под мойкой обнаружили крысиное гнездо.,pest_complaint,synthetic_manual_v2
+На кухне бегают мелкие грызуны.,pest_complaint,synthetic_manual_v2
+Собака соседнего гостя непрерывно лает и бросается на людей.,pet_issue,synthetic_manual_v2
+Чужой кот испортил вещи в нашей комнате.,pet_issue,synthetic_manual_v2
+Питомец другого жильца оставляет грязь в коридоре.,pet_issue,synthetic_manual_v2
+На нас прыгает чужая собака в общей зоне.,pet_issue,synthetic_manual_v2
+Животное соседей мешает пользоваться общими помещениями.,pet_issue,synthetic_manual_v2
+Во всех комнатах одновременно исчезло электричество.,power_outage,synthetic_manual_v2
+Розетки и освещение во всей квартире обесточены.,power_outage,synthetic_manual_v2
+"Полностью пропало питание объекта, не работает ни один светильник.",power_outage,synthetic_manual_v2
+Выключилось электричество на всём этаже.,power_outage,synthetic_manual_v2
+"Нет электроснабжения во всём номере, не отдельный прибор.",power_outage,synthetic_manual_v2
+С какого часа по правилам запрещено громко шуметь?,quiet_hours,synthetic_manual_v2
+Какое время тишины установлено для жильцов?,quiet_hours,synthetic_manual_v2
+Можно ли слушать музыку днём согласно правилам?,quiet_hours,synthetic_manual_v2
+До которого часа разрешены шумные занятия?,quiet_hours,synthetic_manual_v2
+Какие ограничения на громкость действуют ночью?,quiet_hours,synthetic_manual_v2
+Хотим узнать расписание тихих часов.,quiet_hours,synthetic_manual_v2
+В какое время необходимо соблюдать тишину?,quiet_hours,synthetic_manual_v2
+"Уже заселились, хотим переехать в другую комнату.",room_change_request,synthetic_manual_v2
+Можно переселить нас в соседние апартаменты?,room_change_request,synthetic_manual_v2
+Просим заменить выданный номер на другой во время проживания.,room_change_request,synthetic_manual_v2
+Нужно сменить комнату после въезда.,room_change_request,synthetic_manual_v2
+"Предоставьте другую комнату вместо той, в которой сейчас живём.",room_change_request,synthetic_manual_v2
+У газового котла ощущается резкий газовый запах.,safety_incident,synthetic_manual_v2
+Слышно шипение из газовой трубы и чувствуется запах топлива.,safety_incident,synthetic_manual_v2
+"В помещении возможна утечка бытового газа, нужна срочная помощь.",safety_incident,synthetic_manual_v2
+В кухне стойкий запах газа возле выключенной плиты.,safety_incident,synthetic_manual_v2
+"Пахнет газом из-под газового оборудования, опасаемся утечки.",safety_incident,synthetic_manual_v2
+Сработал сигнализатор загазованности на кухне.,safety_incident,synthetic_manual_v2
+Из розетки пошёл дым и видны искры.,safety_incident,synthetic_manual_v2
+"Из-под двери виден дым, возможно возгорание.",safety_incident,synthetic_manual_v2
+Вода попадает прямо в открытый электрический щит.,safety_incident,synthetic_manual_v2
+Есть запах бытового газа в коридоре возле счётчика.,safety_incident,synthetic_manual_v2
+Чувствуется газовый запах по всему помещению.,safety_incident,synthetic_manual_v2
+"Из вентиляции тянет газом, есть подозрение на утечку.",safety_incident,synthetic_manual_v2
+Организуете встречу гостя машиной в аэропорту?,shuttle_service,synthetic_manual_v2
+Можно заказать трансфер объекта к вокзалу?,shuttle_service,synthetic_manual_v2
+Во сколько отправляется ваш шаттл?,shuttle_service,synthetic_manual_v2
+Как забронировать поездку на вашем микроавтобусе?,shuttle_service,synthetic_manual_v2
+Нужна перевозка от терминала до места проживания.,shuttle_service,synthetic_manual_v2
+Из шкафа тянет затхлостью и мокрой тканью.,smell_complaint,synthetic_manual_v2
+После уборки долго держится запах чистящего средства без признаков опасности.,smell_complaint,synthetic_manual_v2
+"В комнате запах старого табака, неприятно находиться.",smell_complaint,synthetic_manual_v2
+Под раковиной неприятный запах канализации.,smell_complaint,synthetic_manual_v2
+В спальне пахнет сырой одеждой и плесенью.,smell_complaint,synthetic_manual_v2
+В воздухе стойкий аромат чужих духов.,smell_complaint,synthetic_manual_v2
+От ковра идёт неприятный затхлый запах.,smell_complaint,synthetic_manual_v2
+"В комнате запах вчерашней еды, хочется проветрить.",smell_complaint,synthetic_manual_v2
+Где разрешено курение на территории объекта?,smoking_rules,synthetic_manual_v2
+Можно курить на открытом балконе по правилам?,smoking_rules,synthetic_manual_v2
+Есть специальная площадка для курящих?,smoking_rules,synthetic_manual_v2
+Какие ограничения на электронные сигареты?,smoking_rules,synthetic_manual_v2
+Разрешено ли курить вне комнаты?,smoking_rules,synthetic_manual_v2
+Можно оставить чемоданы на хранение до заезда?,store_luggage,synthetic_manual_v2
+Где сдать багаж после освобождения номера?,store_luggage,synthetic_manual_v2
+Есть камера хранения на несколько часов?,store_luggage,synthetic_manual_v2
+Просим подержать сумки до отправления поезда.,store_luggage,synthetic_manual_v2
+Можно забрать оставленный на хранение багаж вечером?,store_luggage,synthetic_manual_v2
+Где находится контейнер для бытовых отходов?,trash_disposal,synthetic_manual_v2
+Как сортировать мусор согласно правилам дома?,trash_disposal,synthetic_manual_v2
+Куда выносить заполненные мусорные пакеты?,trash_disposal,synthetic_manual_v2
+В какие часы можно выбрасывать отходы?,trash_disposal,synthetic_manual_v2
+Есть отдельные баки для стекла и бумаги?,trash_disposal,synthetic_manual_v2
+Может ли знакомый зайти ненадолго без ночёвки?,visitor_rules,synthetic_manual_v2
+Какие правила допуска дневных посетителей?,visitor_rules,synthetic_manual_v2
+"Нужно ли регистрировать человека, пришедшего в гости на час?",visitor_rules,synthetic_manual_v2
+Разрешено принять друга вечером без проживания?,visitor_rules,synthetic_manual_v2
+До какого времени могут находиться посетители?,visitor_rules,synthetic_manual_v2
+Раковина наполняется при открытом сливном отверстии.,water_problem,synthetic_manual_v2
+"Из смесителя идёт слабый напор, пользоваться невозможно.",water_problem,synthetic_manual_v2
+Течёт соединение трубы под мойкой.,water_problem,synthetic_manual_v2
+В душевой вода стоит на полу из-за засора.,water_problem,synthetic_manual_v2
+Горячая вода отсутствует во всех кранах.,water_problem,synthetic_manual_v2
+"В санузле забился водосток, жидкость не проходит.",water_problem,synthetic_manual_v2
+Кран капает даже в закрытом положении.,water_problem,synthetic_manual_v2
+Сифон раковины не пропускает воду.,water_problem,synthetic_manual_v2
+Перестал работать водопровод в апартаментах.,water_problem,synthetic_manual_v2
+"Протекает труба в ванной, намокает стена.",water_problem,synthetic_manual_v2
+Сообщите пароль гостевой беспроводной сети.,wifi_info,synthetic_manual_v2
+Как называется сеть для жильцов?,wifi_info,synthetic_manual_v2
+Нужно ли платить за подключение к интернету?,wifi_info,synthetic_manual_v2
+Где указаны данные для входа в Wi-Fi?,wifi_info,synthetic_manual_v2
+Можно подключить несколько устройств по правилам?,wifi_info,synthetic_manual_v2
+Как получить учётные данные для интернета?,wifi_info,synthetic_manual_v2
+Есть ли бесплатный беспроводной доступ в номере?,wifi_info,synthetic_manual_v2
+Как зарегистрироваться в гостевой сети без проблемы подключения?,wifi_info,synthetic_manual_v2
+"Ноутбук видит сеть, но страницы не загружаются.",wifi_problem,synthetic_manual_v2
+Соединение с интернетом обрывается каждые минуты.,wifi_problem,synthetic_manual_v2
+Беспроводная сеть исчезла с телефона и компьютера.,wifi_problem,synthetic_manual_v2
+"Роутер включён, но передачи данных нет.",wifi_problem,synthetic_manual_v2
+"Интернет работает с перебоями, скорость почти нулевая.",wifi_problem,synthetic_manual_v2
+Не удаётся войти в сеть с верным паролем.,wifi_problem,synthetic_manual_v2
+"Подключение установлено, а доступа в интернет нет.",wifi_problem,synthetic_manual_v2
+Маршрутизатор перестал раздавать сеть.,wifi_problem,synthetic_manual_v2

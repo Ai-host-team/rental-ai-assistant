@@ -1,0 +1,259 @@
+{
+  "n_pairs": 18,
+  "both_correct": 10,
+  "pair_accuracy": 0.5555555555555556,
+  "pairs": [
+    {
+      "instruction": "А скидка за неделю всё-таки действует?",
+      "true": [
+        "low",
+        "low"
+      ],
+      "predicted": [
+        "low",
+        "medium"
+      ],
+      "both_correct": false,
+      "labels_differ": false,
+      "prediction_differs": true
+    },
+    {
+      "instruction": "Так какая будет итоговая сумма за нашу комнату?",
+      "true": [
+        "low",
+        "low"
+      ],
+      "predicted": [
+        "low",
+        "medium"
+      ],
+      "both_correct": false,
+      "labels_differ": false,
+      "prediction_differs": true
+    },
+    {
+      "instruction": "С нашим питомцем точно можно приехать?",
+      "true": [
+        "low",
+        "low"
+      ],
+      "predicted": [
+        "low",
+        "low"
+      ],
+      "both_correct": true,
+      "labels_differ": false,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Сеть есть, но интернет как-то не работает.",
+      "true": [
+        "medium",
+        "medium"
+      ],
+      "predicted": [
+        "medium",
+        "medium"
+      ],
+      "both_correct": true,
+      "labels_differ": false,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Опять душ холодный. Что с ним делать?",
+      "true": [
+        "medium",
+        "high"
+      ],
+      "predicted": [
+        "medium",
+        "high"
+      ],
+      "both_correct": true,
+      "labels_differ": true,
+      "prediction_differs": true
+    },
+    {
+      "instruction": "Код не срабатывает, я у двери.",
+      "true": [
+        "medium",
+        "high"
+      ],
+      "predicted": [
+        "high",
+        "high"
+      ],
+      "both_correct": false,
+      "labels_differ": true,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Батарея почти холодная, можно что-то сделать?",
+      "true": [
+        "medium",
+        "high"
+      ],
+      "predicted": [
+        "medium",
+        "medium"
+      ],
+      "both_correct": false,
+      "labels_differ": true,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Телевизор опять показывает только чёрный экран.",
+      "true": [
+        "medium",
+        "medium"
+      ],
+      "predicted": [
+        "medium",
+        "medium"
+      ],
+      "both_correct": true,
+      "labels_differ": false,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Когда поступят деньги за отменённую ночь?",
+      "true": [
+        "low",
+        "medium"
+      ],
+      "predicted": [
+        "medium",
+        "medium"
+      ],
+      "both_correct": false,
+      "labels_differ": true,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Можете прислать уборку к четырём?",
+      "true": [
+        "medium",
+        "medium"
+      ],
+      "predicted": [
+        "medium",
+        "medium"
+      ],
+      "both_correct": true,
+      "labels_differ": false,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Не получается выехать с парковки.",
+      "true": [
+        "medium",
+        "high"
+      ],
+      "predicted": [
+        "high",
+        "high"
+      ],
+      "both_correct": false,
+      "labels_differ": true,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Можете выслать документ за проживание?",
+      "true": [
+        "low",
+        "low"
+      ],
+      "predicted": [
+        "low",
+        "low"
+      ],
+      "both_correct": true,
+      "labels_differ": false,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Что означает этот писк на потолке?",
+      "true": [
+        "medium",
+        "critical"
+      ],
+      "predicted": [
+        "medium",
+        "critical"
+      ],
+      "both_correct": true,
+      "labels_differ": true,
+      "prediction_differs": true
+    },
+    {
+      "instruction": "Ему всё ещё плохо, что нам делать?",
+      "true": [
+        "medium",
+        "critical"
+      ],
+      "predicted": [
+        "critical",
+        "critical"
+      ],
+      "both_correct": false,
+      "labels_differ": true,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Тут пахнет чем-то неприятным, кому сказать?",
+      "true": [
+        "medium",
+        "critical"
+      ],
+      "predicted": [
+        "medium",
+        "critical"
+      ],
+      "both_correct": true,
+      "labels_differ": true,
+      "prediction_differs": true
+    },
+    {
+      "instruction": "Интернет опять не работает! Ну сколько можно?!",
+      "true": [
+        "medium",
+        "medium"
+      ],
+      "predicted": [
+        "medium",
+        "high"
+      ],
+      "both_correct": false,
+      "labels_differ": false,
+      "prediction_differs": true
+    },
+    {
+      "instruction": "Да что ж такое, где посмотреть ваши скидки?!",
+      "true": [
+        "low",
+        "low"
+      ],
+      "predicted": [
+        "low",
+        "low"
+      ],
+      "both_correct": true,
+      "labels_differ": false,
+      "prediction_differs": false
+    },
+    {
+      "instruction": "Кажется, у вас осталась моя сумка.",
+      "true": [
+        "low",
+        "high"
+      ],
+      "predicted": [
+        "low",
+        "high"
+      ],
+      "both_correct": true,
+      "labels_differ": true,
+      "prediction_differs": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "cold_load_seconds": 6.914961416972801,
+  "predictions": [
+    "access_problem",
+    "store_luggage"
+  ],
+  "offline_verified": true,
+  "single_batch_match": true,
+  "mps_allocated_mb": 450.55615234375,
+  "mps_driver_allocated_mb": 1064.625,
+  "platform": "macOS-26.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "torch_threads": 4,
+  "single_p50_ms": 16.014792025089264,
+  "single_p95_ms": 20.74829782359302,
+  "batch_throughput_per_second": 448.51092478403933,
+  "process_peak_ram_mb": 751.03125,
+  "ram_scope": "process_lifetime_high_water_mark",
+  "device": "mps",
+  "sample_size": 256,
+  "repeats": 3,
+  "batch_size": 32
+}

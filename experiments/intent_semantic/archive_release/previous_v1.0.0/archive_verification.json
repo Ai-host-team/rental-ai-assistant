@@ -1,0 +1,23 @@
+{
+  "cold_load_seconds": 7.009299749974161,
+  "predictions": [
+    "access_problem",
+    "store_luggage"
+  ],
+  "offline_verified": true,
+  "single_batch_match": true,
+  "platform": "macOS-26.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "torch_threads": 4,
+  "single_p50_ms": 20.89568745577708,
+  "single_p95_ms": 24.173941678600386,
+  "batch_throughput_per_second": 245.6346083733575,
+  "process_peak_ram_mb": 881.15625,
+  "ram_scope": "process_lifetime_high_water_mark",
+  "device": "cpu",
+  "sample_size": 256,
+  "repeats": 3,
+  "batch_size": 32,
+  "archive_sha256": "51d1f2ceb5db727aff296fc5f7e0a8e7ad29319841d253a3446c50b636a3e3a6",
+  "verified_from_unpacked_archive": true
+}

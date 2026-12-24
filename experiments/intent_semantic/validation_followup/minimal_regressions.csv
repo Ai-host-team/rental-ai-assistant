@@ -1,0 +1,25 @@
+request_id,instruction,intent,baseline_prediction,minimal_prediction,archive_prediction,hybrid_prediction
+REQ001170,"Да что же это такое, как проверить сбооры за отмену проживания? Нужна ваша помощь.",cancellation_fees,cancellation_fees,cancel_hotel_reservation,cancellation_fees,cancel_hotel_reservation
+REQ001730,"Да что же это таоке, можно запросить раннее заселение? Где мне найти нужный раздел?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ001761,"Блин, мжоно запросить раннее заселение? Что нужно сделать?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ001805,"Чёрт возьми, можно запросить раннее заселение? Куда лучеш обратиться?",check_in,check_in,early_check_in_request,early_check_in_request,early_check_in_request
+REQ007607,Хочу аннулирвать бронь гостиницы. Как это оформить?,cancel_hotel_reservation,cancel_hotel_reservation,book_hotel,cancel_hotel_reservation,book_hotel
+REQ015223,"Чёрт возьми, хочу уточнить условия проживания с животными. Подскажиет, пожалуйста.",bring_pets,bring_pets,pet_issue,bring_pets,bring_pets
+REQ015487,"Да что же это такое, хочу уточнить усолвия проживания с животными. Хотелось бы уточнить детали.",bring_pets,bring_pets,pet_issue,bring_pets,bring_pets
+REQ015742,"Чёрт возьми, хочу уточнить условия проживания с живтными. Расскажите, пожалуйста, подробнее.",bring_pets,bring_pets,pet_issue,bring_pets,bring_pets
+REQ017644,Добрый день. Плита не реагирует на нажатия.,appliance_problem,appliance_problem,access_problem,access_problem,access_problem
+REQ018474,"Поезд может прибыть с задержкой. Здравствуйте. Нужно спланировать день приезда. Мы будем рядом в 11:00, получится войти?",early_check_in_request,early_check_in_request,check_in,check_in,early_check_in_request
+REQ019564,В холодильнике лежат продукты предыдущих гостей. Мы заселились сегодня.,cleaning_problem,cleaning_problem,kitchen_usage,kitchen_usage,cleaning_problem
+REQ019906,Нужна помщоь с уборкой после ребёнка. Хотелось бы избежать повторения ситуации.,cleaning_request,cleaning_request,cleaning_problem,cleaning_request,cleaning_problem
+REQ020230,Останавливаемся на несколько дней. Есть ли утюг и гладильная доска? Как лучше поступить?,laundry_information,laundry_information,check_hotel_facilities,check_hotel_facilities,check_hotel_facilities
+REQ021041,В номере не нашли инструкцию. Плита не реагирует на нажатия.,appliance_problem,appliance_problem,access_problem,access_problem,appliance_problem
+REQ021344,У нас будет много багажа. Есть ли возможность заменить полотенце вечером?,additional_towels,additional_towels,linen_request,linen_request,additional_towels
+REQ021828,В номере мокрый пол из-за неисправной сантехники. Нужна помощь до следующего дня.,water_problem,water_problem,cleaning_problem,cleaning_problem,water_problem
+REQ022528,Мы заселились сегодня. Здравствуйте. Хотелось бы избежать повторения ситуации. Нужна помощь с уборкой после ребёнка.,cleaning_request,cleaning_request,cleaning_problem,cleaning_request,cleaning_problem
+REQ022732,Мы приехали с ребёнком. В номере предусмотрена защита на розетках? Проверяем список доступных удобств.,child_facilities,child_facilities,check_hotel_facilities,child_facilities,check_hotel_facilities
+REQ023246,Хочу узнать срок перечисления денег обратно. Хотелось бы решить вопрос до закрытия бухгалтерского периода.,get_refund,get_refund,invoices,invoices,get_refund
+REQ024064,Есть ли возможность заменить полотенце вечером? Планируем пользоваться общими зонами.,additional_towels,additional_towels,change_hotel_reservation,change_hotel_reservation,additional_towels
+REQ025184,Поезд отправляется после обеда. Мы оставались на несколько ночей. Куда оставить ключ при отъезде? Как лучше поступить?,check_out,check_out,late_check_out_request,lost_key,late_check_out_request
+REQ025254,В описании объекта информация неполная. Планируем пользоваться общими зонами. Есть ли возможность заменить полотенце вечером?,additional_towels,additional_towels,change_hotel_reservation,change_hotel_reservation,additional_towels
+REQ025982,Выезжаем очень рано утром. Куда оставить ключ при отъезде?,check_out,check_out,lost_key,lost_key,check_out
+REQ026041,Мы пока не распаковали вещи. Обращаемся сразу после обнаружения. Нужна помощь с уборкой после ребёнка.,cleaning_request,cleaning_request,cleaning_problem,cleaning_problem,cleaning_problem
