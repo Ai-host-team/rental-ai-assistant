@@ -15,9 +15,9 @@ from sklearn.svm import LinearSVC
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.ml.contracts import GuestRequest  # noqa: E402
-from src.ml.critical_detector import TwoStagePriorityClassifier  # noqa: E402
-from src.ml.priority import (  # noqa: E402
+from src.ml.contracts import GuestRequest
+from src.ml.critical_detector import TwoStagePriorityClassifier
+from src.ml.priority import (
     PRIORITY_LABELS,
     PriorityClassifier,
     compose_request,

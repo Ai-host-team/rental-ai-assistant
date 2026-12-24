@@ -2,14 +2,14 @@
 import argparse
 import hashlib
 import json
-from importlib.metadata import version
-from pathlib import Path
 import platform
 import subprocess
-import tempfile
 import sys
-from time import perf_counter
+import tempfile
 import warnings
+from importlib.metadata import version
+from pathlib import Path
+from time import perf_counter
 
 import joblib
 import numpy as np
@@ -30,7 +30,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from src.ml.datasets import INTENTS, load_splits
-from src.ml.intent_classical import ClassicalIntentClassifier, MODEL_VERSION, load_model
+from src.ml.intent_classical import MODEL_VERSION, ClassicalIntentClassifier, load_model
 from src.ml.preprocessing import PREPROCESSING_VERSION, preprocess_batch, tokenize_text
 
 OUT = ROOT / 'experiments/intent_classical'

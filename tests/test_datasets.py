@@ -1,8 +1,20 @@
 import os
 from pathlib import Path
+
 import pandas as pd
 import pytest
-from src.ml.datasets import (ROOT, EXPECTED_COLUMNS, ALLOWED, validate_frame, validate_splits, load_splits, groups_for, row_to_request, read_csv)
+
+from src.ml.datasets import (
+    ALLOWED,
+    EXPECTED_COLUMNS,
+    ROOT,
+    groups_for,
+    load_splits,
+    read_csv,
+    row_to_request,
+    validate_frame,
+    validate_splits,
+)
 
 
 def frame(rid='a', esc='0'):

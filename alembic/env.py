@@ -1,13 +1,10 @@
+import os
 from logging.config import fileConfig
 
-from sqlalchemy import engine_from_config
-from sqlalchemy import pool
+from sqlalchemy import engine_from_config, pool
 
+import src.api.db.models  # noqa: F401 — регистрирует таблицы в Base.metadata для автогенерации
 from alembic import context
-
-import os
-
-import src.api.db.models
 from src.api.db.base import Base
 
 # this is the Alembic Config object, which provides

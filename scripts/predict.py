@@ -18,8 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.ml.contracts import GuestRequest  # noqa: E402
-from src.ml.service import CONFIG_PATH, MLService, ModelUnavailable  # noqa: E402
+from src.ml.contracts import GuestRequest
+from src.ml.service import CONFIG_PATH, MLService, ModelUnavailable
 
 
 def parser() -> argparse.ArgumentParser:

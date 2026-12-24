@@ -16,10 +16,10 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.ml.contracts import GuestRequest, Prediction  # noqa: E402
-from src.ml.decision_engine import route  # noqa: E402
-from src.ml.priority import load_model  # noqa: E402
-from src.ml.service import MLService, load_category_map  # noqa: E402
+from src.ml.contracts import GuestRequest, Prediction
+from src.ml.decision_engine import route
+from src.ml.priority import load_model
+from src.ml.service import MLService, load_category_map
 
 PRIORITY_DIR = ROOT / 'artifacts' / 'priority'
 

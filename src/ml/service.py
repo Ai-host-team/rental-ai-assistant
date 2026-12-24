@@ -62,7 +62,7 @@ class MLService:
         self.threat_rule = threat_rule or (lambda request: False)
 
     @classmethod
-    def load(cls, config_path: str | Path | None = None, threat_rule=None) -> 'MLService':
+    def load(cls, config_path: str | Path | None = None, threat_rule=None) -> MLService:
         path = Path(config_path) if config_path is not None else CONFIG_PATH
         config = json.loads(path.read_text(encoding='utf-8'))
         root = path.resolve().parents[1]

@@ -31,6 +31,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import sklearn
+from sklearn.decomposition import TruncatedSVD
 from sklearn.dummy import DummyClassifier
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
@@ -38,16 +39,15 @@ from sklearn.metrics import confusion_matrix, f1_score, precision_score, recall_
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import Normalizer
-from sklearn.decomposition import TruncatedSVD
 from sklearn.svm import LinearSVC
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.ml.contracts import GuestRequest  # noqa: E402
-from src.ml.critical_detector import critical_decision_scores  # noqa: E402
-from src.ml.datasets import load_splits, read_csv  # noqa: E402
-from src.ml.priority import (  # noqa: E402
+from src.ml.contracts import GuestRequest
+from src.ml.critical_detector import critical_decision_scores
+from src.ml.datasets import load_splits, read_csv
+from src.ml.priority import (
     MODEL_VERSION,
     PRIORITY_LABELS,
     compose_parts,
@@ -217,7 +217,7 @@ def priority_metrics(y_true, y_pred) -> dict:
         'critical_to_low_or_medium': int((critical & np.isin(y_pred, ['low', 'medium'])).sum()),
         'critical_predicted': int(predicted_critical.sum()),
         'n_critical': int(critical.sum()),
-        'n': int(len(y_true)),
+        'n': len(y_true),
     }
 
 

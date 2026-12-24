@@ -1,15 +1,20 @@
 """Проверки контракта, предсказаний и сериализации классической модели."""
 import json
-from pathlib import Path
 import subprocess
 import sys
+from pathlib import Path
 
 import joblib
 import numpy as np
 import pytest
 
 from src.ml.contracts import Classifier, GuestRequest
-from src.ml.intent_classical import ClassicalIntentClassifier, load_model, normalize_scores, interactive_predict
+from src.ml.intent_classical import (
+    ClassicalIntentClassifier,
+    interactive_predict,
+    load_model,
+    normalize_scores,
+)
 
 
 @pytest.fixture(scope='module')

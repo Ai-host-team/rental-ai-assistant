@@ -1,8 +1,8 @@
 """Обучение и инференс классического ансамбля классификации намерений."""
-from pathlib import Path
-from collections.abc import Sequence
-from time import perf_counter
 import warnings
+from collections.abc import Sequence
+from pathlib import Path
+from time import perf_counter
 
 import joblib
 import numpy as np

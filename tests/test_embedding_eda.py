@@ -1,7 +1,7 @@
 """Offline tests of notebook calculations: no model downloads and no CUDA."""
 
-import copy
 import ast
+import copy
 import gc
 import json
 import tempfile
@@ -11,7 +11,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTEBOOK = json.loads((ROOT / "notebooks/01_eda_dataset.ipynb").read_text())

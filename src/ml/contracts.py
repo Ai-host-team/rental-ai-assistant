@@ -1,7 +1,8 @@
 """Общий контракт инференса (раздел 7 технического задания)."""
+from collections.abc import Sequence
 from dataclasses import dataclass
 from math import isfinite
-from typing import Literal, Protocol, Sequence, runtime_checkable
+from typing import Literal, Protocol, runtime_checkable
 
 PropertyType = Literal['hotel', 'apartment', 'guesthouse']
 GuestStage = Literal['before', 'during', 'after']

@@ -4,6 +4,7 @@
 """
 
 from getpass import getpass
+
 from src.api.core.security import hash_password
 
 

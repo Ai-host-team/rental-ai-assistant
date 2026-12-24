@@ -1,12 +1,14 @@
 """Load frozen Refined splits; validate against the original split manifest."""
 from itertools import combinations
 from pathlib import Path
+
 import pandas as pd
+
 from .contracts import GuestRequest
 
 ROOT = Path(__file__).resolve().parents[2]
-EXPECTED_COLUMNS = tuple('request_id instruction intent category property_type property_id guest_stage previous_dialogue policy_context has_typos needs_escalation priority triage_action language'.split())
-INTENTS = frozenset('''access_problem accessibility_request add_night additional_towels air_conditioning_problem appliance_problem billing_dispute book_hotel book_parking_space booking_dispute bring_pets cancel_hotel_reservation cancellation_fees change_hotel_reservation check_hotel_facilities check_hotel_offers check_hotel_prices check_hotel_reservation check_in check_menu check_out child_facilities cleaning_problem cleaning_request customer_service delivery_access early_check_in_request extra_guests file_complaint get_refund heating_problem host_event human_agent invoices kitchen_usage late_check_out_request laundry_information leave_review linen_request local_recommendation lost_key lost_property medical_emergency noise_complaint parking_information parking_problem pest_complaint pet_issue power_outage quiet_hours room_change_request safety_incident shuttle_service smell_complaint smoking_rules store_luggage trash_disposal visitor_rules water_problem wifi_info wifi_problem'''.split())
+EXPECTED_COLUMNS = tuple(['request_id', 'instruction', 'intent', 'category', 'property_type', 'property_id', 'guest_stage', 'previous_dialogue', 'policy_context', 'has_typos', 'needs_escalation', 'priority', 'triage_action', 'language'])
+INTENTS = frozenset(['access_problem', 'accessibility_request', 'add_night', 'additional_towels', 'air_conditioning_problem', 'appliance_problem', 'billing_dispute', 'book_hotel', 'book_parking_space', 'booking_dispute', 'bring_pets', 'cancel_hotel_reservation', 'cancellation_fees', 'change_hotel_reservation', 'check_hotel_facilities', 'check_hotel_offers', 'check_hotel_prices', 'check_hotel_reservation', 'check_in', 'check_menu', 'check_out', 'child_facilities', 'cleaning_problem', 'cleaning_request', 'customer_service', 'delivery_access', 'early_check_in_request', 'extra_guests', 'file_complaint', 'get_refund', 'heating_problem', 'host_event', 'human_agent', 'invoices', 'kitchen_usage', 'late_check_out_request', 'laundry_information', 'leave_review', 'linen_request', 'local_recommendation', 'lost_key', 'lost_property', 'medical_emergency', 'noise_complaint', 'parking_information', 'parking_problem', 'pest_complaint', 'pet_issue', 'power_outage', 'quiet_hours', 'room_change_request', 'safety_incident', 'shuttle_service', 'smell_complaint', 'smoking_rules', 'store_luggage', 'trash_disposal', 'visitor_rules', 'water_problem', 'wifi_info', 'wifi_problem'])
 ALLOWED = {
     'intent': INTENTS,
     'property_type': {'hotel', 'apartment', 'guesthouse'},

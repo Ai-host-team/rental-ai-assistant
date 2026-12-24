@@ -9,8 +9,8 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.ml.contracts import GuestRequest  # noqa: E402
-from src.ml.escalation import load_model  # noqa: E402
+from src.ml.contracts import GuestRequest
+from src.ml.escalation import load_model
 
 ARTIFACT_DIR = ROOT / "artifacts" / "escalation"
 

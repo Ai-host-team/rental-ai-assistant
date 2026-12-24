@@ -1,6 +1,8 @@
+from dataclasses import FrozenInstanceError, asdict
+
 import pytest
-from dataclasses import asdict, FrozenInstanceError
-from src.ml.contracts import GuestRequest, Prediction, Classifier
+
+from src.ml.contracts import Classifier, GuestRequest, Prediction
 
 
 def test_request_preserves_original():
