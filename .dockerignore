@@ -66,7 +66,18 @@ venv/
 # ==========================================
 
 notebooks/
-experiments/
+experiments/*
+!experiments/intent_classical/
+experiments/intent_classical/*
+!experiments/intent_classical/stage3_selection.json
+!experiments/priority/
+experiments/priority/*
+!experiments/priority/selection.json
+!experiments/priority/original_validation_predictions.csv
+
+# Остальные модели собираются внутри образа, независимо от локальных файлов.
+artifacts/*
+!artifacts/escalation/
 
 data/raw/
 data/evaluation/

@@ -12,6 +12,7 @@ from src.api.repositories.history import (
     get_history_repository,
 )
 from src.api.schemas.predictions import ForwardRequest, ForwardResponse
+from src.api.services import inference
 from src.ml.contracts import GuestRequest
 
 BODY = {"instruction": "Не работает Wi-Fi", "property_type": "hotel", "guest_stage": "during"}
@@ -24,6 +25,23 @@ PREDICTION = {
     "routing": {"action": "handoff_staff", "reason": "model_escalation", "escalation_applied": 1},
     "experimental_only": True,
 }
+
+
+def test_missing_nlp_pipeline_fails_readiness(monkeypatch: pytest.MonkeyPatch) -> None:
+    # Deserialization can succeed even when a dependency required by predict is missing.
+    module = Mock()
+    service = module.MLService.load.return_value
+    service.predict.return_value = {"error": {"message": "missing spaCy model"}}
+    monkeypatch.setattr(inference, "importlib", Mock(import_module=Mock(return_value=module)))
+    app = api_main.create_app()
+    repository = Mock(spec_set=HistoryRepository)
+    app.dependency_overrides[get_history_repository] = lambda: repository
+
+    with TestClient(app) as client:
+        assert client.get("/health").status_code == 503
+        assert app.state.forward_stats.snapshot().total == 0
+        service.predict.assert_called_once()
+        repository.save_prediction.assert_not_called()
 
 
 def test_lifespan_loads_once_and_forward_saves_result(

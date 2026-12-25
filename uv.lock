@@ -2153,6 +2153,37 @@ api = [
     { name = "sqlalchemy" },
     { name = "uvicorn" },
 ]
+api-runtime = [
+    { name = "alembic" },
+    { name = "fastapi" },
+    { name = "psycopg", extra = ["binary"] },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pyjwt" },
+    { name = "sqlalchemy" },
+    { name = "uvicorn" },
+]
+build-models = [
+    { name = "alembic" },
+    { name = "fastapi" },
+    { name = "joblib" },
+    { name = "matplotlib" },
+    { name = "nltk" },
+    { name = "numpy" },
+    { name = "pandas" },
+    { name = "psycopg", extra = ["binary"] },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pyjwt" },
+    { name = "pymorphy3" },
+    { name = "pymorphy3-dicts-ru" },
+    { name = "ru-core-news-sm" },
+    { name = "scikit-learn" },
+    { name = "spacy" },
+    { name = "sqlalchemy" },
+    { name = "threadpoolctl" },
+    { name = "uvicorn" },
+]
 dev = [
     { name = "ipykernel" },
     { name = "jupyterlab" },
@@ -2160,6 +2191,25 @@ dev = [
     { name = "nbformat" },
     { name = "pytest" },
     { name = "ruff" },
+]
+serving = [
+    { name = "alembic" },
+    { name = "fastapi" },
+    { name = "joblib" },
+    { name = "numpy" },
+    { name = "pandas" },
+    { name = "psycopg", extra = ["binary"] },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pyjwt" },
+    { name = "pymorphy3" },
+    { name = "pymorphy3-dicts-ru" },
+    { name = "ru-core-news-sm" },
+    { name = "scikit-learn" },
+    { name = "spacy" },
+    { name = "sqlalchemy" },
+    { name = "threadpoolctl" },
+    { name = "uvicorn" },
 ]
 
 [package.metadata]
@@ -2210,6 +2260,37 @@ api = [
     { name = "sqlalchemy", specifier = ">=2.1.10" },
     { name = "uvicorn" },
 ]
+api-runtime = [
+    { name = "alembic", specifier = ">=1.20.1" },
+    { name = "fastapi" },
+    { name = "psycopg", extras = ["binary"], specifier = ">=3.3.10" },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pyjwt" },
+    { name = "sqlalchemy", specifier = ">=2.1.10" },
+    { name = "uvicorn" },
+]
+build-models = [
+    { name = "alembic", specifier = ">=1.20.1" },
+    { name = "fastapi" },
+    { name = "joblib" },
+    { name = "matplotlib" },
+    { name = "nltk" },
+    { name = "numpy" },
+    { name = "pandas" },
+    { name = "psycopg", extras = ["binary"], specifier = ">=3.3.10" },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pyjwt" },
+    { name = "pymorphy3" },
+    { name = "pymorphy3-dicts-ru" },
+    { name = "ru-core-news-sm", url = "https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl" },
+    { name = "scikit-learn", specifier = "==1.10.0" },
+    { name = "spacy" },
+    { name = "sqlalchemy", specifier = ">=2.1.10" },
+    { name = "threadpoolctl" },
+    { name = "uvicorn" },
+]
 dev = [
     { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "jupyterlab", specifier = ">=4.6.6" },
@@ -2217,6 +2298,25 @@ dev = [
     { name = "nbformat", specifier = ">=5.10,<6" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "ruff", specifier = ">=0.17.4" },
+]
+serving = [
+    { name = "alembic", specifier = ">=1.20.1" },
+    { name = "fastapi" },
+    { name = "joblib" },
+    { name = "numpy" },
+    { name = "pandas" },
+    { name = "psycopg", extras = ["binary"], specifier = ">=3.3.10" },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pyjwt" },
+    { name = "pymorphy3" },
+    { name = "pymorphy3-dicts-ru" },
+    { name = "ru-core-news-sm", url = "https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl" },
+    { name = "scikit-learn", specifier = "==1.10.0" },
+    { name = "spacy" },
+    { name = "sqlalchemy", specifier = ">=2.1.10" },
+    { name = "threadpoolctl" },
+    { name = "uvicorn" },
 ]
 
 [[package]]

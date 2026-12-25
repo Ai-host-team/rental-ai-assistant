@@ -74,15 +74,17 @@ uv add --no-sync --group api sqlalchemy alembic "psycopg[binary]"
 
 ### Подготовка моделей и локальная проверка BASE 1
 
-Каркас и API-тесты можно запускать в отдельном окружении `api`. Для запроса с настоящими классификаторами нужно полное окружение с `contextual-nlp`. Для обучения классической Intent-модели требуется Python 3.12.7. Версии зависимостей эксперимента и текущего `uv.lock` различаются.
+Для запуска через Docker следуйте [README](../../README.md). Контейнер собирает модели автоматически. Чтобы восстановить их локально без Docker, используйте Python 3.12 и группу `build-models`, в которую входит русская модель spaCy. Для запуска API также нужна БД с миграциями и настроенной `DATABASE_URL`.
 
 ```bash
-UV_PROJECT_ENVIRONMENT=.cache/checkpoint4-venv uv sync --locked --python 3.12.7 --group api --extra contextual-nlp
+UV_PROJECT_ENVIRONMENT=.cache/checkpoint4-venv uv sync --locked --only-group build-models
 UV_PROJECT_ENVIRONMENT=.cache/checkpoint4-venv uv run --no-sync python scripts/prepare_api_models.py
 UV_PROJECT_ENVIRONMENT=.cache/checkpoint4-venv uv run --no-sync uvicorn src.api.main:app
 ```
 
-Скрипт загружает три активные модели для проверки. При отсутствии артефактов он воспроизводит утверждённые конфигурации `intent_classical` и `priority` без нового подбора. Priority восстанавливается из `experiments/priority/selection.json` и сверяется с сохранёнными предсказаниями на всех 31 строках исходной validation. Версия `1.0.0+local` отличает этот артефакт от исходного файла автора. В `develop` закреплена scikit-learn `1.10.0`, с которой сохранены `escalation` и `priority`. Проверка протокола обучения Intent требует `1.9.1`, поэтому без готового `artifacts/intent_classical/model.joblib` подготовка останавливается на проверке версий.
+Скрипт восстанавливает недостающие модели `intent_classical` и `priority` с версией `1.0.0+local`, затем проверяет загрузку всех трёх моделей. Существующий `artifacts/intent_classical/model.joblib` сохраняется без переобучения.
+
+Для API скрипт обучает Intent с `spacy_lemma` на scikit-learn `1.10.0` из `uv.lock` и перед сохранением сверяет Macro F1 на валидационной выборке с `experiments/intent_classical/stage3_selection.json`. Для воспроизведения исходного эксперимента по-прежнему требуется scikit-learn `1.9.1`. Priority восстанавливается из `experiments/priority/selection.json` и сверяется с сохранёнными предсказаниями на всех 31 строках исходной валидационной выборки.
 
 В Swagger у `/info`, `/health` и `/forward` есть схемы ответов. Ошибка загрузки или предсказания модели даёт `503` с `routing.action = manual_review`. Пустой и некорректный запрос даёт `422`, даже когда модели недоступны.
 
@@ -144,7 +146,7 @@ UV_PROJECT_ENVIRONMENT=.cache/checkpoint4-venv uv run --no-sync uvicorn src.api.
 | Статистика | Для демонстрации с одним процессом API вести отдельный счётчик и хранить последние 1000 длительностей в памяти. Счётчик учитывает все ответы `/forward` с запуска, включая 422 и 503. Квантили считаются по сохранённому окну, при пустом окне равны `null`. Очистка истории не сбрасывает метрики, перезапуск сбрасывает. | Участник PRO → команда |
 | Ошибки | 200 при успехе, 401 при отсутствии или недействительности токена, 403 при недостатке прав, 422 при ошибке валидации, 503 при недоступности модели или БД. Описать в Swagger применимые к каждому маршруту коды, включая 400 и 404 там, где есть такие сценарии. | Каждый автор маршрута |
 
-**Риск при сборке.** В текущей ветке [конфигурация](../../configs/active_models.json) выбирает `intent_classical`, `escalation` и `priority`. Из этих трёх наборов Git отслеживает только `artifacts/escalation/`. Файлы `intent_classical` и `priority` готовятся локально и попадают под `.gitignore`. Участник BASE 1 готовит способ получения нужных файлов, участник BASE 3 проверяет их наличие в контейнере. Для словаря категорий `MLService.load()` также читает `data/processed/intent_{train,validation,test}.csv`.
+**Сборка моделей.** [Конфигурация](../../configs/active_models.json) выбирает `intent_classical`, `escalation` и `priority`. Из этих трёх наборов Git отслеживает только `artifacts/escalation/`. Этап `models` в Dockerfile создаёт два остальных набора с помощью `scripts/prepare_api_models.py`. Этап `full` получает все три модели и файлы `data/processed/intent_{train,validation,test}.csv` для словаря категорий.
 
 **Версии моделей.** В `uv.lock` закреплена scikit-learn 1.10.0. С этой версией сохранены модели `priority` и `escalation`. Если модель переобучена в другом окружении, перед приёмкой сверьте версию в её манифесте с `uv.lock`.
 

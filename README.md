@@ -9,7 +9,73 @@
 
 ## Чекпойнт 4 · FastAPI
 
-[Запуск API, тесты и распределение задач](docs/checkpoint4/CHECKPOINT_4_TEAM_TASKS.md)
+Сервис принимает сообщение гостя, определяет намерение, срочность и необходимость эскалации. Результат и рекомендация по обработке обращения сохраняются в PostgreSQL.
+
+### Запуск из чистого клона
+
+Понадобятся Git, Docker с Compose v2 и доступ к сети при первой сборке. Команды ниже рассчитаны на Bash или Zsh. Выполняйте их из корня репозитория в ветке с реализацией чекпойнта.
+
+**1. Создайте `.env` один раз.** Введите и подтвердите пароль администратора длиной от 12 символов. Скрипт создаст пароль PostgreSQL и ключ JWT, а для администратора сохранит хеш. Если `.env` уже настроен, пропустите этот шаг.
+
+```bash
+docker run --rm -it --user "$(id -u):$(id -g)" \
+  -v "$PWD:/app" -w /app python:3.12-slim \
+  python -B -m scripts.generate_admin_hash --init-env
+```
+
+Если Python 3.12 уже установлен, ту же настройку можно выполнить командой `python3 -m scripts.generate_admin_hash --init-env` без сторонних библиотек. Скрипт не перезаписывает существующий файл. Для ручной настройки используйте [шаблон](.env.example) и [инструкцию](docs/checkpoint4/API_SETUP.md). Не добавляйте `.env` в Git.
+
+**2. Соберите и запустите API и PostgreSQL.** Оставьте `API_BUILD_TARGET=full` и `SKIP_MIGRATIONS=false`.
+
+```bash
+docker compose config --quiet
+docker compose up --build -d --wait
+docker compose ps
+```
+
+Первая сборка займёт несколько минут. Docker получает Escalation из репозитория, обучает Intent и Priority на сохранённых выборках и проверяет результат на валидации. Затем в итоговом образе выполняется пробное предсказание с русской моделью spaCy. Локальные файлы Intent и Priority не используются. При обычном перезапуске обучение не повторяется. Перед запуском API Alembic применяет миграции.
+
+**3. Проверьте предсказание.** Откройте [Swagger UI](http://127.0.0.1:8000/docs) или выполните команды ниже.
+
+```bash
+curl -fsS http://127.0.0.1:8000/info
+curl -fsS http://127.0.0.1:8000/health
+curl -fsS http://127.0.0.1:8000/forward \
+  -H 'Content-Type: application/json' \
+  -d '{"instruction":"Не работает Wi-Fi в номере"}'
+```
+
+Готовый сервис вернёт `{"status":"ready"}` на `/health`. Ответ `/forward` содержит `intent`, `category`, `priority`, `needs_escalation`, `model_versions` и `routing`. Пустое сообщение вернёт HTTP 422.
+
+### История, статистика и JWT
+
+1. В [Swagger UI](http://127.0.0.1:8000/docs) откройте `POST /auth/token`, нажмите **Try it out**, укажите `username` равным `admin` и введите пароль из шага 1 в поле `password`. Нажмите **Execute**.
+2. Скопируйте значение `access_token`. Нажмите **Authorize** и вставьте токен без префикса `Bearer`.
+3. Вызовите `GET /history` с `limit=1` и `offset=0`. Для фильтрации доступны `priority` и `needs_escalation`. В `GET /stats` проверьте число запросов и время ответа p50, p95 и p99.
+
+Без JWT защищённые маршруты возвращают 401. **`DELETE /history` с правами администратора удаляет всю историю.** Для демонстрации используйте отдельную тестовую базу.
+
+### Остановка и диагностика
+
+```bash
+docker compose logs --tail=100 api db
+docker compose down
+```
+
+При остановке том PostgreSQL сохраняется. Для повторного запуска используйте `docker compose up -d --wait`. Если поменяли код, данные или версии пакетов, снова добавьте `--build`. Если уже есть том с данными, оставьте исходный пароль PostgreSQL в `.env`.
+
+### Проверки для разработчиков
+
+Для локальных проверок нужны [uv](https://docs.astral.sh/uv/) и Python 3.12. Тесты API работают без Docker и обученных моделей.
+
+```bash
+UV_PROJECT_ENVIRONMENT=.cache/api-venv uv run --locked --only-group api pytest -q tests/api
+uv run --locked ruff check
+uv run --locked mypy src tests
+uv run --locked --group api pytest -q
+```
+
+[Подробная настройка API](docs/checkpoint4/API_SETUP.md) · [Распределение задач и сценарий приёмки](docs/checkpoint4/CHECKPOINT_4_TEAM_TASKS.md)
 
 ## Паспорт проекта
 

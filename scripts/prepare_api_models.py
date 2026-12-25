@@ -97,7 +97,7 @@ def restore_priority(target: Path) -> None:
 
 def main() -> None:
     if not (train_intent_classical.ART / "model.joblib").is_file():
-        train_intent_classical.train_and_export()
+        train_intent_classical.train_and_export(for_api=True)
     priority = ROOT / "artifacts/priority"
     if not priority.exists():
         restore_priority(priority)

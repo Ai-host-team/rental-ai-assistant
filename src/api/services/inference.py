@@ -39,7 +39,11 @@ def configured_models(config_path: Path) -> list[str]:
 def load_inference_service(config_path: Path) -> InferenceService:
     # The API-only environment can import the application without the ML stack.
     module = importlib.import_module("src.ml.service")
-    return cast(InferenceService, module.MLService.load(config_path))
+    service = cast(InferenceService, module.MLService.load(config_path))
+    # spaCy loads its Russian pipeline lazily. Probe before reporting readiness,
+    # without going through HTTP, changing statistics or saving a history row.
+    predict(ForwardRequest(instruction="Не работает Wi-Fi в номере"), service)
+    return service
 
 
 def predict(request: ForwardRequest, service: InferenceService) -> ForwardResponse:
