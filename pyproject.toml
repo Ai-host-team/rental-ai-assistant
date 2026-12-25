@@ -3,6 +3,7 @@ name = "rental-ai-assistant"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "alembic>=1.20.1",
     "cloudpickle>=3.1.2",
     "fastapi>=0.162.2",
     "httpx>=0.28.1",
@@ -13,13 +14,17 @@ dependencies = [
     "openai>=3.46.0",
     "pandas>=3.1.1",
     "pathlib>=1.0.1",
+    "psycopg[binary]>=3,<4",
+    "pydantic>=2,<3",
     "pydantic-settings>=2.16.2",
+    "pyjwt>=2.10,<3",
     "pymorphy3>=2.0.6",
     "pymorphy3-dicts-ru>=2.4.417150.4580142",
-    "scikit-learn>=1.9.1",
+    "scikit-learn==1.10.0",
     "seaborn>=0.13.2",
     "sentence-transformers>=3.4,<6",
     "spacy>=3.8,<3.9",
+    "sqlalchemy>=2,<3",
     "torch>=2.6,<3",
     "transformers>=4.46,<5",
     "uvicorn>=0.54.0",
@@ -32,9 +37,47 @@ contextual-nlp = [
 ]
 
 [dependency-groups]
+api-runtime = [
+    "alembic>=1.20.1",
+    "fastapi",
+    "psycopg[binary]>=3.3.10",
+    "pydantic",
+    "pydantic-settings",
+    "pyjwt",
+    "sqlalchemy>=2.1.10",
+    "uvicorn",
+]
+# API development without the training stack and notebooks.
+api = [
+    { include-group = "api-runtime" },
+    "httpx",
+    "httpx2",
+    "mypy",
+    "pytest",
+    "ruff",
+]
+# Only the three active classifiers. No Torch, CUDA or notebook dependencies.
+serving = [
+    { include-group = "api-runtime" },
+    "joblib",
+    "numpy",
+    "pandas",
+    "pymorphy3",
+    "pymorphy3-dicts-ru",
+    "ru-core-news-sm",
+    "scikit-learn==1.10.0",
+    "spacy",
+    "threadpoolctl",
+]
+build-models = [
+    { include-group = "serving" },
+    "matplotlib",
+    "nltk",
+]
 dev = [
     "ipykernel>=7.4.0",
     "jupyterlab>=4.6.6",
+    "mypy>=1.15",
     "nbformat>=5.10,<6",
     "pytest>=9.2.0",
     "ruff>=0.17.4",
@@ -42,3 +85,33 @@ dev = [
 
 [tool.uv.sources]
 ru-core-news-sm = { url = "https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.mypy]
+python_version = "3.12"
+explicit_package_bases = true
+warn_unused_configs = true
+
+[[tool.mypy.overrides]]
+module = ["src.api.*", "tests.api.*"]
+disallow_untyped_defs = true
+
+# Read the installed ML libraries' source when type stubs or py.typed are absent.
+[[tool.mypy.overrides]]
+module = [
+    "joblib.*",
+    "nltk.*",
+    "pandas.*",
+    "pymorphy3.*",
+    "scipy.*",
+    "sklearn.*",
+    "threadpoolctl",
+]
+follow_untyped_imports = true

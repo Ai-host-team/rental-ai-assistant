@@ -1,15 +1,21 @@
 """Проверки контракта, предсказаний и сериализации классической модели."""
 import json
-from pathlib import Path
 import subprocess
 import sys
+from itertools import pairwise
+from pathlib import Path
 
 import joblib
 import numpy as np
 import pytest
 
 from src.ml.contracts import Classifier, GuestRequest
-from src.ml.intent_classical import ClassicalIntentClassifier, load_model, normalize_scores, interactive_predict
+from src.ml.intent_classical import (
+    ClassicalIntentClassifier,
+    interactive_predict,
+    load_model,
+    normalize_scores,
+)
 
 
 @pytest.fixture(scope='module')
@@ -29,7 +35,7 @@ def test_contract_and_top_k(model):
     assert len(top) == 3
     assert top[0] == model.predict(request)
     assert all(p.score_kind == 'decision_function' for p in top)
-    assert all(a.score >= b.score for a, b in zip(top, top[1:]))
+    assert all(a.score >= b.score for a, b in pairwise(top))
     assert len({p.label for p in top}) == 3
 
 

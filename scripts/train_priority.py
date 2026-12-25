@@ -31,6 +31,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import sklearn
+from sklearn.decomposition import TruncatedSVD
 from sklearn.dummy import DummyClassifier
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
@@ -38,16 +39,15 @@ from sklearn.metrics import confusion_matrix, f1_score, precision_score, recall_
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import Normalizer
-from sklearn.decomposition import TruncatedSVD
 from sklearn.svm import LinearSVC
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.ml.contracts import GuestRequest  # noqa: E402
-from src.ml.critical_detector import critical_decision_scores  # noqa: E402
-from src.ml.datasets import load_splits, read_csv  # noqa: E402
-from src.ml.priority import (  # noqa: E402
+from src.ml.contracts import GuestRequest
+from src.ml.critical_detector import critical_decision_scores
+from src.ml.datasets import load_splits, read_csv
+from src.ml.priority import (
     MODEL_VERSION,
     PRIORITY_LABELS,
     compose_parts,
@@ -217,7 +217,7 @@ def priority_metrics(y_true, y_pred) -> dict:
         'critical_to_low_or_medium': int((critical & np.isin(y_pred, ['low', 'medium'])).sum()),
         'critical_predicted': int(predicted_critical.sum()),
         'n_critical': int(critical.sum()),
-        'n': int(len(y_true)),
+        'n': len(y_true),
     }
 
 
@@ -270,9 +270,7 @@ def load_frames() -> dict[str, pd.DataFrame]:
 
 def eligible(dataset: str, fields: tuple) -> bool:
     """Held-out текст с реконструированным шаблоном правил не выбирает модель."""
-    if dataset in FILLED_DATASETS and LEAKY_FIELDS.intersection(fields):
-        return False
-    return True
+    return not (dataset in FILLED_DATASETS and LEAKY_FIELDS.intersection(fields))
 
 
 def cross_validate(frame: pd.DataFrame, texts: np.ndarray, spec: Spec):
@@ -555,9 +553,9 @@ def main():
         ngram=(1, 3), analyzer='word', C=1.0, class_weight='balanced',
     )
 
-    for name in FIELD_SETS:
+    for name, fields in FIELD_SETS.items():
         evaluate('features', 'safety_core', Spec(
-            algorithm='svc', fields=FIELD_SETS[name], field_set=name,
+            algorithm='svc', fields=fields, field_set=name,
             ngram=(1, 2), C=1.0, class_weight='balanced',
         ))
 
@@ -575,7 +573,6 @@ def main():
     best_representation = max(representation_rows, key=lambda item: (
         item['macro_f1_mean'], item['recall_critical_mean'], -item['dangerous_downgrades'],
     ))
-    tuned_fields = tuple(best_representation['fields'])
     tuned_name = best_representation['field_set']
     tuned_ngram = tuple(best_representation['ngram'])
     tuned_analyzer = best_representation['analyzer']
@@ -603,7 +600,7 @@ def main():
         for spec in family(field_name, ngram, analyzer):
             try:
                 evaluate('algorithms', 'safety_core', spec)
-            except Exception as exc:
+            except (ValueError, FloatingPointError) as exc:
                 print(f'  пропуск {spec.algorithm} {spec.field_set}: {type(exc).__name__}: {exc}')
 
     algorithm_rows = [item for item in results if item['stage'] == 'algorithms' and item['eligible'] and item['algorithm'] != 'dummy']
@@ -723,7 +720,6 @@ def main():
     oof_metrics = priority_metrics(train_labels[core], oof[core.to_numpy()])
     confusion = confusion_matrix(train_labels[core], oof[core.to_numpy()], labels=LABELS)
 
-    diagnostic = {}
     views = {
         'original_validation': load_splits('priority', view='original')['validation'],
         'original_test': load_splits('priority', view='original')['test'],

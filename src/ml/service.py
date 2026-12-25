@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import json
+import logging
 from pathlib import Path
 
 import pandas as pd
@@ -14,6 +15,7 @@ from .contracts import GuestRequest, Prediction
 from .datasets import INTENTS, ROOT, read_csv
 from .decision_engine import route
 
+logger = logging.getLogger(__name__)
 CONFIG_PATH = ROOT / 'configs' / 'active_models.json'
 
 
@@ -62,7 +64,7 @@ class MLService:
         self.threat_rule = threat_rule or (lambda request: False)
 
     @classmethod
-    def load(cls, config_path: str | Path | None = None, threat_rule=None) -> 'MLService':
+    def load(cls, config_path: str | Path | None = None, threat_rule=None) -> MLService:
         path = Path(config_path) if config_path is not None else CONFIG_PATH
         config = json.loads(path.read_text(encoding='utf-8'))
         root = path.resolve().parents[1]
@@ -94,6 +96,7 @@ class MLService:
             priority_prediction = self.priority.predict(request)
             self._check(intent_prediction, escalation_prediction, priority_prediction)
         except Exception as exc:
+            logger.exception('Сбой классификации обращения, требуется ручная проверка')
             return self._failed(request, exc)
         return self._success(request, intent_prediction, escalation_prediction, priority_prediction)
 
@@ -157,19 +160,19 @@ class MLService:
 
 def _load_named(name: str, path: Path):
     if name == 'intent_classical':
-        from .intent_classical import load_model
+        from . import intent_classical
 
-        return load_model(path)
+        return intent_classical.load_model(path)
     if name == 'intent_semantic':
-        from .intent_semantic import load_model
+        from . import intent_semantic
 
-        return load_model(path)
+        return intent_semantic.load_model(path)
     if name == 'escalation':
-        from .escalation import load_model
+        from . import escalation
 
-        return load_model(path)
+        return escalation.load_model(path)
     if name == 'priority':
-        from .priority import load_model
+        from . import priority
 
-        return load_model(path)
+        return priority.load_model(path)
     raise ValueError(f'Неизвестный компонент: {name}')

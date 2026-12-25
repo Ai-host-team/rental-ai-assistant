@@ -23,26 +23,26 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-import joblib  # noqa: E402
-import numpy as np  # noqa: E402
-import pandas as pd  # noqa: E402
-import sklearn  # noqa: E402
-from sklearn.feature_extraction.text import TfidfVectorizer  # noqa: E402
-from sklearn.linear_model import LogisticRegression  # noqa: E402
-from sklearn.metrics import (  # noqa: E402
+import joblib
+import numpy as np
+import pandas as pd
+import sklearn
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import (
     f1_score,
     fbeta_score,
     make_scorer,
     precision_score,
     recall_score,
 )
-from sklearn.model_selection import (  # noqa: E402
+from sklearn.model_selection import (
     GroupKFold,
     StratifiedKFold,
     cross_val_predict,
     cross_validate,
 )
-from sklearn.pipeline import make_pipeline  # noqa: E402
+from sklearn.pipeline import make_pipeline
 
 DATA_PATH = ROOT / "data" / "processed" / "escalation_curated_train.csv"
 ARTIFACT_DIR = ROOT / "artifacts" / "escalation"
@@ -125,7 +125,7 @@ def main() -> None:
 
     metrics = {
         "cv_scheme": cv_name,
-        "n_rows": int(len(df)),
+        "n_rows": len(df),
         "n_folds": N_SPLITS,
         "macro_f1_mean": float(cv_res["test_macro_f1"].mean()),
         "macro_f1_std": float(cv_res["test_macro_f1"].std()),

@@ -1,10 +1,18 @@
-import pytest
 import joblib
-from sklearn.pipeline import Pipeline
-from sklearn.preprocessing import FunctionTransformer
+import pytest
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from src.ml.preprocessing import normalize_text, archive_normalize, remove_stopwords, lemmatize_text, preprocess_text, preprocess_batch
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import FunctionTransformer
+
+from src.ml.preprocessing import (
+    archive_normalize,
+    lemmatize_text,
+    normalize_text,
+    preprocess_batch,
+    preprocess_text,
+    remove_stopwords,
+)
 
 
 def test_minimal():
@@ -57,8 +65,10 @@ def test_pipeline_roundtrip(tmp_path):
 
 
 def test_archive_equivalence():
-    import os, importlib.util
+    import importlib.util
+    import os
     from pathlib import Path
+
     from src.ml.datasets import ROOT, load_splits
     root=Path(os.environ.get('REFINED_ROOT',ROOT))
     source=root/'scripts/text_normalization.py'

@@ -2,14 +2,14 @@
 import argparse
 import hashlib
 import json
-from importlib.metadata import version
-from pathlib import Path
 import platform
 import subprocess
-import tempfile
 import sys
-from time import perf_counter
+import tempfile
 import warnings
+from importlib.metadata import version
+from pathlib import Path
+from time import perf_counter
 
 import joblib
 import numpy as np
@@ -30,7 +30,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from src.ml.datasets import INTENTS, load_splits
-from src.ml.intent_classical import ClassicalIntentClassifier, MODEL_VERSION, load_model
+from src.ml.intent_classical import MODEL_VERSION, ClassicalIntentClassifier, load_model
 from src.ml.preprocessing import PREPROCESSING_VERSION, preprocess_batch, tokenize_text
 
 OUT = ROOT / 'experiments/intent_classical'
@@ -51,7 +51,7 @@ def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False), encoding='utf-8')
 
 
-def check_protocol():
+def check_protocol(*, for_api=False):
     """Проверяет зафиксированную конфигурацию и идентичность исходных выборок."""
     selection = read_json(OUT / 'stage3_selection.json')
     if selection['selected_by_oof'] != 'ensemble_linear' or selection['word_mode'] != 'spacy_lemma':
@@ -65,11 +65,17 @@ def check_protocol():
         raise ValueError('Изменился манифест разбиения.')
     if selection['labels'] != LABELS:
         raise ValueError('Список классов изменился.')
-    # Версии должны совпадать с экспериментом, иначе метрики нельзя считать воспроизведёнными.
+    # Для API отдельно проверена сборка на версии scikit-learn из uv.lock.
     for name, expected in selection['dependencies'].items():
+        if for_api and name == 'scikit-learn':
+            expected = '1.10.0'
         if version(name) != expected:
             raise ValueError(f'Версия {name} отличается: {version(name)} вместо {expected}.')
-    if platform.python_version() != selection['python']:
+    # В образе API используем актуальный патч Python 3.12. Исходный эксперимент
+    # по-прежнему требует полного совпадения версии интерпретатора.
+    if for_api and sys.version_info[:2] != (3, 12):
+        raise ValueError('Для сборки API требуется Python 3.12.')
+    if not for_api and platform.python_version() != selection['python']:
         raise ValueError('Версия Python отличается от этапа 3.')
     return selection
 
@@ -99,16 +105,18 @@ def benchmark(predict, texts):
             'single_ms': float(np.median(single_times)), 'batch_size': len(batch)}
 
 
-def train_and_export():
+def train_and_export(*, for_api=False):
     """Обучает ансамбль на Train и сохраняет полный компонент инференса."""
-    selection = check_protocol()
+    selection = check_protocol(for_api=for_api)
     if (ART / 'model.joblib').exists() or (OUT / 'final_test_metrics.csv').exists():
         raise FileExistsError('Итоговый артефакт или результаты Test уже существуют. Не перезаписываем их.')
     splits = load_splits('intent', root=ROOT)
     train, validation = splits['train'], splits['validation']
     del splits  # Test не участвует в обучении и выборе конфигурации.
     start = perf_counter()
-    model = ClassicalIntentClassifier(word_mode=selection['word_mode']).fit(train.instruction, train.intent)
+    model_version = f'{MODEL_VERSION}+local' if for_api else MODEL_VERSION
+    model = ClassicalIntentClassifier(word_mode=selection['word_mode'], model_version=model_version)
+    model.fit(train.instruction, train.intent)
     fit_seconds = perf_counter() - start
     pred = model.predict_labels(validation.instruction)
     val = metrics(validation.intent, pred)
@@ -132,13 +140,21 @@ def train_and_export():
         if json.loads(completed.stdout.strip()) != model.predict_labels(sample).tolist():
             raise RuntimeError('Предсказания в новом процессе отличаются.')
         master = ROOT / 'data/samples/data_ai_assistant_v2.csv'
-        commit = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True, text=True)
-        status = subprocess.run(['git', 'status', '--porcelain'], cwd=ROOT, capture_output=True, text=True)
-        dependencies = dict(selection['dependencies'])
+        git_commit = git_dirty = None
+        if (ROOT / '.git').exists():
+            commit = subprocess.run(
+                ['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True, text=True, check=False,
+            )
+            status = subprocess.run(
+                ['git', 'status', '--porcelain'], cwd=ROOT, capture_output=True, text=True, check=False,
+            )
+            git_commit = commit.stdout.strip() if commit.returncode == 0 else None
+            git_dirty = bool(status.stdout.strip()) if status.returncode == 0 else None
+        dependencies = {name: version(name) for name in selection['dependencies']}
         for name in ('joblib', 'threadpoolctl', 'pymorphy3-dicts-ru'):
             dependencies[name] = version(name)
         manifest = {
-            'task': 'intent', 'model_version': MODEL_VERSION, 'contract_version': '1',
+            'task': 'intent', 'model_version': model.model_version, 'contract_version': '1',
             'dataset_version': 'Refined', 'dataset_sha256': sha256(master) if master.is_file() else None,
             'algorithm': 'ensemble_linear', 'input_fields': ['instruction'],
             'training_split': 'data/processed/intent_train.csv', 'training_rows': len(train),
@@ -153,8 +169,7 @@ def train_and_export():
                            'hybrid_svc': {'C': 1.0}, 'hybrid_lr': {'C': 16.0},
                            'class_weight': 'balanced', 'score_normalization': 'per_request_zscore'},
             'python': platform.python_version(), 'platform': platform.platform(), 'dependencies': dependencies,
-            'git_commit': commit.stdout.strip() if commit.returncode == 0 else None,
-            'git_worktree_dirty': bool(status.stdout.strip()) if status.returncode == 0 else None,
+            'git_commit': git_commit, 'git_worktree_dirty': git_dirty,
             'artifact_files': ['model.joblib', 'labels.json'], 'model_sha256': sha256(path),
             'score_kind': 'decision_function', 'scores_are_probabilities': False, 'experimental_only': True,
             'source_sha256': {name: sha256(ROOT / name) for name in ('src/ml/preprocessing.py', 'src/ml/intent_classical.py', 'scripts/train_intent_classical.py')},

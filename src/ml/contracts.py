@@ -1,11 +1,13 @@
 """Общий контракт инференса (раздел 7 технического задания)."""
+from collections.abc import Sequence
 from dataclasses import dataclass
 from math import isfinite
-from typing import Literal, Protocol, Sequence, runtime_checkable
+from typing import Literal, Protocol, runtime_checkable
 
 PropertyType = Literal['hotel', 'apartment', 'guesthouse']
 GuestStage = Literal['before', 'during', 'after']
 Priority = Literal['low', 'medium', 'high', 'critical']
+ScoreKind = Literal['probability', 'decision_function']
 
 
 @dataclass(frozen=True)
@@ -47,7 +49,7 @@ class Prediction:
     label: str | int
     model_version: str
     score: float | None = None
-    score_kind: Literal['probability', 'decision_function'] | None = None
+    score_kind: ScoreKind | None = None
 
     def __post_init__(self):
         if type(self.label) is int:

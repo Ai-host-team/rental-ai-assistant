@@ -5,11 +5,11 @@
 """
 from __future__ import annotations
 
-from typing import Sequence
+from collections.abc import Sequence
 
 import numpy as np
 
-from .contracts import GuestRequest, Prediction
+from .contracts import GuestRequest, Prediction, ScoreKind
 from .priority import PRIORITY_LABELS, compose_request, predicted_scores
 
 
@@ -57,6 +57,7 @@ class TwoStagePriorityClassifier:
         rest_scores, rest_kind = predicted_scores(self.rest, texts, rest_labels)
         predictions = []
         for label, critical_score, rest_score in zip(labels, critical_scores, rest_scores):
+            score_kind: ScoreKind | None
             if label == 'critical':
                 score, score_kind = float(critical_score), 'decision_function'
             elif rest_score is None:
